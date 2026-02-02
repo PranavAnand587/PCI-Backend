@@ -1,0 +1,28 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.vscode
+.idea
+*.ipynb
+.ipynb_checkpoints
+rough.ipynb
+data.ipynb
+complaints copy.db
+complaints-temp.db
+*.md
+*.txt
+*.csv
+
+# Utility scripts not needed for the API runtime
+clean_and_repopulate.py
+clean_decision_specific.py
+improve_media_detection.py
+normalise_complaintType.py
+normalize_affiliations.py
+normalize_against.py
+normalize_complainants.py
+normalize_police.py
+update_by_level_via_complainant.py
