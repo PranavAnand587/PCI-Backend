@@ -1,0 +1,709 @@
+cluster_id,original,norms,count
+1,"'Daily Sandesh', Ahmedabad",' sandesh' ahmedabad|sandesh ahmedabad,2
+1,"Sandesh, Ahmedabad",' sandesh' ahmedabad|sandesh ahmedabad,2
+2,'Aaj' daily,'aaj'|'awaj',1
+2,"'Aaj', Hindi daily",'aaj'|'awaj',1
+2,'Awaj','aaj'|'awaj',1
+2,daily 'Aaj','aaj'|'awaj',1
+3,"'Adhar Sutra, Faridabad",'adhar sutra faridabad|adhar sutra faridabad,1
+3,"Daily Adhar Sutra, Faridabad",'adhar sutra faridabad|adhar sutra faridabad,1
+4,"Ajit, Jalandhar, Punjab",'ajit' jalandhar punjab|ajit jalandhar punjab,1
+4,"Daily 'Ajit', Jalandhar, Punjab",'ajit' jalandhar punjab|ajit jalandhar punjab,1
+5,Amar Ujala,'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,96
+5,'Amar Ujala','amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,4
+5,"Amar Ujala, Hindi Daily",'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,3
+5,"'Amar Ujala', Hindi Daily",'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,"'Amar Ujala, Hindi daily",'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar  Ujala,'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala (14/106/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala (Agra),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala (Moradabad),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,"Amar Ujala, Hindi daily",'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,"Amar Ujala, hindi daily",'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/127/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/149/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/177/18-19-PCT),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/225/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/250/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/337/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/385/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/499/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. (14/643/18-19-PCI),'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujala. ’’,'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+5,Amar Ujjala,'amar ujala|'amar ujala'|amar ujala|amar ujala ''|amar ujjala,1
+6,Amrit Bazar Patrika,'amrita bazar patrika|amrit bazar patrika,2
+6,'Amrita Bazar Patrika,'amrita bazar patrika|amrit bazar patrika,1
+7,Dainik Jagran,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',184
+7,"Dainik Jagran, Hindi daily",'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',4
+7,Dainik Jagran. ’’,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',4
+7,‘Dainik Jagran’,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',2
+7,'Dainik Jagran' Hindi daily,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik  Jagran,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran (14/173/19-20-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran (14/25/19-20-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran (14/4/18-19),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran (Moradabad),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran edition,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran issue dated 2.2.96,'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,"Dainik Jagran', Hindi Daily",'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,"Dainik Jagran, (Satya Katha) Edition",'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,"Dainik Jagran, Hindi Daily",'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,"Dainik Jagran, Hindi Daily edition. (U.P.)",'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran. (14/221/18-19-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran. (14/224/18-19-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran. (14/267/19-20-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran. (14/414/17-18-PCI),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+7,Dainik Jagran. (14/484/18-19-PCT),'dainik jagran'|dainik jagran|dainik jagran ''|dainik jagran',1
+8,Dainik Swadesh,'dainik swadesh'|dainik swadesh,2
+8,'Dainik Swadesh','dainik swadesh'|dainik swadesh,1
+9,Dainik Tribune,'dainik tribune'|dainik tribune,4
+9,'Dainik Tribune','dainik tribune'|dainik tribune,1
+10,'Diler Samachar','diler samachar'|diler samachar,2
+10,"Diler Samachar, Hindi Weekly",'diler samachar'|diler samachar,2
+10,Diler Samachar,'diler samachar'|diler samachar,1
+11,"'Guru Ji Samachar', Hindi Daily",'guru ji samachar'|guru ji samachar,1
+11,guru Ji Samachar,'guru ji samachar'|guru ji samachar,1
+12,Hindustan Times,'hindustan times'|hindustan times|hindustan times '',34
+12,"'Hindustan Times', English Daily",'hindustan times'|hindustan times|hindustan times '',1
+12,Hindustan Times Edition,'hindustan times'|hindustan times|hindustan times '',1
+12,Hindustan Times. (14/319/18-19-PCI),'hindustan times'|hindustan times|hindustan times '',1
+12,Hindustan Times. ’’,'hindustan times'|hindustan times|hindustan times '',1
+13,Hindustan,'hindustan'|hindustan,53
+13,"Hindustan, Hindi Daily",'hindustan'|hindustan,2
+13,"'Hindustan', Hindi daily",'hindustan'|hindustan,1
+13,Hindustan edition,'hindustan'|hindustan,1
+13,"Hindustan, Hindi daily",'hindustan'|hindustan,1
+13,Hindustan. (14/374/18-19-PCI),'hindustan'|hindustan,1
+13,Hindustan. (14/75/18-19-PCI),'hindustan'|hindustan,1
+14,"'Kantak Path' Hindi weekly, Bijnor",'kantak path' bijnor|'kantak path' bijnor',1
+14,"Hindi weekly, 'Kantak Path', Bijnor'",'kantak path' bijnor|'kantak path' bijnor',1
+15,'Nav Bharat Times','nav bharal times'|'nav bharat times',8
+15,'Nav Bharal Times','nav bharal times'|'nav bharat times',1
+16,"'Pratidhwani', a Marathi daily of Sangli",'pratidhwani' a sangli|pratidhwani sangli,1
+16,"Pratidhwani, Sangli",'pratidhwani' a sangli|pratidhwani sangli,1
+17,'The Times of India','the times india|'the times india',2
+17,'The Times of India,'the times india|'the times india',1
+18,'The Times of India','the times india'|'the times india' nd,2
+18,"'The Times of India', ND",'the times india'|'the times india' nd,1
+19,The Tribune,'the tribune'|the tribune,20
+19,'The Tribune','the tribune'|the tribune,1
+19,"'The Tribune', English daily",'the tribune'|the tribune,1
+19,'The Tribune'. English Daily,'the tribune'|the tribune,1
+19,The Tribune. (14/225/17-18-PCI),'the tribune'|the tribune,1
+19,The Tribune. (14/320/18-19-PCI),'the tribune'|the tribune,1
+20,Aaj Kal,aaj kal|aajkal,1
+20,Aajkal,aaj kal|aajkal,1
+21,Aaj Samaj,aaj samaj|aajsamaj,1
+21,AajSamaj,aaj samaj|aajsamaj,1
+22,Aajkaal,aajkaal|aajkal,1
+22,Aajkal,aajkaal|aajkal,1
+23,"Aajkaal, Bengali Daily, Calcutta",aajkaal bengali calcutta|aajkal bengali calcutta,2
+23,"Aajkal, Bengali daily, Calcutta",aajkaal bengali calcutta|aajkal bengali calcutta,2
+24,Dainik Agradoot,agradoot dainik|dainik agradoot,6
+24,Agradoot Dainik,agradoot dainik|dainik agradoot,1
+25,"Ajir Asom, Guwahati",ajir asom guwahati|ajir asom guwahati '',1
+25,"Ajir Asom, Guwahati. ’’",ajir asom guwahati|ajir asom guwahati '',1
+26,Ajir Batori,ajir batori|ajit batori,3
+26,Ajit Batori,ajir batori|ajit batori,1
+27,"Amar Asom, Guwahati",amar asom guwahati|amar asom guwahati '',3
+27,"Amar Asom, Guwahati. ’’",amar asom guwahati|amar asom guwahati '',1
+28,Amar Bharati. (U.P.),amar bharati|amar bharti,1
+28,Amar Bharti,amar bharati|amar bharti,1
+29,Amar Ujala,amar uajal|amar ujala,96
+29,"Amar Ujala, Hindi Daily",amar uajal|amar ujala,3
+29,Amar  Ujala,amar uajal|amar ujala,1
+29,Amar Uajal,amar uajal|amar ujala,1
+29,Amar Ujala (14/106/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala (Agra),amar uajal|amar ujala,1
+29,Amar Ujala (Moradabad),amar uajal|amar ujala,1
+29,"Amar Ujala, Hindi daily",amar uajal|amar ujala,1
+29,"Amar Ujala, hindi daily",amar uajal|amar ujala,1
+29,Amar Ujala. (14/127/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/149/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/177/18-19-PCT),amar uajal|amar ujala,1
+29,Amar Ujala. (14/225/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/250/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/337/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/385/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/499/18-19-PCI),amar uajal|amar ujala,1
+29,Amar Ujala. (14/643/18-19-PCI),amar uajal|amar ujala,1
+30,"Amar Ujala, Allahabad",amar ujala allahabad|amar ujala allahabad u p,1
+30,"Amar Ujala, Allahabad, U.P",amar ujala allahabad|amar ujala allahabad u p,1
+31,Amar Ujala of Bareilly,amar ujala bareilly|amar ujala berilly,1
+31,"Amar Ujala, Berilly",amar ujala bareilly|amar ujala berilly,1
+32,"Amar Ujala, Hindi daily of Meerut",amar ujala meerut|meerut amar ujala,1
+32,Meerut. Amar Ujala,amar ujala meerut|meerut amar ujala,1
+33,"Amrit Prabhat, Allahabad, U.P",amrit prabhat allahabad|amrit prabhat allahabad u p,1
+33,"Amrit Prabhat, Hindi Daily, Allahabad",amrit prabhat allahabad|amrit prabhat allahabad u p,1
+34,Ananda Bazar Patrika,anand bazar patrika|ananda bazaar patrika|ananda bazar patrika|ananda bazar patrika '',9
+34,Anand Bazar Patrika,anand bazar patrika|ananda bazaar patrika|ananda bazar patrika|ananda bazar patrika '',4
+34,Ananda Bazar Patrika. ’’,anand bazar patrika|ananda bazaar patrika|ananda bazar patrika|ananda bazar patrika '',2
+34,Ananda Bazaar Patrika,anand bazar patrika|ananda bazaar patrika|ananda bazar patrika|ananda bazar patrika '',1
+34,Ananda Bazar Patrika. (14/482/18-19-PCI),anand bazar patrika|ananda bazaar patrika|ananda bazar patrika|ananda bazar patrika '',1
+35,"Anand Bazar Patrika, Calcutta",anand bazar patrika calcutta|ananda bazar patrika calcutta,1
+35,"Ananda Bazar Patrika, Calcutta",anand bazar patrika calcutta|ananda bazar patrika calcutta,1
+36,Ananda Bazar Patrika. Kolkata. (14/201/17-18-PCI),ananda bazar patrika kolkata|ananda kolkata bazar patrika,1
+36,Ananda Kolkata. Bazar Patrika,ananda bazar patrika kolkata|ananda kolkata bazar patrika,1
+37,Andhra Jyothi,andhra jyothi|andhra jyoti,7
+37,Andhra Jyoti,andhra jyothi|andhra jyoti,2
+37,"Andhra Jyothi, (Andhra Pradesh)",andhra jyothi|andhra jyoti,1
+37,"Andhra Jyoti, Telugu Daily",andhra jyothi|andhra jyoti,1
+38,"Andhra Jyothi, A.P",andhra jyothi a p|andhra jyoti a ρ,3
+38,"Andhra Jyoti, Telugu daily of A.Ρ",andhra jyothi a p|andhra jyoti a ρ,1
+39,Asomiya Pratidin,asomia pratidin|asomiya pratidin,3
+39,Asomia Pratidin,asomia pratidin|asomiya pratidin,1
+39,Asomiya Pratidin. (14/506/16-17-PCI),asomia pratidin|asomiya pratidin,1
+40,"Asomiya Khabar, Guwahati",asomiya khabar guwahati|asomiya khabar guwahati '',3
+40,"Asomiya Khabar, Guwahati. ’’",asomiya khabar guwahati|asomiya khabar guwahati '',1
+41,"Asomiya Pratidin, Assam",asomiya pratidin assam|asomiya pratidin assamese,1
+41,"Asomiya Pratidin, Assamese daily",asomiya pratidin assam|asomiya pratidin assamese,1
+42,"Asomiya Pratidin, Guwahati",asomiya pratidin guwahati|asomiya pratidin guwahati ''|asomiya pratidin guwahati asam,5
+42,"Asomiya Pratidin, Guwahati, Asam",asomiya pratidin guwahati|asomiya pratidin guwahati ''|asomiya pratidin guwahati asam,1
+42,"Asomiya Pratidin, Guwahati. ’’",asomiya pratidin guwahati|asomiya pratidin guwahati ''|asomiya pratidin guwahati asam,1
+43,"Asomiya Pratidin, Guwahati, Assam",asomiya pratidin guwahati assam|the asomiya pratidin guwahati assam,4
+43,"the Asomiya Pratidin, Guwahati, Assam",asomiya pratidin guwahati assam|the asomiya pratidin guwahati assam,1
+44,Awam-E-Hind,awam e hind|awam ehind,2
+44,Awam-eHind,awam e hind|awam ehind,1
+45,"Bhandara Hit Padesh, Bhandara",bhandara hit padesh bhandara|bhandara hit pradesh bhandara,1
+45,"Bhandara Hit Pradesh Weekly, Bhandara",bhandara hit padesh bhandara|bhandara hit pradesh bhandara,1
+45,"Bhandara Hit Pradesh, Marathi Weekly, Bhandara",bhandara hit padesh bhandara|bhandara hit pradesh bhandara,1
+46,"Dainik Bhaskar, Jaipur",bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,7
+46,"Dainik Bhaskar, Udaipur",bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,2
+46,"Bhaskar, Dainik Jaipur",bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,1
+46,Dainik Bhaskar Jabalpur,bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,1
+46,"Dainik Bhaskar, Jaipur (Rajasthan)",bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,1
+46,"Dainik Bhaskar, Jaipur Edition",bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,1
+46,Dainik Bhaskar. Raipur,bhaskar dainik jaipur|dainik bhaskar jabalpur|dainik bhaskar jaipur|dainik bhaskar raipur|dainik bhaskar udaipur,1
+47,"Dainik Bhaskar, Jaipur",bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,7
+47,"Bhaskar, Dainik Nagpur",bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,2
+47,"Bhaskar, Dainik Jaipur",bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,1
+47,"Dainik Bhaskar, Jaipur (Rajasthan)",bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,1
+47,"Dainik Bhaskar, Jaipur Edition",bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,1
+47,Dainik Bhaskar. Raipur,bhaskar dainik jaipur|bhaskar dainik nagpur|dainik bhaskar jaipur|dainik bhaskar raipur,1
+48,"""Budhbar"" an Assamese weekly of Guwahati",budhbar an assamese guwahati|budhbar assamese guwahati,1
+48,Budhbar an Assamese weekly of Guwahati,budhbar an assamese guwahati|budhbar assamese guwahati,1
+48,"Budhbar, Assamese weekly, Guwahati",budhbar an assamese guwahati|budhbar assamese guwahati,1
+49,"Cheetein Aur Bauchharein, Saharanpur (UP)",cheetein aur bauchharein saharanpur|chhiten aur bauchharen saharanpur,1
+49,"Chhiten Aur Bauchharen, Saharanpur",cheetein aur bauchharein saharanpur|chhiten aur bauchharen saharanpur,1
+50,"Chhiten Aur Bauchharen, Saharanpur",chhintey aur baucharein saharanpur|chhiten aur bauchharen saharanpur,1
+50,"weekly Chhintey Aur Baucharein, Saharanpur",chhintey aur baucharein saharanpur|chhiten aur bauchharen saharanpur,1
+51,"Columnist Sh. Mani Shankar Aiyar, MP",columnist sh mani shankar aiyar m p|columnist sh mani shankar aiyar mp|columnist sh mani shankar aiyer m p,1
+51,"Columnist Sh. Mani Shankar Aiyer, M.P",columnist sh mani shankar aiyar m p|columnist sh mani shankar aiyar mp|columnist sh mani shankar aiyer m p,1
+51,"columnist Sh. Mani Shankar Aiyar, M.P",columnist sh mani shankar aiyar m p|columnist sh mani shankar aiyar mp|columnist sh mani shankar aiyer m p,1
+52,Congress Committee,congress committee|u p congress committee,2
+52,U.P Congress Committee,congress committee|u p congress committee,2
+52,U.P. Congress Committee,congress committee|u p congress committee,2
+53,Dabang Dunia,dabang dunia|dabang duniya,1
+53,Dabang Duniya,dabang dunia|dabang duniya,1
+54,Dainik Aaj,dainik aai|dainik aaj,48
+54,Dainik Aai,dainik aai|dainik aaj,3
+54,Dainik Aaj edition,dainik aai|dainik aaj,1
+54,Dainik Aaj. (Censure),dainik aai|dainik aaj,1
+55,"Dainik Ambar, Jhunjhunu (Raj.)",dainik ambar jhunjhunu|dainik amber jhunjhunu,1
+55,"Dainik Amber, Jhunjhunu",dainik ambar jhunjhunu|dainik amber jhunjhunu,1
+56,"Dainik Bhaskar, Ajmer",dainik bhaskar ajmer|dainik bhaskar barmer,1
+56,"Dainik Bhaskar, Barmer",dainik bhaskar ajmer|dainik bhaskar barmer,1
+57,"Dainik Bhaskar, Chhattisgarh",dainik bhaskar chhattisgarh|dainik bhaskar chhattishgarh,1
+57,"Dainik Bhaskar, Chhattishgarh",dainik bhaskar chhattisgarh|dainik bhaskar chhattishgarh,1
+58,"Dainik Bhaskar, Chhindwara, M.P",dainik bhaskar chhindwara m p|the dainik bhaskar chhindwada m p,1
+58,"the Dainik Bhaskar, Chhindwada, M.P",dainik bhaskar chhindwara m p|the dainik bhaskar chhindwada m p,1
+59,"Dainik Bhaskar, Indore",dainik bhaskar indore|dainik bhaskar indore m p|dainik bhaskar' indore,2
+59,"Dainik Bhaskar, Indore, M.P",dainik bhaskar indore|dainik bhaskar indore m p|dainik bhaskar' indore,2
+59,"(f) Dainik Bhaskar, Indore Edition",dainik bhaskar indore|dainik bhaskar indore m p|dainik bhaskar' indore,1
+59,"Dainik Bhaskar, Indore. (M.P.)",dainik bhaskar indore|dainik bhaskar indore m p|dainik bhaskar' indore,1
+59,"‘Dainik Bhaskar’, Indore (Madhya Pradesh)",dainik bhaskar indore|dainik bhaskar indore m p|dainik bhaskar' indore,1
+60,"Dainik Bhaskar, Panipat",dainik bhaskar panipat|dainik bhaskar panipat '',5
+60,"Dainik Bhaskar, Panipat. ’’",dainik bhaskar panipat|dainik bhaskar panipat '',1
+61,"(e) Dainik Bhaskar, Sagar Edition",dainik bhaskar sagar|dainik bhaskar sikar,1
+61,"Dainik Bhaskar, Sikar",dainik bhaskar sagar|dainik bhaskar sikar,1
+61,"Dainik Bhaskar, Sikar Edition",dainik bhaskar sagar|dainik bhaskar sikar,1
+62,"Dainik Dabang Duniya, Indore",dainik dabang duniya indore|dainik dabang duniya indore m p,1
+62,"Dainik Dabang Duniya, Indore, M.P",dainik dabang duniya indore|dainik dabang duniya indore m p,1
+63,Dainik Hindustan,dainik hindustan|dainik hindustan ''|dainik hindustan m,37
+63,Dainik  Hindustan                                 M,dainik hindustan|dainik hindustan ''|dainik hindustan m,1
+63,Dainik Hindustan edition,dainik hindustan|dainik hindustan ''|dainik hindustan m,1
+63,"Dainik Hindustan, Hindi Daily",dainik hindustan|dainik hindustan ''|dainik hindustan m,1
+63,Dainik Hindustan. (14/660/18-19-PCI),dainik hindustan|dainik hindustan ''|dainik hindustan m,1
+63,Dainik Hindustan. ’’,dainik hindustan|dainik hindustan ''|dainik hindustan m,1
+64,Dainik Jagran,dainik jagarn|dainik jagran|dainik jagrna,184
+64,"Dainik Jagran, Hindi daily",dainik jagarn|dainik jagran|dainik jagrna,4
+64,Dainik Jagrna,dainik jagarn|dainik jagran|dainik jagrna,2
+64,Dainik  Jagran,dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagarn,dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagarn. (14/183/18-19-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagarn. (Nr),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran (14/173/19-20-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran (14/25/19-20-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran (14/4/18-19),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran (Moradabad),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran edition,dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran issue dated 2.2.96,dainik jagarn|dainik jagran|dainik jagrna,1
+64,"Dainik Jagran, (Satya Katha) Edition",dainik jagarn|dainik jagran|dainik jagrna,1
+64,"Dainik Jagran, Hindi Daily",dainik jagarn|dainik jagran|dainik jagrna,1
+64,"Dainik Jagran, Hindi Daily edition. (U.P.)",dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran. (14/221/18-19-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran. (14/224/18-19-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran. (14/267/19-20-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran. (14/414/17-18-PCI),dainik jagarn|dainik jagran|dainik jagrna,1
+64,Dainik Jagran. (14/484/18-19-PCT),dainik jagarn|dainik jagran|dainik jagrna,1
+65,"Dainik Jagran, Allahabad, U.P",dainik jagran & allahabad u p|dainik jagran allahabad u p,2
+65,"Dainik Jagran & Allahabad edition, U.P",dainik jagran & allahabad u p|dainik jagran allahabad u p,1
+66,Dainik Jagran and Hindustan,dainik jagran and hindustan|dainik jagran hindustan,2
+66,"Dainik Jagran, Hindustan",dainik jagran and hindustan|dainik jagran hindustan,1
+67,Dainik Jagran Dehradun,dainik jagran dehradoon|dainik jagran dehradun,1
+67,"Dainik Jagran, Dehradoon",dainik jagran dehradoon|dainik jagran dehradun,1
+68,"Dainik Jagran, Haryana. Panipat",dainik jagran haryana panipat|dainik jagran panipat haryana,1
+68,"Dainik Jagran, Panipat, Haryana",dainik jagran haryana panipat|dainik jagran panipat haryana,1
+69,"Dainik Jagran, Hisar, Haryana",dainik jagran hisar haryana|dainik jagran hissar haryana,2
+69,"Dainik Jagran, Hissar,  Haryana",dainik jagran hisar haryana|dainik jagran hissar haryana,1
+69,"Dainik Jagran, Hissar, Haryana",dainik jagran hisar haryana|dainik jagran hissar haryana,1
+70,Dainik Jagran New Delhi,dainik jagran new dehi ''|dainik jagran new delhi,2
+70,"Dainik Jagran, New Dehi. ’’",dainik jagran new dehi ''|dainik jagran new delhi,1
+71,"Dainik Jagran, Noida, U.P",dainik jagran noida|dainik jagran noida u p,2
+71,"Dainik Jagran, Noida (U.P.)",dainik jagran noida|dainik jagran noida u p,1
+72,Dainik Jan Morcha,dainik jan morcha|dainik janmorcha,1
+72,Dainik Janmorcha,dainik jan morcha|dainik janmorcha,1
+73,Dainik Janvani,dainik janvaani|dainik janvani|dainik janvani',7
+73,‘Dainik Janvani’,dainik janvaani|dainik janvani|dainik janvani',2
+73,Dainik Janvaani,dainik janvaani|dainik janvani|dainik janvani',1
+74,Dainik Nav Bharat,dainik nav bharat|dainik nava bharat,3
+74,Dainik Nava Bharat,dainik nav bharat|dainik nava bharat,1
+75,"‘Dainik Navjyoti’, Jodhpur (Raj.)",dainik navjyoti jodhpur ''|dainik navjyoti' jodhpur,2
+75,"Dainik Navjyoti, Jodhpur. ’’",dainik navjyoti jodhpur ''|dainik navjyoti' jodhpur,1
+76,Dainik Prakash Kunj,dainik prakash kunj|dainik prakash kunjt,1
+76,Dainik Prakash Kunjt,dainik prakash kunj|dainik prakash kunjt,1
+77,Dainik Samay,dainik samay|dainik samna,1
+77,Dainik Samna,dainik samay|dainik samna,1
+78,Dainik Shah Times,dainik shah times|dainik shah times '',1
+78,Dainik Shah Times ’’,dainik shah times|dainik shah times '',1
+79,"Dainik U.P. News Express, Gautambudh Nagar, U.P",dainik u p news express gautambudh nagar u p|dainik u p news express noida gautambudh nagar,1
+79,"Dainik U.P. News Express, Noida, Gautambudh Nagar",dainik u p news express gautambudh nagar u p|dainik u p news express noida gautambudh nagar,1
+80,"Dainik U.P. News Express, Noida, Distt-Gautambudh Nagar, U.P",dainik u p news express noida distt gautambudh nagar u p|dainik u p news express noida gautambudh nagar,1
+80,"Dainik U.P. News Express, Noida, Gautambudh Nagar",dainik u p news express noida distt gautambudh nagar u p|dainik u p news express noida gautambudh nagar,1
+81,Dainik Jagran,dainik jagran|dainik jagran'|dainikjagran,184
+81,"Dainik Jagran, Hindi daily",dainik jagran|dainik jagran'|dainikjagran,4
+81,DainikJagran,dainik jagran|dainik jagran'|dainikjagran,3
+81,‘Dainik Jagran’,dainik jagran|dainik jagran'|dainikjagran,2
+81,Dainik  Jagran,dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran (14/173/19-20-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran (14/25/19-20-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran (14/4/18-19),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran (Moradabad),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran edition,dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran issue dated 2.2.96,dainik jagran|dainik jagran'|dainikjagran,1
+81,"Dainik Jagran', Hindi Daily",dainik jagran|dainik jagran'|dainikjagran,1
+81,"Dainik Jagran, (Satya Katha) Edition",dainik jagran|dainik jagran'|dainikjagran,1
+81,"Dainik Jagran, Hindi Daily",dainik jagran|dainik jagran'|dainikjagran,1
+81,"Dainik Jagran, Hindi Daily edition. (U.P.)",dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran. (14/221/18-19-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran. (14/224/18-19-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran. (14/267/19-20-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran. (14/414/17-18-PCI),dainik jagran|dainik jagran'|dainikjagran,1
+81,Dainik Jagran. (14/484/18-19-PCT),dainik jagran|dainik jagran'|dainikjagran,1
+82,"Dainik Jagran, Noida, U.P",dainik jagran noida u p|dainikjagran noida u p,2
+82,"DainikJagran, Noida, U.P",dainik jagran noida u p|dainikjagran noida u p,1
+83,"Dashpur Express, Neemach",dashpur express neemach|dashpur express nemuch,1
+83,"Dashpur Express, Nemuch",dashpur express neemach|dashpur express nemuch,1
+84,"Deccan Chronicle, Secunderabad",deccan chronicle secunderabad|deccan chronicle securderabad,4
+84,"Deccan Chronicle, Secunderabad. (14/308/16-17-PCI)",deccan chronicle secunderabad|deccan chronicle securderabad,1
+84,"Deccan Chronicle, Secunderabad. English daily",deccan chronicle secunderabad|deccan chronicle securderabad,1
+84,"Deccan Chronicle, Securderabad",deccan chronicle secunderabad|deccan chronicle securderabad,1
+85,Deep Sahakari Grih Nirman Samiti,deep sahakari grih nirman samiti|deep sahkari grah nirman samiti|deep sahkari grin nirman samiti,2
+85,Deep Sahkari Grah Nirman Samiti,deep sahakari grih nirman samiti|deep sahkari grah nirman samiti|deep sahkari grin nirman samiti,1
+85,Deep Sahkari Grin Nirman Samiti,deep sahakari grih nirman samiti|deep sahkari grah nirman samiti|deep sahkari grin nirman samiti,1
+86,DhinaThanthi,dhinathanthi|dinathanthi,1
+86,Dinathanthi,dhinathanthi|dinathanthi,1
+87,"Dina Malar Kalaikadir, Tamil Daily",dina malar kalaikadir|dina malar kalaikadir m,1
+87,"Dina Malar Kalaikadir, Tamil Daily M",dina malar kalaikadir|dina malar kalaikadir m,1
+88,"Dinamalar, Madurai. ’’",dinamalar madurai|dinamalar madurai '',2
+88,"Dinamalar, Madurai",dinamalar madurai|dinamalar madurai '',1
+89,"Dinamalar, Tamil Daily, Puducherry",dinamalar puducherry|the dinamalar puducherry,1
+89,"the Dinamalar, Tamil Daily, Puducherry",dinamalar puducherry|the dinamalar puducherry,1
+90,District Congress Committee,dist congress committee|district congress committee,5
+90,Dist. Congress Committee,dist congress committee|district congress committee,1
+91,"Divya Himachal, Kangda",divya himachal kangda|divya himachal kangra,1
+91,"Divya Himachal, Kangra",divya himachal kangda|divya himachal kangra,1
+92,Dopahar Ka Saamna,dopahar ka saamna|dopahar ka samna,1
+92,Dopahar Ka Samna,dopahar ka saamna|dopahar ka samna,1
+93,"Eenadu, Telegu Daily",eenadu telegu|eenadu telgu,1
+93,"Eenadu, Telgu Daily",eenadu telegu|eenadu telgu,1
+94,Election Commission of India,election commission india|the election commission india,77
+94,the Election Commission of India,election commission india|the election commission india,19
+94,"Election Commission of India regarding Paid News in General election- 2014, UP",election commission india|the election commission india,16
+94,Election Commission of India regarding Paid News in General Election-2014,election commission india|the election commission india,9
+94,The Election Commission of India,election commission india|the election commission india,1
+95,the Executive Committee,executive committee|the executive committee,2
+95,Executive Committee,executive committee|the executive committee,1
+96,Free Press Journal,free press journal|free press journal 1,2
+96,Free Press Journal. 1,free press journal|free press journal 1,1
+97,Gana-shakti,gana shakti|ganashakti,1
+97,Ganashakti,gana shakti|ganashakti,1
+98,Gauri Lankeshara Lankesh Bangaluru Patrike,gauri lankeshara lankesh bangaluru patrike|lankeshara gauri lankesh patrike bangaluru,1
+98,"Lankeshara Gauri Lankesh Patrike, Bangaluru",gauri lankeshara lankesh bangaluru patrike|lankeshara gauri lankesh patrike bangaluru,1
+99,"General Secretary, Popular Front of India, Kalindi Kunj",general secretary popular front india kalindi kunj|the general secretary popular front india kalindi kunj,10
+99,"The General Secretary, Popular Front of India, Kalindi Kunj",general secretary popular front india kalindi kunj|the general secretary popular front india kalindi kunj,2
+100,Government of K,government k|government m|government n|government u,3
+100,Government of M,government k|government m|government n|government u,1
+100,Government of N,government k|government m|government n|government u,1
+100,Government of U,government k|government m|government n|government u,1
+101,"Gujarat Ahmedabad, Samachar, Gujrat",gujarat ahmedabad samachar gujrat|gujarat samachar ahmedabad gujarat|the gujarat samachar ahmedabad gujrat,1
+101,"Gujarat Samachar, Ahmedabad, Gujarat",gujarat ahmedabad samachar gujrat|gujarat samachar ahmedabad gujarat|the gujarat samachar ahmedabad gujrat,1
+101,"the Gujarat Samachar, Ahmedabad, Gujrat",gujarat ahmedabad samachar gujrat|gujarat samachar ahmedabad gujarat|the gujarat samachar ahmedabad gujrat,1
+102,"Gujarat Samachar, Ahmedabad",gujarat samachar ahmedabad|the gujarat samachar ahmedabad,7
+102,"The Gujarat Samachar, Ahmedabad",gujarat samachar ahmedabad|the gujarat samachar ahmedabad,1
+103,Hai Bangalore,hai bangalore|hai bangalore'|hai bengalore|hi bangalore,2
+103,Hai Bengalore,hai bangalore|hai bangalore'|hai bengalore|hi bangalore,1
+103,Hi Bangalore,hai bangalore|hai bangalore'|hai bengalore|hi bangalore,1
+103,Hi Bangalore (14/200/17-18-PCI),hai bangalore|hai bangalore'|hai bengalore|hi bangalore,1
+103,‘Hai Bangalore’,hai bangalore|hai bangalore'|hai bengalore|hi bangalore,1
+104,The Hindustan Times,hindustan the times|the hindustan times|the hindustan times n d,63
+104,the Hindustan Times,hindustan the times|the hindustan times|the hindustan times n d,3
+104,The  Hindustan Times,hindustan the times|the hindustan times|the hindustan times n d,2
+104,"The Hindustan Times, English Daily",hindustan the times|the hindustan times|the hindustan times n d,2
+104,"The Hindustan Times, N.D",hindustan the times|the hindustan times|the hindustan times n d,2
+104,Hindustan The Times,hindustan the times|the hindustan times|the hindustan times n d,1
+104,"The Hindustan Times issue dated Sept. 18, 1988",hindustan the times|the hindustan times|the hindustan times n d,1
+104,The Hindustan Times. (14/199/18-19-PCI),hindustan the times|the hindustan times|the hindustan times n d,1
+104,The Hindustan Times. (14/386/17-18-PCI),hindustan the times|the hindustan times|the hindustan times n d,1
+104,"the Hindustan Times, English daily",hindustan the times|the hindustan times|the hindustan times n d,1
+105,I-Next,i next|i next',1
+105,‘I-Next’,i next|i next',1
+106,Indian Association,indian association|indian tea association,1
+106,Indian Tea Association,indian association|indian tea association,1
+107,Intezamia Committee,intezamia committee|intzamia committee,1
+107,Intzamia Committee,intezamia committee|intzamia committee,1
+108,"Jagbani, Jalandhar, Punjab",jagbani jalandhar punjab|jagbani punjabi jalandhar,1
+108,"Jagbani, Punjabi Daily, Jalandhar",jagbani jalandhar punjab|jagbani punjabi jalandhar,1
+109,Jan Madhyam,jan madhyam|janamadhyam,1
+109,"Janamadhyam, Marathi Daily",jan madhyam|janamadhyam,1
+110,Jan Sandesh Times,jan sandesh times|jansandesh times,5
+110,Jansandesh Times,jan sandesh times|jansandesh times,2
+111,Jansatta,jan satta|jansatta,15
+111,"Jansatta, Hindi Daily",jan satta|jansatta,3
+111,Jan-satta,jan satta|jansatta,2
+111,"Jan-satta regarding an editorial written on the topic 'Sati' on September 18, 1987",jan satta|jansatta,1
+111,"Jansatta, Hindi daily",jan satta|jansatta,1
+112,Jana Mitra,jana mitra|janamitra,1
+112,Janamitra,jana mitra|janamitra,1
+113,Jansatta,jansatta|jansattta,15
+113,"Jansatta, Hindi Daily",jansatta|jansattta,3
+113,"Jansatta, Hindi daily",jansatta|jansattta,1
+113,Jansattta,jansatta|jansattta,1
+114,"Karavali Munjavu, Karwar",karavali munjavu karwar|karawali munjava karwar,2
+114,"Karawali Munjava, Karwar",karavali munjavu karwar|karawali munjava karwar,1
+115,"Kashmir Times, Jammu (J&K)",kash mir times jammu|kashmir times jammu,4
+115,"Kash-mir Times, Jammu",kash mir times jammu|kashmir times jammu,1
+115,"Kashmir Times, Jammu",kash mir times jammu|kashmir times jammu,1
+116,Khabere Aaj Tak,khabere aaj tak|khabre aaj tak,1
+116,Khabre Aaj Tak,khabere aaj tak|khabre aaj tak,1
+117,"Kumari Shobha Kerandlaje, Bangaluru",kumari shobha bangaluru kerandlaje|kumari shobha kerandlaje bangaluru,3
+117,Kumari Shobha Bangaluru Kerandlaje,kumari shobha bangaluru kerandlaje|kumari shobha kerandlaje bangaluru,1
+118,Lankesh Patrika,lankesh patrika|lankesh patrike,4
+118,Lankesh Patrike,lankesh patrika|lankesh patrike,3
+119,"Lankesh Patrika, Kannada Weekly",lankesh patrika kannada|lankesh patrike kannad,1
+119,"Lankesh Patrike, Kannad Weekly",lankesh patrika kannada|lankesh patrike kannad,1
+120,Lankesh Patrike,lankesh patrike|lankesh patrike '',3
+120,Lankesh Patrike. ’’,lankesh patrike|lankesh patrike '',2
+121,Lokshahi Varta,lokshahi varta|lokshahi warta,2
+121,Lokshahi Warta,lokshahi varta|lokshahi warta,1
+122,Malai Malar,maalai malar|malai malar,2
+122,Maalai Malar. (14/400/18-19-PCI),maalai malar|malai malar,1
+123,"Maharashtra Times, Bombay",maharashtra times bombay|maharashtra times fort bombay,3
+123,"Maharashtra Times, Marathi Daily, Fort, Bombay",maharashtra times bombay|maharashtra times fort bombay,1
+124,Malai Murasu,malai marasu|malai murasu,2
+124,Malai Marasu,malai marasu|malai murasu,1
+125,Malayala Manorama,malayala manorama|malayalam manorama|malayalamanorama,5
+125,Malayala Manorama Daily,malayala manorama|malayalam manorama|malayalamanorama,1
+125,MalayalaManorama Daily,malayala manorama|malayalam manorama|malayalamanorama,1
+125,Malayalam Manorama. (14/474/17-18-PCI),malayala manorama|malayalam manorama|malayalamanorama,1
+126,"Malayala Manorama, Kannur",malayala manorama kannur|malayala manorama kannur '',1
+126,"Malayala Manorama, Kannur. ’’",malayala manorama kannur|malayala manorama kannur '',1
+127,"Mandakini Dhara, Hindi daily of Banda, M.P",mandakini dhara banda m p|mandakini dhara banda u p,1
+127,"Mandakini Dhara, Hindi daily of Banda, U.P",mandakini dhara banda m p|mandakini dhara banda u p,1
+128,Maru lahar,maru lahar|maru lehar,1
+128,Maru lehar,maru lahar|maru lehar,1
+129,"Meghalaya Guardian, Shillong",meghalaya guardian shillong|the meghalaya guardian shillong,1
+129,"the Meghalaya Guardian, Shillong",meghalaya guardian shillong|the meghalaya guardian shillong,1
+130,Mid Day,mid day|mid day',4
+130,Mid-Day,mid day|mid day',3
+130,Mid - Day,mid day|mid day',1
+130,Mid- Day,mid day|mid day',1
+130,Mid-Day. (14/589/18-19-PCI),mid day|mid day',1
+130,‘Mid-Day’,mid day|mid day',1
+131,Mumbai Mirror,mirror mumbai|mumbai mirror|mumbai mirror',9
+131,Mirror Mumbai,mirror mumbai|mumbai mirror|mumbai mirror',1
+131,‘Mumbai Mirror’,mirror mumbai|mumbai mirror|mumbai mirror',1
+132,"Miss Pratibha Chauhan Assistant Professor, Department of Economics, Maharani Laxmibai Arts & Commerce College",miss pratibha chauhan assistant professor department economics maharani laxmibai arts & commerce college|miss pratibha chauhan asstt professor deptt economics maharani laxmibai arts & commerce college,1
+132,"Miss Pratibha Chauhan, Asstt. Professor, Deptt. of Economics, Maharani Laxmibai Arts & Commerce College",miss pratibha chauhan assistant professor department economics maharani laxmibai arts & commerce college|miss pratibha chauhan asstt professor deptt economics maharani laxmibai arts & commerce college,1
+133,Nai Duniya,nai dunia|nai duniya,4
+133,Nai Dunia,nai dunia|nai duniya,2
+133,Nai Duniya (week-ly),nai dunia|nai duniya,2
+134,"Nai Dunia, Indore, M.P",nai dunia indore m p|nai duniya indore m p,1
+134,"Nai Duniya,  Indore, M.P",nai dunia indore m p|nai duniya indore m p,1
+135,Nakheeran,nakheeran|nakkheeran,1
+135,Nakkheeran,nakheeran|nakkheeran,1
+136,Nakkheeran,nakkheeran|nakkheran,1
+136,Nakkheran. (14/378/18-19-PCI),nakkheeran|nakkheran,1
+137,"Namadhu Manasatchi, Puducherry",namadhu manasatchi puducherry|namadu manasatchi puducherry,1
+137,Namadu Manasatchi Puducherry,namadhu manasatchi puducherry|namadu manasatchi puducherry,1
+138,Nav Bharat Times,nav bharat times|nav bharat times',28
+138,Nav Bharat Times edition,nav bharat times|nav bharat times',1
+138,"Nav Bharat Times, Hindi Daily",nav bharat times|nav bharat times',1
+138,"Nav Bharat Times, Hindi daily",nav bharat times|nav bharat times',1
+138,Nav-bharat Times,nav bharat times|nav bharat times',1
+138,‘Nav Bharat Times’,nav bharat times|nav bharat times',1
+139,(b) Nav Duniya Edition,nav dunia|nav duniya,1
+139,Nav Dunia,nav dunia|nav duniya,1
+139,Nav Duniya,nav dunia|nav duniya,1
+140,'Nav Bharat Times','nav bharat times'|navbharat times|navbhart times,8
+140,Navbharat Times,'nav bharat times'|navbharat times|navbhart times,8
+140,Navbharat Times (Mumbai). (14/193/17-18-PCI),'nav bharat times'|navbharat times|navbhart times,1
+140,Navbharat Times. (14/375/18-19-PCI),'nav bharat times'|navbharat times|navbhart times,1
+140,Navbhart Times,'nav bharat times'|navbharat times|navbhart times,1
+141,New Indian Express,new indian express|the new indian express,3
+141,The New Indian Express,new indian express|the new indian express,3
+141,The New Indian Express.),new indian express|the new indian express,1
+142,"New Indian Express, Coimbatore",new indian express coimbatore|the new indian express coimbatore,1
+142,"The New Indian Express, Coimbatore",new indian express coimbatore|the new indian express coimbatore,1
+143,Daily News & Analysis (DNA),news & analysis|news & analysis',1
+143,Daily News & Analysis’ (DNA),news & analysis|news & analysis',1
+144,Nishpaksh Pratidin,nishpaksh pratidin|nishpaksha pratidin,4
+144,"Nishpaksh, Pratidin",nishpaksh pratidin|nishpaksha pratidin,1
+144,"Nishpaksha Pratidin, Hindi daily",nishpaksh pratidin|nishpaksha pratidin,1
+145,"Oriya Samaya, Bhubaneswar",oriya samaya bhubaneswar|samay bhubaneswar orissa,1
+145,"Samay, Bhubaneswar, Orissa",oriya samaya bhubaneswar|samay bhubaneswar orissa,1
+146,"Our Leader, Allahabad",our leader allahabad|our leader allahabad u p,2
+146,"Our Leader, Allahabad, U.P",our leader allahabad|our leader allahabad u p,1
+146,"Our Leader, Allahabad. (U.P.)",our leader allahabad|our leader allahabad u p,1
+147,"/ Owner/Publisher/Printer, Hello Khelaru  weekly, Mehsana, Gujarat",owner publisher printer hello khelaru gujarat|owner publisher printer hello khelaru mehsana gujarat,1
+147,"/Owner/Publisher/Printer, Hello Khelaru, Gujarat",owner publisher printer hello khelaru gujarat|owner publisher printer hello khelaru mehsana gujarat,1
+148,Panchjanya,panchajanya|panchjanya,2
+148,Panchajanya Weekly,panchajanya|panchjanya,1
+149,"Patrika, Indore, M.P",patrika indore m p|patrika indore mp,3
+149,"Patrika, Indore, MP",patrika indore m p|patrika indore mp,1
+150,"Police, Special Branch 'I' CID, Bombay",police special branch 'i' cid bombay|police special branch cid bombay,1
+150,"Police, Special Branch (I) CID Bombay",police special branch 'i' cid bombay|police special branch cid bombay,1
+150,"Police, Special Branch (I), CID, Bombay",police special branch 'i' cid bombay|police special branch cid bombay,1
+151,Prabhat Khabar,prabhar khabar|prabhat khabar,19
+151,Prabhar Khabar,prabhar khabar|prabhat khabar,1
+151,Prabhat Khabar. (14/333/18-19-PCI),prabhar khabar|prabhat khabar,1
+151,Prabhat Khabar. (14/405/18-19-PCI),prabhar khabar|prabhat khabar,1
+151,Prabhat Khabar. (14/422/17-18-PCI),prabhar khabar|prabhat khabar,1
+152,Prabhat Khabar,prabhat khabar|prabhat khabar',19
+152,Prabhat Khabar' (Hindi Daily),prabhat khabar|prabhat khabar',1
+152,Prabhat Khabar. (14/333/18-19-PCI),prabhat khabar|prabhat khabar',1
+152,Prabhat Khabar. (14/405/18-19-PCI),prabhat khabar|prabhat khabar',1
+152,Prabhat Khabar. (14/422/17-18-PCI),prabhat khabar|prabhat khabar',1
+153,Pragativadi,pragatibadi|pragativadi,2
+153,Pragatibadi,pragatibadi|pragativadi,1
+154,"Pragativadi, Bhubaneswar, Orissa",pragativadi bhubaneswar orissa|pragativadi oriya bhubaneswar orissa,1
+154,"Pragativadi, Oriya daily, Bhubaneswar, Orissa",pragativadi bhubaneswar orissa|pragativadi oriya bhubaneswar orissa,1
+155,"Prameya, Bhubaneshwar, Odissa",prameya bhubaneshwar odissa|samaya bhubaneshwar odissa,1
+155,"Samaya, Bhubaneshwar, Odissa",prameya bhubaneshwar odissa|samaya bhubaneshwar odissa,1
+156,"Punjab Kesari, Jalandhar, Punjab",punjab jalandhar kesari punjab|punjab kesari jalandhar punjab,2
+156,"Daily Punjab Jalandhar, Kesari, Punjab",punjab jalandhar kesari punjab|punjab kesari jalandhar punjab,1
+157,Punjab Kesari,punjab kesar|punjab kesari,34
+157,Punjab  Kesari,punjab kesar|punjab kesari,1
+157,Punjab Kesar. (14/222/18-19-PCI),punjab kesar|punjab kesari,1
+157,Punjab Kesari regarding obscene writings,punjab kesar|punjab kesari,1
+157,"Punjab Kesari, Hindi Daily",punjab kesar|punjab kesari,1
+157,Punjab Kesari. (14/178/18-19-PCI),punjab kesar|punjab kesari,1
+158,"Punjab Kesari, Jalandhar",punjab kesari jalandhar|punjab kesari jallandhar,3
+158,"Punjab Kesari, Jallandhar",punjab kesari jalandhar|punjab kesari jallandhar,2
+158,"Punjab Kesari, Jalandhar (Punjab)",punjab kesari jalandhar|punjab kesari jallandhar,1
+159,Qaumi Awaz,qaumi awaz|quami awaz,1
+159,"Qaumi Awaz, Urdu daily",qaumi awaz|quami awaz,1
+159,Quami Awaz,qaumi awaz|quami awaz,1
+159,"Quami Awaz, Urdu Daily",qaumi awaz|quami awaz,1
+160,Raj Express,raj express|suraj express,5
+160,Raj  Express,raj express|suraj express,2
+160,"Raj Express, Hindi Daily",raj express|suraj express,1
+160,Suraj Express,raj express|suraj express,1
+161,"Raj Express, Indore",raj express indore|raj express indore m p,1
+161,"Raj Express, Indore, M.P",raj express indore|raj express indore m p,1
+162,"Rajasthan Patrika, Jaipur",rajashtan patrika jaipur|rajasthan jaipur patrika|rajasthan patrika jaipur,6
+162,"Rajashtan Patrika, Jaipur (Rajasthan.)",rajashtan patrika jaipur|rajasthan jaipur patrika|rajasthan patrika jaipur,1
+162,Rajasthan Jaipur Patrika,rajashtan patrika jaipur|rajasthan jaipur patrika|rajasthan patrika jaipur,1
+162,Rajasthan Patrika of Jaipur,rajashtan patrika jaipur|rajasthan jaipur patrika|rajasthan patrika jaipur,1
+163,Rajasthan Patrika,rajasthan patrika|rajasthan patrika',14
+163,Rajasthan  Patrika,rajasthan patrika|rajasthan patrika',1
+163,Rajasthan Patrika. (14/215/18-19-PCI),rajasthan patrika|rajasthan patrika',1
+163,Rajasthan Patrika. (14/657/18-19-PCI),rajasthan patrika|rajasthan patrika',1
+163,Rajasthan Patrika. (Censure),rajasthan patrika|rajasthan patrika',1
+163,‘Rajasthan Patrika’,rajasthan patrika|rajasthan patrika',1
+164,Ranchi Express,ranchi ex press|ranchi express,3
+164,"Ranchi Express, Hindi daily",ranchi ex press|ranchi express,3
+164,Ranchi Ex-press,ranchi ex press|ranchi express,1
+165,"Rashtriya Sahara, Noida",rashtriya sahara noida|rashtriya sahara noida u p,4
+165,"Rashtriya Sahara, Noida, U.P",rashtriya sahara noida|rashtriya sahara noida u p,1
+166,Ratanagiri Times,ratanagiri times|ratnagiri times,1
+166,Ratnagiri Times,ratanagiri times|ratnagiri times,1
+167,Royal Bulletin,royal bul letin|royal bulletin,4
+167,Royal Bul-letin,royal bul letin|royal bulletin,1
+167,"Royal Bul-letin, Hindi Daily",royal bul letin|royal bulletin,1
+168,Saama,saama|saamna,1
+168,Saamna,saama|saamna,1
+168,"Saamna, Marathi Daily",saama|saamna,1
+169,Sakal,sakaal|sakal,2
+169,Sakaal,sakaal|sakal,1
+169,"Sakal, Marathi  Daily",sakaal|sakal,1
+170,Samaj,samaj|samaja,1
+170,Samaja,samaj|samaja,1
+171,"Samaj, Bhubaneshwar, Odissa",samaj bhubaneshwar odissa|samaya bhubaneshwar odissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa,1
+171,"Samaya, Bhubaneshwar, Odissa",samaj bhubaneshwar odissa|samaya bhubaneshwar odissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa,1
+171,"Sambad,  Bhubaneshwar, Orissa",samaj bhubaneshwar odissa|samaya bhubaneshwar odissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa,1
+171,"Sambad, Bhubaneshwar, Odissa",samaj bhubaneshwar odissa|samaya bhubaneshwar odissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa,1
+172,"Samaj, Cuttack",samaj cuttack|samaja cuttack,1
+172,"Samaja, Cuttack",samaj cuttack|samaja cuttack,1
+173,Semariya Express,samariya express|sameria express|semariya express,2
+173,"""Semariya Express""",samariya express|sameria express|semariya express,1
+173,Samariya Express,samariya express|sameria express|semariya express,1
+173,Sameria Express,samariya express|sameria express|semariya express,1
+174,"Samay, Bhubaneswar, Orissa",samay bhubaneswar orissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa|sambad bhubaneswar orissa,1
+174,"Sambad,  Bhubaneshwar, Orissa",samay bhubaneswar orissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa|sambad bhubaneswar orissa,1
+174,"Sambad, Bhubaneshwar, Odissa",samay bhubaneswar orissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa|sambad bhubaneswar orissa,1
+174,"Sambad, Bhubaneswar,  Orissa",samay bhubaneswar orissa|sambad bhubaneshwar odissa|sambad bhubaneshwar orissa|sambad bhubaneswar orissa,1
+175,Sambad Pratidin,sambad pratidin|sambad protidin|sangbad pratidin,2
+175,Sambad Protidin,sambad pratidin|sambad protidin|sangbad pratidin,1
+175,Sangbad Pratidin,sambad pratidin|sambad protidin|sangbad pratidin,1
+176,Saamna,saamna|samna,1
+176,"Saamna, Marathi Daily",saamna|samna,1
+176,Samna,saamna|samna,1
+177,Samyukta Karnataka,samyukta karnataka|samyutka karnataka,1
+177,Samyutka Karnataka,samyukta karnataka|samyutka karnataka,1
+178,"Sandesh, Ahmedabad, Gujarat",sandesh ahmedabad gujarat|sandesh gujarati ahmedabad|sandesh' gujarati ahmedabad,1
+178,"Sandesh, Gujarati Daily, Ahmedabad",sandesh ahmedabad gujarat|sandesh gujarati ahmedabad|sandesh' gujarati ahmedabad,1
+178,"Sandesh, Gujarati daily, Ahmedabad",sandesh ahmedabad gujarat|sandesh gujarati ahmedabad|sandesh' gujarati ahmedabad,1
+178,"‘Sandesh’, Gujarati Daily, Ahmedabad",sandesh ahmedabad gujarat|sandesh gujarati ahmedabad|sandesh' gujarati ahmedabad,1
+179,"Sandh Dainik, 6 PM, Indore, M.P",sandh dainik 6 pm indore m p|sandhya dainik 6 pm indore m p,1
+179,"Sandhya Dainik 6 PM,  Indore, M.P",sandh dainik 6 pm indore m p|sandhya dainik 6 pm indore m p,1
+180,"Sanj Samachar,  Rajkot, Gujarat",sanj samachar rajkot gujarat|sanjh samachar rajkot gujarat,1
+180,"Sanjh Samachar, Rajkot, Gujarat",sanj samachar rajkot gujarat|sanjh samachar rajkot gujarat,1
+181,"Satyapur Times Weekly, Jalore",satyapur times jallore|satyapur times jalore,1
+181,"Satyapur Times, Jallore",satyapur times jallore|satyapur times jalore,1
+182,Seema Aur Sandesh,seema aur sandesh|seema sandesh jaipur,1
+182,"Seema Sandesh, Jaipur",seema aur sandesh|seema sandesh jaipur,1
+182,“Seema Sandesh” Jaipur,seema aur sandesh|seema sandesh jaipur,1
+183,"Sh. D. D. Agarwal, General Secretary, Bharatiya Jana Sangh, Calcutta",sh d d agarwal general secretary akhil bhartiya jana sangh calcutta|sh d d agarwal general secretary bharatiya jana sangh calcutta|sh d d aggarwal general secretary akhil bhartiya jana sangh calcutta,2
+183,"Sh. D. D. Agarwal, General Secretary, Akhil Bhartiya Jana Sangh, Calcutta",sh d d agarwal general secretary akhil bhartiya jana sangh calcutta|sh d d agarwal general secretary bharatiya jana sangh calcutta|sh d d aggarwal general secretary akhil bhartiya jana sangh calcutta,1
+183,"Sh. D.D. Aggarwal, General Secretary, Akhil Bhartiya Jana Sangh, Calcutta",sh d d agarwal general secretary akhil bhartiya jana sangh calcutta|sh d d agarwal general secretary bharatiya jana sangh calcutta|sh d d aggarwal general secretary akhil bhartiya jana sangh calcutta,1
+184,"Sh. Jagat Ram Tripathy, Advocate",sh jagat ram tripathy advocate|sh jagat ram tripathy advocate banda,1
+184,"Sh. Jagat Ram Tripathy, Advocate of Banda",sh jagat ram tripathy advocate|sh jagat ram tripathy advocate banda,1
+185,"Sh. K.C John, Direc-tor, Institute of Journalism, Thiruvananthapuram",sh k c john direc tor institute journalism thiruvananthapuram|sh k c john director institute journalism thiruvananthapuram|the sh k c john director institute journalism thiruvananthapuram,1
+185,"Sh. K.C. John, Director Institute of Journalism, Thiruvananthapuram",sh k c john direc tor institute journalism thiruvananthapuram|sh k c john director institute journalism thiruvananthapuram|the sh k c john director institute journalism thiruvananthapuram,1
+185,"Sh.K.C John, Direc-tor, Institute of Journalism, Thiruvananthapuram",sh k c john direc tor institute journalism thiruvananthapuram|sh k c john director institute journalism thiruvananthapuram|the sh k c john director institute journalism thiruvananthapuram,1
+185,"the Sh. K.C. John, Director Institute of Journalism, Thiruvananthapuram",sh k c john direc tor institute journalism thiruvananthapuram|sh k c john director institute journalism thiruvananthapuram|the sh k c john director institute journalism thiruvananthapuram,1
+186,"Sh. Kalyan Sen Gupta, Principal, Kamla Devi Sangeet Mahavidhayalaya",sh kalyan se n gupta principal kamla devi sangeet mahavidhayala|sh kalyan sen gupta principal kamla devi sangeet mahavidhayalaya,1
+186,"Sh. Kalyan Sén Gupta, Principal, Kamla Devi Sangeet Mahavidhayala",sh kalyan se n gupta principal kamla devi sangeet mahavidhayala|sh kalyan sen gupta principal kamla devi sangeet mahavidhayalaya,1
+187,"Sh. R L Kain, General Secy. Dr. BR Ambedkar Vichar Manch",sh r l kain general secretary dr b r ambedkar vichar manch|sh r l kain general secy dr br ambedkar vichar manch,2
+187,"Sh. R.L. Kain, General Secretary, Dr. B.R. Ambedkar Vichar Manch",sh r l kain general secretary dr b r ambedkar vichar manch|sh r l kain general secy dr br ambedkar vichar manch,1
+188,Sh. Ram Kripal,sh ram kirpal|sh ram kripal,2
+188,Sh. Ram Kirpal,sh ram kirpal|sh ram kripal,1
+189,Shah Times Meerut (U.P.),shah times meerut|times shah meerut,1
+189,"Times, Shah Meerut",shah times meerut|times shah meerut,1
+190,Shiromani Gurudwara Prabandhak Committee,shiromani gurudwara prabandhak committee|shiromani gurudwara prabhandak committee|shiromani gurudwara prabhandhak committee,1
+190,Shiromani Gurudwara Prabhandak Committee,shiromani gurudwara prabandhak committee|shiromani gurudwara prabhandak committee|shiromani gurudwara prabhandhak committee,1
+190,Shiromani Gurudwara Prabhandhak Committee,shiromani gurudwara prabandhak committee|shiromani gurudwara prabhandak committee|shiromani gurudwara prabhandhak committee,1
+191,"States-man, English daily, Calcutta",states man calcutta|the states man calcutta,1
+191,"The States-man, Calcutta",states man calcutta|the states man calcutta,1
+192,Supreme Court New Delhi of India,supreme court new delhi india|supreme new court india delhi,2
+192,"Supreme New Court of India, of Delhi",supreme court new delhi india|supreme new court india delhi,1
+193,Swatantra Chetna,swantantra chetna|swatantra chetna,2
+193,Swantantra Chetna,swantantra chetna|swatantra chetna,1
+194,Swatantra Chetna,swatantra chetna|swatantra chetna '',2
+194,Swatantra Chetna ’’,swatantra chetna|swatantra chetna '',1
+195,Tamiz Murasu,tamil murasu|tamiz murasu,2
+195,Tamil Murasu,tamil murasu|tamiz murasu,1
+195,Tamil Murasu for allegedly publishing Paid News during General Elections-2014 in the garb of news,tamil murasu|tamiz murasu,1
+196,Tamiz Murasu,tamiz murasu|tamizh murasu,2
+196,Tamizh Murasu. (14/88/17-18-PCI),tamiz murasu|tamizh murasu,1
+197,Tarun Bharat,tarun bharat|taun bharat',6
+197,Tarun Bharat edition,tarun bharat|taun bharat',1
+197,Tarun Bharat issue dated 21.2.97,tarun bharat|taun bharat',1
+197,Tarun Bharat issue dated 22.2.97,tarun bharat|taun bharat',1
+197,‘Taun Bharat’,tarun bharat|taun bharat',1
+198,"The Telegraph, Calcutta",telegraph calcutta|the telegraph calcutta,9
+198,"The Telegraph, Calcutta issue dated February. 9-10, 1988",telegraph calcutta|the telegraph calcutta,1
+198,"daily Telegraph, Calcutta, issue dated 24.7.1988",telegraph calcutta|the telegraph calcutta,1
+199,Thanvi Muzaffarnagar Times,thanvi muzaffar nagar times|thanvi muzaffarnagar times,5
+199,"Thanvi Muzaffar-nagar Times, Hindi Weekly",thanvi muzaffar nagar times|thanvi muzaffarnagar times,1
+200,The Asian Age,the asian age|the asian age',13
+200,"""The Asian Age'",the asian age|the asian age',1
+201,The Dainik Hindustan,the dainik hindustan|the hindustan dainik,1
+201,The Hindustan Dainik,the dainik hindustan|the hindustan dainik,1
+202,The Economic Times,the economic times|the economic times ''|the economics times,8
+202,The Economic Times. ’’,the economic times|the economic times ''|the economics times,1
+202,The Economic times. (14/243/18-19-PCI),the economic times|the economic times ''|the economics times,1
+202,The Economics Times,the economic times|the economic times ''|the economics times,1
+203,The Hindustan Times. ’’ Dismissed-not,the hindustan times '' dismissed not|the times india '' dismissed not,1
+203,The Times of India. ’’ Dismissed-not,the hindustan times '' dismissed not|the times india '' dismissed not,1
+204,The Indian Express,the indian express|the indian express ''|the new indian express,20
+204,The New Indian Express,the indian express|the indian express ''|the new indian express,3
+204,The Indian Express Edition,the indian express|the indian express ''|the new indian express,1
+204,The Indian Express. (14/418/17-18-PC1),the indian express|the indian express ''|the new indian express,1
+204,The Indian Express. (14/473/18-19-PCI),the indian express|the indian express ''|the new indian express,1
+204,The Indian Express. ’’,the indian express|the indian express ''|the new indian express,1
+204,The New Indian Express.),the indian express|the indian express ''|the new indian express,1
+204,the Indian Express,the indian express|the indian express ''|the new indian express,1
+205,The New Indian Express,the indian express pune|the new indian express,3
+205,"The Indian Express, Pune",the indian express pune|the new indian express,1
+205,The New Indian Express.),the indian express pune|the new indian express,1
+206,"The Navhind Times, Panjim",the navhind times panjim|the navhind times panjim goa,1
+206,"The Navhind Times, Panjim, Goa",the navhind times panjim|the navhind times panjim goa,1
+207,The New Indian Express Banglore. (14/174/17-18-PCT),the new indian express bangaluru|the new indian express banglore,1
+207,"The New Indian Express, Bangaluru",the new indian express bangaluru|the new indian express banglore,1
+208,The Patriot of India,the patriot india|the patriots india,1
+208,The Patriots of India,the patriot india|the patriots india,1
+209,The Pioneer,the pioneer|the pioneer',21
+209,"""The Pioneer' English Daily",the pioneer|the pioneer',1
+209,The Pioneer Edition,the pioneer|the pioneer',1
+210,"the Principal, Khalsa College",the principal khalsa college|the principal khasla college,1
+210,"the Principal, Khasla College",the principal khalsa college|the principal khasla college,1
+211,"the Public Relations Offcier, Municipal Corporation",the public relations offcier municipal corporation|the public relations offcier municipal corporation gwalior mp,1
+211,"the Public Relations Offcier, Municipal Corporation of Gwalior, MP",the public relations offcier municipal corporation|the public relations offcier municipal corporation gwalior mp,1
+212,The Statesman,the statesman|the statesman',9
+212,The Statesman dated 25.1.99,the statesman|the statesman',1
+212,The Statesman. (14/252/17-18-PCI),the statesman|the statesman',1
+212,‘The Statesman’,the statesman|the statesman',1
+213,The Sunday Ob-server,the sunday ob server|the sunday observer,1
+213,The Sunday Observer,the sunday ob server|the sunday observer,1
+214,The Telegraph,the telegraph|the telegraph',8
+214,"The Telegraph' issue dated 25.4.89, Calcutta",the telegraph|the telegraph',1
+214,The Telegraph' issue dated 7.4.88,the telegraph|the telegraph',1
+215,The Times of India,the times india|the times india ''|thetimes india,104
+215,The Times of India. ’’,the times india|the times india ''|thetimes india,4
+215,The Times of India edition,the times india|the times india ''|thetimes india,3
+215,TheTimes of India,the times india|the times india ''|thetimes india,2
+215,The Times  of India,the times india|the times india ''|thetimes india,1
+215,The Times Of India,the times india|the times india ''|thetimes india,1
+215,The Times of  India,the times india|the times india ''|thetimes india,1
+215,The Times of India (Mah.),the times india|the times india ''|thetimes india,1
+215,"The Times of India issue dated May 10, 1990",the times india|the times india ''|thetimes india,1
+215,The Times of India regarding publication of news item supplied by Press Trust of India,the times india|the times india ''|thetimes india,1
+215,The Times of India. (14/47/18-19-PCT),the times india|the times india ''|thetimes india,1
+215,The Times of India. (14/93/18-19-PCI),the times india|the times india ''|thetimes india,1
+215,the Times of India,the times india|the times india ''|thetimes india,1
+215,the Times of India (14/490/18-19-PCI),the times india|the times india ''|thetimes india,1
+216,"The Times of India, Bangaluru",the times india bangalore|the times india bangaluru,2
+216,The Times of India; Bangalore,the times india bangalore|the times india bangaluru,1
+217,"The Times of India, Jaipur",the times india jaipur|times india jaipur,1
+217,"Times of India, Jaipur",the times india jaipur|times india jaipur,1
+218,The Times of India New Delhi issue dated 27.10.1991,the times india new delhi|times india new delhi,1
+218,"The Times of India, New  Delhi",the times india new delhi|times india new delhi,1
+218,Times of India New Delhi,the times india new delhi|times india new delhi,1
+219,Times of India,times india|times india',41
+219,‘Times of India’,times india|times india',2
+219,Times of India edition,times india|times india',1
+219,Times of India regarding publication of personal court case proceedings,times india|times india',1
+219,Times of India. (14/245/18-19-PCT),times india|times india',1
+219,Times of India. (14/433/18-19-PCI),times india|times india',1
+219,Times of India. (References received from Ministry of Information & Broadcasting),times india|times india',1
+220,Vartha,vaartha|vartha,2
+220,Vaartha Daily,vaartha|vartha,1
+220,"Vaartha, Telugu daily",vaartha|vartha,1
+220,Vartha Daily,vaartha|vartha,1
+221,"Vidarbha Chan-dika, Weekly",vidarbha chan dika|vidarbha chandika|vidharbha chandika,1
+221,Vidarbha Chandika,vidarbha chan dika|vidarbha chandika|vidharbha chandika,1
+221,"Vidharbha Chandika, Hindi Weekly",vidarbha chan dika|vidarbha chandika|vidharbha chandika,1
+222,"Vidarbha Chandika, Hindi weekly of Nagpur",vidarbha chandika nagpur|vidharbha chandika nagpur,1
+222,"Vidharbha Chandika, Hindi weekly of Nagpur",vidarbha chandika nagpur|vidharbha chandika nagpur,1
