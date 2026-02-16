@@ -64,42 +64,42 @@ cluster_id,cluster_size,variant,canonical
 4,10,"Dainik Jagran, Noida, U.P","Dainik Jagran, U.P"
 4,10,"Dainik Jagran, Noida, U.P Novermber 17, 2011","Dainik Jagran, U.P"
 4,10,"Dainik Jagran, U.P","Dainik Jagran, U.P"
-5,8,Asomia Pratidin,Asomia Pratidin
-5,8,Asomiya Pratidin,Asomia Pratidin
-5,8,"Dainik Yug Kee Pratidin Sewa, Udaipur, Rajasthan",Dainik Yug Kee Pratidin Sewa
-5,8,Nishpaksh Pratidin,Nishpaksh Pratidin
-5,8,"Nishpaksh, Pratidin",Nishpaksh Pratidin
+5,8,Asomia Pratidin,Pratidin
+5,8,Asomiya Pratidin,Pratidin
+5,8,"Dainik Yug Kee Pratidin Sewa, Udaipur, Rajasthan",Pratidin
+5,8,Nishpaksh Pratidin,Pratidin
+5,8,"Nishpaksh, Pratidin",Pratidin
 5,8,Pratidin,Pratidin
-5,8,Sambad Pratidin,Sambad Pratidin
-5,8,Sangbad Pratidin,Sangbad Pratidin
-7,6,Amar Ujala. (14/127/18-19-PCI),Amar Ujala
-7,6,Amar Ujala. (14/225/18-19-PCI),Amar Ujala
-7,6,Amar Ujala. (14/337/18-19-PCI),Amar Ujala
-7,6,Amar Ujala. (14/385/18-19-PCI),Amar Ujala
-7,6,Amar Ujala. (14/499/18-19-PCI),Amar Ujala
-7,6,Amar Ujala. (14/643/18-19-PCI),Amar Ujala
-6,6,Dainik Bhaskar. (14/100/18-19-PCI),Dainik Bhaskar
-6,6,Dainik Bhaskar. (14/223/18-19-PCI),Dainik Bhaskar
-6,6,Dainik Bhaskar. (14/397/18-19-PCT),Dainik Bhaskar
-6,6,Dainik Bhaskar. (14/421/18-19-PCI),Dainik Bhaskar
-6,6,Dainik Bhaskar. (14/423/17-18-PCI),Dainik Bhaskar
-6,6,Dainik Bhaskar. (14/432/18-19-PCI),Dainik Bhaskar
-8,6,Dopahar,Dopahar Ka Saamna
-8,6,Dopahar Ka Saamna,Dopahar Ka Saamna
-8,6,"Dopahar Ka Saamna, Hindi Daily, Bombay",Dopahar Ka Saamna
-8,6,"Dopahar Ka Saamna, Hindi daily, Bombay",Dopahar Ka Saamna
-8,6,Dopahar Ka Samna,Dopahar Ka Saamna
-8,6,"Edi-tor, Dopahar Ka Saamna, Hindi daily, Bombay",Dopahar Ka Saamna
-14,5,Bhubaneswar,Oriya Samaya
-14,5,"Oriya Samaya, Bhubaneswar",Oriya Samaya
-14,5,"Sun Times, Bhubaneswar",Sun Times
-14,5,"The Sambad, Bhubaneswar",The Sambad
-14,5,"Times of India, Bhubaneswar",Times of India
+5,8,Sambad Pratidin,Pratidin
+5,8,Sangbad Pratidin,Pratidin
+7,6,Amar Ujala. (14/127/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+7,6,Amar Ujala. (14/225/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+7,6,Amar Ujala. (14/337/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+7,6,Amar Ujala. (14/385/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+7,6,Amar Ujala. (14/499/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+7,6,Amar Ujala. (14/643/18-19-PCI),Amar Ujala. (14/225/18-19-PCI)
+6,6,Dainik Bhaskar. (14/100/18-19-PCI),Dainik Bhaskar. (14/223/18-19-PCI)
+6,6,Dainik Bhaskar. (14/223/18-19-PCI),Dainik Bhaskar. (14/223/18-19-PCI)
+6,6,Dainik Bhaskar. (14/397/18-19-PCT),Dainik Bhaskar. (14/223/18-19-PCI)
+6,6,Dainik Bhaskar. (14/421/18-19-PCI),Dainik Bhaskar. (14/223/18-19-PCI)
+6,6,Dainik Bhaskar. (14/423/17-18-PCI),Dainik Bhaskar. (14/223/18-19-PCI)
+6,6,Dainik Bhaskar. (14/432/18-19-PCI),Dainik Bhaskar. (14/223/18-19-PCI)
+8,6,Dopahar,Dopahar
+8,6,Dopahar Ka Saamna,Dopahar
+8,6,"Dopahar Ka Saamna, Hindi Daily, Bombay",Dopahar
+8,6,"Dopahar Ka Saamna, Hindi daily, Bombay",Dopahar
+8,6,Dopahar Ka Samna,Dopahar
+8,6,"Edi-tor, Dopahar Ka Saamna, Hindi daily, Bombay",Dopahar
+14,5,Bhubaneswar,Bhubaneswar
+14,5,"Oriya Samaya, Bhubaneswar",Bhubaneswar
+14,5,"Sun Times, Bhubaneswar",Bhubaneswar
+14,5,"The Sambad, Bhubaneswar",Bhubaneswar
+14,5,"Times of India, Bhubaneswar",Bhubaneswar
 13,5,Bombay Times,Bombay Times
-13,5,"The Times of In-dia, Bombay",Times of India
-13,5,"The Times of India, Bombay",Times of India
-13,5,"four Bombay papers namely, Indian Express, Times of India ,Samna",Times of India
-13,5,"four Bombay papers namely, Indian Express, Times of India Samna",Times of India
+13,5,"The Times of In-dia, Bombay",Bombay Times
+13,5,"The Times of India, Bombay",Bombay Times
+13,5,"four Bombay papers namely, Indian Express, Times of India ,Samna",Bombay Times
+13,5,"four Bombay papers namely, Indian Express, Times of India Samna",Bombay Times
 20,5,"Gujarat Ahmedabad, Samachar, Gujrat","Gujarat Samachar, Ahmedabad"
 20,5,"Gujarat Samachar, Ahmedabad","Gujarat Samachar, Ahmedabad"
 20,5,"Gujarat Samachar, Ahmedabad, Gujarat","Gujarat Samachar, Ahmedabad"
@@ -109,12 +109,12 @@ cluster_id,cluster_size,variant,canonical
 10,5,India Today,India Today
 10,5,India Today (Hindi),India Today
 10,5,India Today (Telugu),India Today
-10,5,"India Today Complaint of Shri Gopalan Acharya, New Delhi against the editor, Times of India M Complaint of Shri Gopalan Acharya, New Delhi against the editor, Press Trust of India, New Delhi Complaint of Shri Gopalan Acharya, New Delhi against the editor, The Hindu",The Hindu
-9,5,Agency Holders of Dainik Jagran,Dainik Jagran
-9,5,Dainik,Dainik Jagran
-9,5,Dainik  Jagran,Dainik Jagran
-9,5,Dainik Jagran,Dainik Jagran
-9,5,Jagran,Dainik Jagran
+10,5,"India Today Complaint of Shri Gopalan Acharya, New Delhi against the editor, Times of India M Complaint of Shri Gopalan Acharya, New Delhi against the editor, Press Trust of India, New Delhi Complaint of Shri Gopalan Acharya, New Delhi against the editor, The Hindu",India Today
+9,5,Agency Holders of Dainik Jagran,Jagran
+9,5,Dainik,Jagran
+9,5,Dainik  Jagran,Jagran
+9,5,Dainik Jagran,Jagran
+9,5,Jagran,Jagran
 19,5,'Kashmir Times' Jammu,"Kashmir Times, Jammu"
 19,5,"Dainik Kashmir Times, Jammu","Kashmir Times, Jammu"
 19,5,"Kash-mir Times, Jammu","Kashmir Times, Jammu"
@@ -131,53 +131,53 @@ cluster_id,cluster_size,variant,canonical
 16,5,Navbharat Times (Mumbai). (14/193/17-18-PCI),Navbharat
 16,5,Navbhart Times,Navbharat
 15,5,"Dainik Bhaskar, Chhattishgarh Complaint of Shri Rajesh Kumar Chopra, R.K.C. Fans Club, Balod, Chhattishgarh against the editor, Nai Duniya, Chhattishgarh Complaint of Shri Rajesh Kumar Chopra, R.K.C. Fans Club, Balod, Chhattishgarh against the editor, M Nav Bharat, Chhattishgarh Complaint of Shri Rajesh Kumar Chopra, R.K.C. Fans Club, Balod, Chhattishgarh against the editor, Patrika, Chhattisgarh Complaint of Shri Rajesh Kumar Chopra, R.K.C. Fans Club, Balod, Chhattishgarh against the editor, Haribhoomi, Raipur, Chhattishgarh","Patrika, Chhattisgarh"
-15,5,"Dainik Bhaskar, Raipur, Chhattisgarh","Dainik Bhaskar"
-15,5,"Nai Duniya, Chhattishgarh","Nai Duniya"
-15,5,"Nav Bharat, Chhattishgarh","Nav Bharat"
+15,5,"Dainik Bhaskar, Raipur, Chhattisgarh","Patrika, Chhattisgarh"
+15,5,"Nai Duniya, Chhattishgarh","Patrika, Chhattisgarh"
+15,5,"Nav Bharat, Chhattishgarh","Patrika, Chhattisgarh"
 15,5,"Patrika, Chhattisgarh","Patrika, Chhattisgarh"
-18,5,"Samaj, Bhubaneshwar, Odissa","Samaj, Bhubaneswar"
-18,5,"Samay, Bhubaneswar, Orissa","Samay, Bhubaneswar"
-18,5,"Samaya, Bhubaneshwar, Odissa","Samay, Bhubaneswar"
-18,5,"Sambad,  Bhubaneshwar, Orissa","Samay, Bhubaneswar"
-18,5,"Sambad, Bhubaneshwar, Odissa","Samay, Bhubaneswar"
-17,5,Dainik Sambad,Dainik Sambad
-17,5,Sambad,The Sambad
-17,5,Sambad Protidin,Sambad Protidin
-17,5,The Sambad,The Sambad
-17,5,Uttarbanga Sambad,Uttarbanga Sambad
+18,5,"Samaj, Bhubaneshwar, Odissa","Samay, Bhubaneswar, Orissa"
+18,5,"Samay, Bhubaneswar, Orissa","Samay, Bhubaneswar, Orissa"
+18,5,"Samaya, Bhubaneshwar, Odissa","Samay, Bhubaneswar, Orissa"
+18,5,"Sambad,  Bhubaneshwar, Orissa","Samay, Bhubaneswar, Orissa"
+18,5,"Sambad, Bhubaneshwar, Odissa","Samay, Bhubaneswar, Orissa"
+17,5,Dainik Sambad,Sambad
+17,5,Sambad,Sambad
+17,5,Sambad Protidin,Sambad
+17,5,The Sambad,Sambad
+17,5,Uttarbanga Sambad,Sambad
 11,5,'The Tribune',Tribune
 11,5,The Haryana Tribune,Tribune
 11,5,The Tribune,Tribune
 11,5,The Tribune Trust,Tribune
 11,5,Tribune,Tribune
-27,4,"'Hindustan Times', English Daily",Hindustan Times
-27,4,The Daily,The Daily
-27,4,"The Hindustan Times, English Daily",Hindustan Times
-27,4,"The Hindustan Times, N.D",Hindustan Times
+27,4,"'Hindustan Times', English Daily","'Hindustan Times', English Daily"
+27,4,The Daily,"'Hindustan Times', English Daily"
+27,4,"The Hindustan Times, English Daily","'Hindustan Times', English Daily"
+27,4,"The Hindustan Times, N.D","'Hindustan Times', English Daily"
 24,4,Aaj,Aaj
-24,4,"Correspondents of Dainik Hindustan, Dainik Aaj",Dainik Aaj
-24,4,Dainik Aai,Dainik Aaj
-24,4,Dainik Aaj,Dainik Aaj
-36,4,"Ahmedabad  Mirror,  Ahmedabad, Gujarat","Ahmedabad Mirror, Gujarat"
-36,4,"Ahmedabad Mirror, Ahmedabad, Gujarat","Ahmedabad Mirror, Gujarat"
-36,4,"Ahmedabad Mirror, Gujarat","Ahmedabad Mirror, Gujarat"
-36,4,"Ahmedabad, Gujarat","Ahmedabad Mirror, Gujarat"
-38,4,"Asomiya Pratidin, Assam","Asomiya Pratidin"
-38,4,"Asomiya Pratidin, Guwahati, Asam","Asomiya Pratidin"
-38,4,"Asomiya Pratidin, Guwahati, Assam","Asomiya Pratidin"
-38,4,"the Asomiya Pratidin, Guwahati, Assam","Asomiya Pratidin"
-25,4,"Dainik Jagran, Haryana","Dainik Jagran"
-25,4,"Dainik Jagran, Hisar, Haryana","Dainik Jagran"
-25,4,"Dainik Jagran, Hissar,  Haryana","Dainik Jagran"
-25,4,"Dainik Jagran, Hissar, Haryana","Dainik Jagran"
-32,4,"Dainik Navjyoti, Ajmer","Dainik Navjyoti"
-32,4,"Dainik Navjyoti, Ajmer (Raj.)","Dainik Navjyoti"
-32,4,"Dainik Navjyoti, Ajmer (Rajasthan)","Dainik Navjyoti"
-32,4,"Rajasthan Patrika, Jaipur, Dainik Navjyoti, Ajmer and Dainik Bhaskar, Jodhpur","Dainik Navjyoti"
-31,4,"Dainik Tribune, Chandigarh. ’’ Dismissed-not","Dainik Tribune"
-31,4,"The Tribune, Chandigarh.  ’’ Dismissed being","Dainik Tribune"
-31,4,"The Tribune, Chandigarh. (14/320/18-19-PCI)","Dainik Tribune"
-31,4,"The Tribune, Chandigarh. ’’","Dainik Tribune,"
+24,4,"Correspondents of Dainik Hindustan, Dainik Aaj",Aaj
+24,4,Dainik Aai,Aaj
+24,4,Dainik Aaj,Aaj
+36,4,"Ahmedabad  Mirror,  Ahmedabad, Gujarat","Ahmedabad, Gujarat"
+36,4,"Ahmedabad Mirror, Ahmedabad, Gujarat","Ahmedabad, Gujarat"
+36,4,"Ahmedabad Mirror, Gujarat","Ahmedabad, Gujarat"
+36,4,"Ahmedabad, Gujarat","Ahmedabad, Gujarat"
+38,4,"Asomiya Pratidin, Assam","Asomiya Pratidin, Assam"
+38,4,"Asomiya Pratidin, Guwahati, Asam","Asomiya Pratidin, Assam"
+38,4,"Asomiya Pratidin, Guwahati, Assam","Asomiya Pratidin, Assam"
+38,4,"the Asomiya Pratidin, Guwahati, Assam","Asomiya Pratidin, Assam"
+25,4,"Dainik Jagran, Haryana","Dainik Jagran, Haryana"
+25,4,"Dainik Jagran, Hisar, Haryana","Dainik Jagran, Haryana"
+25,4,"Dainik Jagran, Hissar,  Haryana","Dainik Jagran, Haryana"
+25,4,"Dainik Jagran, Hissar, Haryana","Dainik Jagran, Haryana"
+32,4,"Dainik Navjyoti, Ajmer","Dainik Navjyoti, Ajmer"
+32,4,"Dainik Navjyoti, Ajmer (Raj.)","Dainik Navjyoti, Ajmer"
+32,4,"Dainik Navjyoti, Ajmer (Rajasthan)","Dainik Navjyoti, Ajmer"
+32,4,"Rajasthan Patrika, Jaipur, Dainik Navjyoti, Ajmer and Dainik Bhaskar, Jodhpur","Dainik Navjyoti, Ajmer"
+31,4,"Dainik Tribune, Chandigarh. ’’ Dismissed-not","Dainik Tribune, Chandigarh. ’’ Dismissed-not"
+31,4,"The Tribune, Chandigarh.  ’’ Dismissed being","Dainik Tribune, Chandigarh. ’’ Dismissed-not"
+31,4,"The Tribune, Chandigarh. (14/320/18-19-PCI)","Dainik Tribune, Chandigarh. ’’ Dismissed-not"
+31,4,"The Tribune, Chandigarh. ’’","Dainik Tribune, Chandigarh. ’’ Dismissed-not"
 29,4,'Jansatta' Hindi Daily,"Jansatta, Hindi Daily"
 29,4,"'Jansatta', Hindi Daily","Jansatta, Hindi Daily"
 29,4,"Jansatta, Hindi Daily","Jansatta, Hindi Daily"
@@ -190,22 +190,22 @@ cluster_id,cluster_size,variant,canonical
 35,4,Mid - Day,Mid Day
 35,4,Mid Day,Mid Day
 35,4,Mid- Day,Mid Day
-23,4,Dainik Navjyoti,Dainik Navjyoti
-23,4,Dainik Rashtradoot,Dainik Rashtradoot
-23,4,"Dainik Rashtradoot M Complaint of Shri K.P. Singh, President, Ksthetriya Gramin Bank, Rajasthan against the editor, Dainik Navjyoti",Dainik Navjyoti
-23,4,Navjyoti,Dainik Navjyoti
+23,4,Dainik Navjyoti,Navjyoti
+23,4,Dainik Rashtradoot,Navjyoti
+23,4,"Dainik Rashtradoot M Complaint of Shri K.P. Singh, President, Ksthetriya Gramin Bank, Rajasthan against the editor, Dainik Navjyoti",Navjyoti
+23,4,Navjyoti,Navjyoti
 26,4,"Indian Express, New",New Indian Express
 26,4,New Indian Express,New Indian Express
 26,4,The New Indian Express,New Indian Express
 26,4,The New Indian Express Banglore. (14/174/17-18-PCT),New Indian Express
-33,4,"Prabhat Kiran, Hindi eve-ning daily of Indore","Prabhat Kiran"
-33,4,"Prabhat Kiran, Indore","Prabhat Kiran"
-33,4,"Prabhat Kiran, Indore (MP)","Prabhat Kiran"
-33,4,"various issues of Prabhat Kiran, evening daily, Indore","Prabhat Kiran"
-28,4,"Daily Punjab Jalandhar, Kesari, Punjab","Punjab Kesari"
-28,4,"Punjab Kesari, Jalandhar","Punjab Kesari"
-28,4,"Punjab Kesari, Jalandhar, Punjab","Punjab Kesari"
-28,4,"Punjab Kesari, Jallandhar","Punjab Kesari"
+33,4,"Prabhat Kiran, Hindi eve-ning daily of Indore","Prabhat Kiran, Indore"
+33,4,"Prabhat Kiran, Indore","Prabhat Kiran, Indore"
+33,4,"Prabhat Kiran, Indore (MP)","Prabhat Kiran, Indore"
+33,4,"various issues of Prabhat Kiran, evening daily, Indore","Prabhat Kiran, Indore"
+28,4,"Daily Punjab Jalandhar, Kesari, Punjab","Punjab Kesari, Jalandhar"
+28,4,"Punjab Kesari, Jalandhar","Punjab Kesari, Jalandhar"
+28,4,"Punjab Kesari, Jalandhar, Punjab","Punjab Kesari, Jalandhar"
+28,4,"Punjab Kesari, Jallandhar","Punjab Kesari, Jalandhar"
 22,4,"Samaj, Cuttack","Samaj, Cuttack"
 22,4,"The Samaj, Cuttack","Samaj, Cuttack"
 22,4,The Samaj. Cuttack,"Samaj, Cuttack"
@@ -214,17 +214,17 @@ cluster_id,cluster_size,variant,canonical
 21,4,Statesman,Statesman
 21,4,The Statesman,Statesman
 21,4,The Statesman dated 25.1.99,Statesman
-34,4,Orissa Express for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Orissa Express
-34,4,Orissa Post for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Orissa Post
+34,4,Orissa Express for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Tamil Murasu
+34,4,Orissa Post for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Tamil Murasu
 34,4,Tamil Murasu,Tamil Murasu
 34,4,Tamil Murasu for allegedly publishing Paid News during General Elections-2014 in the garb of news,Tamil Murasu
-37,4,Hyderabad. The Vartha,The Vartha
-37,4,"Thekkan Vartha Daily, Kerala",Thekkan Vartha Daily
+37,4,Hyderabad. The Vartha,Vartha
+37,4,"Thekkan Vartha Daily, Kerala",Vartha
 37,4,Vartha,Vartha
-37,4,Vartha Daily,Vartha Daily
-84,3,"'The Telegraph', Calcutta","The Telegraph"
-84,3,"'The Telegraph', Calcutta issue dated 13.9.89","The Telegraph"
-84,3,"'The Telegraph', Calcutta issue dated 2.10.1989","The Telegraph"
+37,4,Vartha Daily,Vartha
+84,3,"'The Telegraph', Calcutta","'The Telegraph', Calcutta"
+84,3,"'The Telegraph', Calcutta issue dated 13.9.89","'The Telegraph', Calcutta"
+84,3,"'The Telegraph', Calcutta issue dated 2.10.1989","'The Telegraph', Calcutta"
 85,3,'The Times of India','The Times of India'
 85,3,'The Times of India' Lucknow edition,'The Times of India'
 85,3,"'The Times of India', ND",'The Times of India'
@@ -234,9 +234,9 @@ cluster_id,cluster_size,variant,canonical
 72,3,Anand Bazar Patrika,Anand Bazar Patrika
 72,3,Ananda Bazaar Patrika,Anand Bazar Patrika
 72,3,Ananda Bazar Patrika,Anand Bazar Patrika
-49,3,"Anand Bazar Patrika, Calcutta","Anand Bazar Patrika"
-49,3,"Ananda Bazar Patrika, Calcutta","Anand Bazar Patrika"
-49,3,"The Asian Age, New Delhi, Ananda Bazar Patrika, Calcutta, Ganashakti, Calcutta","Anand Bazar Patrika"
+49,3,"Anand Bazar Patrika, Calcutta","Anand Bazar Patrika, Calcutta"
+49,3,"Ananda Bazar Patrika, Calcutta","Anand Bazar Patrika, Calcutta"
+49,3,"The Asian Age, New Delhi, Ananda Bazar Patrika, Calcutta, Ganashakti, Calcutta","Anand Bazar Patrika, Calcutta"
 60,3,Asian Age,Asian Age
 60,3,The Asian Age,Asian Age
 60,3,"The Editor, Asian Age",Asian Age
@@ -246,39 +246,39 @@ cluster_id,cluster_size,variant,canonical
 74,3,Chandrika,Chandrika
 74,3,"Chandrika Daily,  Kerala",Chandrika
 74,3,"Chandrika Daily, Kannur, Kerala",Chandrika
-48,3,"Dainik Bhaskar, Ajmer, Rajasthan","Dainik Bhaskar"
-48,3,"Dainik Bhaskar, Barmer, Rajasthan","Dainik Bhaskar"
-48,3,"Dainik Bhaskar, Bikaner, Rajasthan","Dainik Bhaskar"
-70,3,"Dainik Bhaskar, Gujarat Edition, Rajasthan","Dainik Bhaskar"
-70,3,"Dainik Bhaskar, Jaipur Edition, Rajasthan","Dainik Bhaskar"
-70,3,"Dainik Bhaskar, Sikar Edition, Rajasthan","Dainik Bhaskar"
+48,3,"Dainik Bhaskar, Ajmer, Rajasthan","Dainik Bhaskar, Ajmer, Rajasthan"
+48,3,"Dainik Bhaskar, Barmer, Rajasthan","Dainik Bhaskar, Ajmer, Rajasthan"
+48,3,"Dainik Bhaskar, Bikaner, Rajasthan","Dainik Bhaskar, Ajmer, Rajasthan"
+70,3,"Dainik Bhaskar, Gujarat Edition, Rajasthan","Dainik Bhaskar, Sikar Edition, Rajasthan"
+70,3,"Dainik Bhaskar, Jaipur Edition, Rajasthan","Dainik Bhaskar, Sikar Edition, Rajasthan"
+70,3,"Dainik Bhaskar, Sikar Edition, Rajasthan","Dainik Bhaskar, Sikar Edition, Rajasthan"
 41,3,Dainik Hindustan,Dainik Hindustan
 41,3,"Dainik Jagran, Hindustan",Dainik Hindustan
 41,3,"Dainik Jagran, Meerut, U.P. M Complaint of Shri Gajendra Pal Singh, Secretary, Shaheed Chandrabhan Smarak Samiti, Mawana, Meerut UP against the Editor, Hindustan",Dainik Hindustan
-45,3,"Dainik Hindustan, Bhagalpur, Bihar","Dainik Hindustan"
-45,3,"Dainik Hindustan, Bihar","Dainik Hindustan"
-45,3,"Hindustan, Bhagalpur, Bihar","Dainik Hindustan"
-54,3,"Dainik Jagran, Bihar","Dainik Jagran"
-54,3,"Dainik Jagran, Bihar Muzaffarpur","Dainik Jagran"
-54,3,"Dainik Jagran, Muzaffarpur, Bihar","Dainik Jagran"
-58,3,"Dainik Jagran', Hindi Daily","Dainik Jagran"
-58,3,"Dainik Jagran, Hindi Daily","Dainik Jagran"
-58,3,"Dainik Jagran, Hindi daily","Dainik Jagran"
-78,3,"Dainik Janambhumi, Assam","Dainik Janambhumi"
-78,3,"Dainik Janambhumi, Jorhat, Assam","Dainik Janambhumi"
-78,3,"the Dainik Janambhumi, Guwahati, Assam","Dainik Janambhumi"
-86,3,Dainik U.P. News Express (14/52/17-18-PCT),Dainik U.P. News Express
-86,3,Dainik U.P. News Express (14/83/17-18-PCI),Dainik U.P. News Express
-86,3,Dainik U.P. News Express. (14/205/17-18-PCI),Dainik U.P. News Express
+45,3,"Dainik Hindustan, Bhagalpur, Bihar","Dainik Hindustan, Bihar"
+45,3,"Dainik Hindustan, Bihar","Dainik Hindustan, Bihar"
+45,3,"Hindustan, Bhagalpur, Bihar","Dainik Hindustan, Bihar"
+54,3,"Dainik Jagran, Bihar","Dainik Jagran, Bihar"
+54,3,"Dainik Jagran, Bihar Muzaffarpur","Dainik Jagran, Bihar"
+54,3,"Dainik Jagran, Muzaffarpur, Bihar","Dainik Jagran, Bihar"
+58,3,"Dainik Jagran', Hindi Daily","Dainik Jagran, Hindi Daily"
+58,3,"Dainik Jagran, Hindi Daily","Dainik Jagran, Hindi Daily"
+58,3,"Dainik Jagran, Hindi daily","Dainik Jagran, Hindi Daily"
+78,3,"Dainik Janambhumi, Assam","Dainik Janambhumi, Assam"
+78,3,"Dainik Janambhumi, Jorhat, Assam","Dainik Janambhumi, Assam"
+78,3,"the Dainik Janambhumi, Guwahati, Assam","Dainik Janambhumi, Assam"
+86,3,Dainik U.P. News Express (14/52/17-18-PCT),Dainik U.P. News Express (14/52/17-18-PCT)
+86,3,Dainik U.P. News Express (14/83/17-18-PCI),Dainik U.P. News Express (14/52/17-18-PCT)
+86,3,Dainik U.P. News Express. (14/205/17-18-PCI),Dainik U.P. News Express (14/52/17-18-PCT)
 68,3,"Deccan Chronicle, A.P","Deccan Chronicle, A.P"
 68,3,"Deccan Chronicle, Hyderabad, A.P","Deccan Chronicle, A.P"
 68,3,"Deccan Chronicle, Vijayawada, A.P","Deccan Chronicle, A.P"
 76,3,"Dinakaran Daily, Puducherry",Dinamani
 76,3,Dinamani,Dinamani
 76,3,"Dinamani Daily, Puducherry",Dinamani
-73,3,"Divya Bhaskar, Ahmedabad","Divya Bhaskar"
-73,3,"Divya Bhaskar, Ahmedabad (Guj)","Divya Bhaskar"
-73,3,"Divya Bhaskar, Ahmedabad (Gujarat)","Divya Bhaskar"
+73,3,"Divya Bhaskar, Ahmedabad","Divya Bhaskar, Ahmedabad"
+73,3,"Divya Bhaskar, Ahmedabad (Guj)","Divya Bhaskar, Ahmedabad"
+73,3,"Divya Bhaskar, Ahmedabad (Gujarat)","Divya Bhaskar, Ahmedabad"
 55,3,"Eenadu, A.P","Eenadu, A.P"
 55,3,"The Eenadu, Nellore edition, A.P","Eenadu, A.P"
 55,3,"The Eenadu, Nellore edition, А.Р","Eenadu, A.P"
@@ -294,9 +294,9 @@ cluster_id,cluster_size,variant,canonical
 75,3,Gomantak,Gomantak
 75,3,Gomantak Times,Gomantak
 75,3,The Gomantak Times,Gomantak
-50,3,Gujarat,Gujarat Mitra
+50,3,Gujarat,Gujarat
 50,3,Gujarat Mitra,Gujarat
-50,3,"Mitra, Gujarat Gujarat",Gujarat Mitra
+50,3,"Mitra, Gujarat Gujarat",Gujarat
 66,3,"Dainik Samachar Jagat, Gujarat",Gujarat Samachar
 66,3,Gujarat Samachar,Gujarat Samachar
 66,3,"Gujarat Samachar, Gujarat",Gujarat Samachar
@@ -306,9 +306,9 @@ cluster_id,cluster_size,variant,canonical
 83,3,Hai Bangalore,Hi Bangalore
 83,3,Hi Bangalore,Hi Bangalore
 83,3,Hi Bangalore (14/200/17-18-PCI),Hi Bangalore
-87,3,"Dainik Hindustan, Hindi daily of","Dainik Hindustan"
-87,3,"Hindustan, Hindi daily of","Dainik Hindustan"
-87,3,"the Hindustan, Hindi daily","Dainik Hindustan"
+87,3,"Dainik Hindustan, Hindi daily of","Hindustan, Hindi daily of"
+87,3,"Hindustan, Hindi daily of","Hindustan, Hindi daily of"
+87,3,"the Hindustan, Hindi daily","Hindustan, Hindi daily of"
 51,3,Illu-strated Weekly of India,Illu-strated Weekly of India
 51,3,The Illustrated Weekly of India,Illu-strated Weekly of India
 51,3,the Illustrated Weekly of India Bombay,Illu-strated Weekly of India
@@ -336,12 +336,12 @@ cluster_id,cluster_size,variant,canonical
 40,3,"Ananda Bazar Patrika, Economic Times, The Statesman, Blitz, The Telegraph, Business Standard, Prabhat Khabar",Prabhat Khabar
 40,3,Prabhar Khabar,Prabhat Khabar
 40,3,Prabhat Khabar,Prabhat Khabar
-79,3,"Prabhat Khabar, Dhanbad, Jharkhand","Prabhat Khabar"
-79,3,"Prabhat Khabar, Jamshedpur, Jharkhand","Prabhat Khabar"
-79,3,"Prabhat Khabar, Jharkhand","Prabhat Khabar"
-94,3,"Pragatibadi, Oriya daily, Bhubanes-war, Orissa","Pragativadi"
-94,3,"Pragativadi, Bhubaneswar, Orissa","Pragativadi"
-94,3,"Pragativadi, Oriya daily, Bhubaneswar, Orissa","Pragativadi"
+79,3,"Prabhat Khabar, Dhanbad, Jharkhand","Prabhat Khabar, Jharkhand"
+79,3,"Prabhat Khabar, Jamshedpur, Jharkhand","Prabhat Khabar, Jharkhand"
+79,3,"Prabhat Khabar, Jharkhand","Prabhat Khabar, Jharkhand"
+94,3,"Pragatibadi, Oriya daily, Bhubanes-war, Orissa","Pragativadi, Bhubaneswar, Orissa"
+94,3,"Pragativadi, Bhubaneswar, Orissa","Pragativadi, Bhubaneswar, Orissa"
+94,3,"Pragativadi, Oriya daily, Bhubaneswar, Orissa","Pragativadi, Bhubaneswar, Orissa"
 52,3,Dainik Raj Express,Raj Express
 52,3,Raj  Express,Raj Express
 52,3,Raj Express,Raj Express
@@ -351,11 +351,11 @@ cluster_id,cluster_size,variant,canonical
 61,3,"Rashtriya Sahara, Hindi Daily","Rashtriya Sahara, Hindi Daily"
 61,3,"Rashtriya Sahara, Hindi daily","Rashtriya Sahara, Hindi Daily"
 61,3,"Rashtriya Sahara, Hindi daily, N.D","Rashtriya Sahara, Hindi Daily"
-47,3,Sakal,Sakal Times
-47,3,"Sakal Times, Pune, Maharashtra",Sakal Times
-47,3,Sakal newspaper,Sakal Times
-63,3,Aaj Samaj,Aaj Samaj
-63,3,AajSamaj,Aaj Samaj
+47,3,Sakal,Sakal
+47,3,"Sakal Times, Pune, Maharashtra",Sakal
+47,3,Sakal newspaper,Sakal
+63,3,Aaj Samaj,Samaj
+63,3,AajSamaj,Samaj
 63,3,Samaj,Samaj
 96,3,Saama,Samna
 96,3,Saamna,Samna
@@ -372,15 +372,15 @@ cluster_id,cluster_size,variant,canonical
 64,3,Dainik Shah Times,Shah Times
 64,3,Shah Times,Shah Times
 64,3,"Times, Shah",Shah Times
-93,3,Star of,Star of Mysore
-93,3,Star of Mysore,Star of Mysore
+93,3,Star of,Star of
+93,3,Star of Mysore,Star of
 93,3,"Star of Mysore', English Daily, Mysore",Star of
 91,3,Sunday Observer,Sunday Observer
 91,3,The Sunday Ob-server,Sunday Observer
 91,3,The Sunday Observer,Sunday Observer
-81,3,'Dainik Swadesh',Dainik Swadesh
-81,3,Dainik Swadesh,Dainik Swadesh
-81,3,Swadesh,Dainik Swadesh
+81,3,'Dainik Swadesh',Swadesh
+81,3,Dainik Swadesh,Swadesh
+81,3,Swadesh,Swadesh
 43,3,Swantantra Chetna,Swatantra Chetna
 43,3,Swatantra Chetna,Swatantra Chetna
 43,3,Swatantra Chetna U.P,Swatantra Chetna
@@ -399,46 +399,46 @@ cluster_id,cluster_size,variant,canonical
 57,3,"Vidarbha Chandika, Hindi weekly of","Vidharbha Chandika, Hindi Weekly"
 57,3,"Vidharbha Chandika, Hindi Weekly","Vidharbha Chandika, Hindi Weekly"
 57,3,"Vidharbha Chandika, Hindi weekly of","Vidharbha Chandika, Hindi Weekly"
-89,3,'Aaj' daily,Daily Aaj
-89,3,daily 'Aaj',Daily Aaj
-89,3,daily Aaj,Daily Aaj
+89,3,'Aaj' daily,daily Aaj
+89,3,daily 'Aaj',daily Aaj
+89,3,daily Aaj,daily Aaj
 65,3,Pune Newsline edition of the Indian Express,the Indian Express
 65,3,The Indian Express,the Indian Express
 65,3,the Indian Express,the Indian Express
-216,2,'Aaj',Daily Aaj
-216,2,'Aaj' Dhanbad,Daily Aaj
-304,2,"'Aaj', Hindi daily","Daily Aaj"
-304,2,"'Aaj', Hindi daily of","Daily Aaj"
+216,2,'Aaj','Aaj'
+216,2,'Aaj' Dhanbad,'Aaj'
+304,2,"'Aaj', Hindi daily","'Aaj', Hindi daily"
+304,2,"'Aaj', Hindi daily of","'Aaj', Hindi daily"
 219,2,"'Amgaon Times', Maharashtra","'Amgaon Times', Maharashtra"
 219,2,"'Amgaon Times', Tah, Amgaon, District Bhandara, Maharashtra issue dated 23.3.90","'Amgaon Times', Maharashtra"
 146,2,'Dainik Jagran','Dainik Jagran'
 146,2,'Dainik Jagran' Hindi daily,'Dainik Jagran'
-259,2,"'Nakheeran' Tamil Weekly, Madras","Nakheeran, Tamil Weekly, Madras"
-259,2,"Nakkheeran, Tamil weekly, Madras","Nakheeran, Tamil Weekly, Madras"
-237,2,"'Pratidhwani', a Marathi daily of Sangli","Pratidhwani"
-237,2,"Daily 'Pratidhwani', a Marathi news-paper of Sangli","Pratidhwani"
+259,2,"'Nakheeran' Tamil Weekly, Madras","'Nakheeran' Tamil Weekly, Madras"
+259,2,"Nakkheeran, Tamil weekly, Madras","'Nakheeran' Tamil Weekly, Madras"
+237,2,"'Pratidhwani', a Marathi daily of Sangli","'Pratidhwani', a Marathi daily of Sangli"
+237,2,"Daily 'Pratidhwani', a Marathi news-paper of Sangli","'Pratidhwani', a Marathi daily of Sangli"
 278,2,'Swatantra Bharat','Swatantra Bharat'
 278,2,"'Swatantra Bharat' Luck-now, U.P",'Swatantra Bharat'
 123,2,'The Pioneer','The Pioneer'
 123,2,'The Pioneer' English daily,'The Pioneer'
 218,2,'Times of India','Times of India'
 218,2,"'Times of India' English Daily, Bombay",'Times of India'
-240,2,"'Vaaraantari Rani', Tamil weekly of Madras issue dated 2.4.1989","Vaaraantari Rani"
-240,2,"'Vaaraantari Rani', Tamil weekly of Madras issue dated 23.4.89","Vaaraantari Rani"
-195,2,"(e) Dainik Bhaskar, Sagar Edition","Dainik Bhaskar"
-195,2,"(g) Dainik Bhaskar, Satna Edition","Dainik Bhaskar"
-286,2,"-in-Chief, The Asian Age, Calcutta","The Asian Age, Calcutta"
-286,2,"The Asian Age, Calcutta","The Asian Age, Calcutta"
+240,2,"'Vaaraantari Rani', Tamil weekly of Madras issue dated 2.4.1989","'Vaaraantari Rani', Tamil weekly of Madras issue dated 23.4.89"
+240,2,"'Vaaraantari Rani', Tamil weekly of Madras issue dated 23.4.89","'Vaaraantari Rani', Tamil weekly of Madras issue dated 23.4.89"
+195,2,"(e) Dainik Bhaskar, Sagar Edition","(e) Dainik Bhaskar, Sagar Edition"
+195,2,"(g) Dainik Bhaskar, Satna Edition","(e) Dainik Bhaskar, Sagar Edition"
+286,2,"-in-Chief, The Asian Age, Calcutta","-in-Chief, The Asian Age, Calcutta"
+286,2,"The Asian Age, Calcutta","-in-Chief, The Asian Age, Calcutta"
 143,2,"Aaj, Hindi Daily","Aaj, Hindi Daily"
 143,2,"Aaj, Hindi daily","Aaj, Hindi Daily"
-176,2,"Aaj, U.P","Aaj"
-176,2,"Dainik Aaj, Mau, U.P","Aaj"
+176,2,"Aaj, U.P","Aaj, U.P"
+176,2,"Dainik Aaj, Mau, U.P","Aaj, U.P"
 288,2,Aajkaal,Aajkal
 288,2,Aajkal,Aajkal
-328,2,"Aajkaal, Bengali Daily, Calcutta","Aajkal"
-328,2,"Aajkal, Bengali daily, Calcutta","Aajkal"
-137,2,"Agradoot, Dispur","Agradoot"
-137,2,"Dainik Agradoot, Dispur","Agradoot"
+328,2,"Aajkaal, Bengali Daily, Calcutta","Aajkal, Bengali daily, Calcutta"
+328,2,"Aajkal, Bengali daily, Calcutta","Aajkal, Bengali daily, Calcutta"
+137,2,"Agradoot, Dispur","Agradoot, Dispur"
+137,2,"Dainik Agradoot, Dispur","Agradoot, Dispur"
 267,2,"Aji, Assamese Daily, Guwahati","Aji, Assamese daily, Guwahati"
 267,2,"Aji, Assamese daily, Guwahati","Aji, Assamese daily, Guwahati"
 307,2,"Ajir Asom, Guwahati","Ajir Asom, Guwahati"
@@ -449,122 +449,122 @@ cluster_id,cluster_size,variant,canonical
 270,2,"Ms. Gagan Jeet Kaur, ex-reporter, Ajit, Jalandhar","Ajit, Jalandhar"
 118,2,"Amar Asom, Guwahati","Amar Asom, Guwahati"
 118,2,"Amar Asom, Guwahati. ’’","Amar Asom, Guwahati"
-213,2,"Amar Ujala, Agara & Allahabad edition, U.P","Amar Ujala"
-213,2,"Amar Ujala, Allahabad","Amar Ujala"
-107,2,"'Amar Ujala', Hindi Daily","Amar Ujala"
-107,2,"Amar Ujala, Hindi Daily","Amar Ujala"
-257,2,"Amar Ujala, Hindi daily","Amar Ujala"
-257,2,"Dainik Amar Ujala, Hindi daily","Amar Ujala"
-142,2,'Amar Ujala' a Hindi daily of,"Amar Ujala"
-142,2,"Amar Ujala, Hindi daily of","Amar Ujala"
-138,2,"Amar Ujala, Meerut (","Amar Ujala"
-138,2,"Amar Ujala, Meerut Cantt, U.P","Amar Ujala"
-133,2,"Amar Ujala, Noida","Amar Ujala"
-133,2,"Amar Ujala, Noida (Uttar Pradesh)","Amar Ujala"
-223,2,"Amar Ujala, Noida, Gautambudh Nagar, Uttar Pradesh. (14/98/18-19-PCI)","Amar Ujala"
-223,2,"Amar Ujala, Noida, U.P","Amar Ujala"
-116,2,"Amar Ujala, U.P","Amar Ujala"
-116,2,"Hindustan and Amar Ujala, U.P","Amar Ujala"
-311,2,"'Amar Ujala, Hindi daily","Amar Ujala"
-311,2,"Amar Ujala, hindi daily","Amar Ujala"
+213,2,"Amar Ujala, Agara & Allahabad edition, U.P","Amar Ujala, Allahabad"
+213,2,"Amar Ujala, Allahabad","Amar Ujala, Allahabad"
+107,2,"'Amar Ujala', Hindi Daily","Amar Ujala, Hindi Daily"
+107,2,"Amar Ujala, Hindi Daily","Amar Ujala, Hindi Daily"
+257,2,"Amar Ujala, Hindi daily","Amar Ujala, Hindi daily"
+257,2,"Dainik Amar Ujala, Hindi daily","Amar Ujala, Hindi daily"
+142,2,'Amar Ujala' a Hindi daily of,"Amar Ujala, Hindi daily of"
+142,2,"Amar Ujala, Hindi daily of","Amar Ujala, Hindi daily of"
+138,2,"Amar Ujala, Meerut (","Amar Ujala, Meerut ("
+138,2,"Amar Ujala, Meerut Cantt, U.P","Amar Ujala, Meerut ("
+133,2,"Amar Ujala, Noida","Amar Ujala, Noida"
+133,2,"Amar Ujala, Noida (Uttar Pradesh)","Amar Ujala, Noida"
+223,2,"Amar Ujala, Noida, Gautambudh Nagar, Uttar Pradesh. (14/98/18-19-PCI)","Amar Ujala, Noida, U.P"
+223,2,"Amar Ujala, Noida, U.P","Amar Ujala, Noida, U.P"
+116,2,"Amar Ujala, U.P","Amar Ujala, U.P"
+116,2,"Hindustan and Amar Ujala, U.P","Amar Ujala, U.P"
+311,2,"'Amar Ujala, Hindi daily","Amar Ujala, hindi daily"
+311,2,"Amar Ujala, hindi daily","Amar Ujala, hindi daily"
 277,2,Amrit Varsha,Amrit Varsha
 277,2,Hindi Daily Amrit Varsha,Amrit Varsha
 275,2,"Ananda Bazar Patrika, Kolkata. ’’",Ananda Kolkata. Bazar Patrika
 275,2,Ananda Kolkata. Bazar Patrika,Ananda Kolkata. Bazar Patrika
 174,2,"Andhra Bhoomi, A.P","Andhra Bhoomi, A.P"
 174,2,"Andhra Bhoomi, Hyderabad, A.P","Andhra Bhoomi, A.P"
-175,2,"Andhra Jyothi, A.P","Andhra Jyoti, A.P"
-175,2,"Andhra Jyothi, Hyderabad, A.P","Andhra Jyoti, A.P"
+175,2,"Andhra Jyothi, A.P","Andhra Jyothi, A.P"
+175,2,"Andhra Jyothi, Hyderabad, A.P","Andhra Jyothi, A.P"
 136,2,Andhra Jyothi,Andhra Jyoti
 136,2,Andhra Jyoti,Andhra Jyoti
-273,2,"Andhra Jyoti, Telugu daily of A.Ρ","Andhra Jyoti"
-273,2,"The Andhra Jyoti, Telugu daily","Andhra Jyoti"
-326,2,"Andhra Prabha, Telugu Weekly","Andhra Prabha"
-326,2,"Andhra Prabha, Weekly","Andhra Prabha"
-173,2,"Asomiya Khabar, Guwahati","Asomiya Khabar"
-173,2,"Asomiya Khabar, Guwahati. ’’","Asomiya Khabar"
-147,2,"Asomiya Pratidin, Guwahati","Asomiya Pratidin"
-147,2,"Asomiya Pratidin, Guwahati. ’’","Asomiya Pratidin"
+273,2,"Andhra Jyoti, Telugu daily of A.Ρ","Andhra Jyoti, Telugu daily of A.Ρ"
+273,2,"The Andhra Jyoti, Telugu daily","Andhra Jyoti, Telugu daily of A.Ρ"
+326,2,"Andhra Prabha, Telugu Weekly","Andhra Prabha, Weekly"
+326,2,"Andhra Prabha, Weekly","Andhra Prabha, Weekly"
+173,2,"Asomiya Khabar, Guwahati","Asomiya Khabar, Guwahati"
+173,2,"Asomiya Khabar, Guwahati. ’’","Asomiya Khabar, Guwahati"
+147,2,"Asomiya Pratidin, Guwahati","Asomiya Pratidin, Guwahati"
+147,2,"Asomiya Pratidin, Guwahati. ’’","Asomiya Pratidin, Guwahati"
 144,2,Akshar ki Awaz,Awaz
 144,2,Awaz,Awaz
 289,2,Bartaman,Bartaman
 289,2,Bartaman Samachar,Bartaman
 102,2,Bhaskar,Bhaskar
-102,2,"Dainik Bhaskar and Haribhumi, Haryana",Dainik Bhaskar
-323,2,"Alwar Bhaskar, Jodhpur, Rajasthan",Alwar Bhaskar
-323,2,"Bhaskar, Jodhpur, Rajasthan",Alwar Bhaskar
-182,2,"Bijnor Times, Bijnor, U.P",Bijnor Times
-182,2,"Bijnor Times, Bijnor, UP. for publication of paid news",Bijnor Times
-314,2,"""Budhbar"" an Assamese weekly of Guwahati",Budhbar
-314,2,Budhbar an Assamese weekly of Guwahati,Budhbar
+102,2,"Dainik Bhaskar and Haribhumi, Haryana",Bhaskar
+323,2,"Alwar Bhaskar, Jodhpur, Rajasthan","Bhaskar, Jodhpur, Rajasthan"
+323,2,"Bhaskar, Jodhpur, Rajasthan","Bhaskar, Jodhpur, Rajasthan"
+182,2,"Bijnor Times, Bijnor, U.P","Bijnor Times, Bijnor, U.P"
+182,2,"Bijnor Times, Bijnor, UP. for publication of paid news","Bijnor Times, Bijnor, U.P"
+314,2,"""Budhbar"" an Assamese weekly of Guwahati",Budhbar an Assamese weekly of Guwahati
+314,2,Budhbar an Assamese weekly of Guwahati,Budhbar an Assamese weekly of Guwahati
 105,2,Bundelkhand Live,Bundelkhand Live
 105,2,Bundelkhand live,Bundelkhand Live
 249,2,Business India,Business India
 249,2,Business India  Magazine,Business India
 178,2,Chambal Chetna,Chambal Chetna
 178,2,Saptahik Chambal Chetna,Chambal Chetna
-303,2,"Chambal Chetna, Hindi Weekly","Chambal Chetna"
-303,2,"Chambal Chetna, Hindi weekly","Chambal Chetna"
+303,2,"Chambal Chetna, Hindi Weekly","Chambal Chetna, Hindi weekly"
+303,2,"Chambal Chetna, Hindi weekly","Chambal Chetna, Hindi weekly"
 281,2,Chandigarh Newsline,Chandigarh Newsline
 281,2,"Indian Express Supplement, Chandigarh Newsline",Chandigarh Newsline
 122,2,"Chautha Sansar, Daily, Indore","Chautha Sansar, Indore"
 122,2,"Chautha Sansar, Indore","Chautha Sansar, Indore"
-198,2,"Chingari Bijnor, U.P","Chingari Bijnor"
-198,2,"Chingari, Bijnaur, U.P","Chingari Bijnor"
+198,2,"Chingari Bijnor, U.P","Chingari Bijnor, U.P"
+198,2,"Chingari, Bijnaur, U.P","Chingari Bijnor, U.P"
 159,2,Dabang Dunia,Dabang Dunia
 159,2,Dabang Duniya,Dabang Dunia
 127,2,"Dabang Duniya, Indore","Dabang Duniya, Indore"
 127,2,"Dainik Dabang Duniya, Indore","Dabang Duniya, Indore"
 264,2,Daily Ajit,Daily Ajit
 264,2,"Daily Ajit and Shri Har Kanwal Korpal, Correspondent of Daily Ajit posted at",Daily Ajit
-121,2,Daily News & Analysis (DNA),DNA
-121,2,Daily News & Analysis’ (DNA),DNA
+121,2,Daily News & Analysis (DNA),Daily News & Analysis (DNA)
+121,2,Daily News & Analysis’ (DNA),Daily News & Analysis (DNA)
 196,2,"Dainik Angad, Bundi","Dainik Angad, Bundi"
-196,2,"Dainik Angad, Bundi (Raj)",Dainik Angad
+196,2,"Dainik Angad, Bundi (Raj)","Dainik Angad, Bundi"
 192,2,Dainik Assam,Dainik Assam
-192,2,"Dainik Jugosankho, Assam",Dainik Jugosankho
-272,2,"""Dainik Bharati""",Dainik Bharati
-272,2,"Dainik Bharati""",Dainik Bharati
-141,2,"Dainik Bhaskar, (Chhattisgarh)",Dainik Bhaskar
-141,2,"Dainik Bhaskar, Chhattishgarh",Dainik Bhaskar
-148,2,"Dainik Bhaskar, Chhindwara, M.P",Dainik Bhaskar
-148,2,"the Dainik Bhaskar, Chhindwada, M.P",Dainik Bhaskar
-309,2,"Dainik Bhaskar, Panipat",Dainik Bhaskar
-309,2,"Dainik Bhaskar, Panipat. ’’",Dainik Bhaskar
+192,2,"Dainik Jugosankho, Assam",Dainik Assam
+272,2,"""Dainik Bharati""","Dainik Bharati"""
+272,2,"Dainik Bharati""","Dainik Bharati"""
+141,2,"Dainik Bhaskar, (Chhattisgarh)","Dainik Bhaskar, Chhattishgarh"
+141,2,"Dainik Bhaskar, Chhattishgarh","Dainik Bhaskar, Chhattishgarh"
+148,2,"Dainik Bhaskar, Chhindwara, M.P","Dainik Bhaskar, Chhindwara, M.P"
+148,2,"the Dainik Bhaskar, Chhindwada, M.P","Dainik Bhaskar, Chhindwara, M.P"
+309,2,"Dainik Bhaskar, Panipat","Dainik Bhaskar, Panipat"
+309,2,"Dainik Bhaskar, Panipat. ’’","Dainik Bhaskar, Panipat"
 153,2,Dainik Bhor,Dainik Bhor
 153,2,"The Editor, Dainik Bhor",Dainik Bhor
-321,2,"Dainik Hindustan, Muzaffarpur, Bihar","Dainik Hindustan"
-321,2,"Dainik Hindustan, Muzzaffarnagar, Bihar","Dainik Hindustan"
-248,2,"Dainik Jagran, Jalandhar","Dainik Jagran"
-248,2,"Dainik Jagran, Jalandhar/","Dainik Jagran"
-226,2,"Dainik Jagran, Kanpur, U.P. (14/173/19-20-PCI)","Dainik Jagran"
-226,2,"Dainik Jagran, Kanpur, U.P. (14/25/19-20-PCI)","Dainik Jagran"
-319,2,"Dainik Jagran, New Dehi. ’’","Dainik Jagran"
-319,2,"Dainik Jagran, New Delhi. ’’","Dainik Jagran"
-165,2,"Dainik Jagran, Haryana. Panipat","Dainik Jagran"
-165,2,"Dainik Jagran, Panipat, Haryana","Dainik Jagran"
-260,2,"Dainik Jagran, Dehradun, Uttaranchal","Dainik Jagran"
-260,2,"Dainik Jagran, Uttaranchal","Dainik Jagran"
-221,2,Dainik Jagran. (14/224/18-19-PCI),Dainik Jagran
-221,2,Dainik Jagran. (14/484/18-19-PCT),Dainik Jagran
+321,2,"Dainik Hindustan, Muzaffarpur, Bihar","Dainik Hindustan, Muzaffarpur, Bihar"
+321,2,"Dainik Hindustan, Muzzaffarnagar, Bihar","Dainik Hindustan, Muzaffarpur, Bihar"
+248,2,"Dainik Jagran, Jalandhar","Dainik Jagran, Jalandhar"
+248,2,"Dainik Jagran, Jalandhar/","Dainik Jagran, Jalandhar"
+226,2,"Dainik Jagran, Kanpur, U.P. (14/173/19-20-PCI)","Dainik Jagran, Kanpur, U.P. (14/25/19-20-PCI)"
+226,2,"Dainik Jagran, Kanpur, U.P. (14/25/19-20-PCI)","Dainik Jagran, Kanpur, U.P. (14/25/19-20-PCI)"
+319,2,"Dainik Jagran, New Dehi. ’’","Dainik Jagran, New Dehi. ’’"
+319,2,"Dainik Jagran, New Delhi. ’’","Dainik Jagran, New Dehi. ’’"
+165,2,"Dainik Jagran, Haryana. Panipat","Dainik Jagran, Panipat, Haryana"
+165,2,"Dainik Jagran, Panipat, Haryana","Dainik Jagran, Panipat, Haryana"
+260,2,"Dainik Jagran, Dehradun, Uttaranchal","Dainik Jagran, Uttaranchal"
+260,2,"Dainik Jagran, Uttaranchal","Dainik Jagran, Uttaranchal"
+221,2,Dainik Jagran. (14/224/18-19-PCI),Dainik Jagran. (14/224/18-19-PCI)
+221,2,Dainik Jagran. (14/484/18-19-PCT),Dainik Jagran. (14/224/18-19-PCI)
 212,2,Dainik Jagarn,Dainik Jagrna
 212,2,Dainik Jagrna,Dainik Jagrna
 197,2,Dainik Janvaani,Dainik Janvani
 197,2,Dainik Janvani,Dainik Janvani
 262,2,Dainik Nav Bharat,Dainik Nav Bharat
 262,2,Dainik Nava Bharat,Dainik Nav Bharat
-160,2,"Dainik Navjyoti, Jaipur, Rajasthan","Dainik Navjyoti"
-160,2,"Dainik Navjyoti, Udaypur, Rajasthan","Dainik Navjyoti"
+160,2,"Dainik Navjyoti, Jaipur, Rajasthan","Dainik Navjyoti, Jaipur, Rajasthan"
+160,2,"Dainik Navjyoti, Udaypur, Rajasthan","Dainik Navjyoti, Jaipur, Rajasthan"
 183,2,Dainik Loksammat Patrika,Dainik Patrika
 183,2,Dainik Patrika,Dainik Patrika
 201,2,Dainik Samay,Dainik Samay
 201,2,Dainik Samay Darshan,Dainik Samay
-222,2,Dainik Savera. (14/157/18-19-PCI),Dainik Savera
-222,2,Dainik Savera. (14/226/18-19-PCI),Dainik Savera
+222,2,Dainik Savera. (14/157/18-19-PCI),Dainik Savera. (14/226/18-19-PCI)
+222,2,Dainik Savera. (14/226/18-19-PCI),Dainik Savera. (14/226/18-19-PCI)
 145,2,'Dainik Tribune',Dainik Tribune
 145,2,Dainik Tribune,Dainik Tribune
-158,2,(i) Prajanad (ii) Walsad Darpand (iii) Dakshin Gujarat Vartman (iv) World Times,Dakshin Gujarat Vartman
-158,2,Dakshin, Dakshin Gujarat Vartman
+158,2,(i) Prajanad (ii) Walsad Darpand (iii) Dakshin Gujarat Vartman (iv) World Times,Dakshin
+158,2,Dakshin,Dakshin
 120,2,"Dashpur Express, Neemach","Dashpur Express, Nemuch"
 120,2,"Dashpur Express, Nemuch","Dashpur Express, Nemuch"
 271,2,"Deccan Chronicle, Secunderabad","Deccan Chronicle, Secunderabad"
@@ -575,32 +575,32 @@ cluster_id,cluster_size,variant,canonical
 140,2,"Deshonnati, Daily","Deshonnati, Daily"
 217,2,'Diler Samachar',Diler Samachar
 217,2,Diler Samachar,Diler Samachar
-186,2,"Dina Malar, Chennai Kalaikadir, Tamil Daily","Dina Malar"
-186,2,"Dina Malar, Chennai Kalaikadir, Tamil Daily M","Dina Malar"
-180,2,Dinakaran for allegedly publishing Paid News during General Elelctions2014 in the garb of news,Dinakaran
-180,2,Odisha Bhaskar for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Dinakaran
-204,2,"Dinamalar, Tamil Daily, Puducherry","Dinamalar"
-204,2,"the Dinamalar, Tamil Daily, Puducherry","Dinamalar"
-108,2,"Dainik Divya Marathi, Dainik Bhaskar Group Corp. Ltd., Aurangabad (Maharashtra)",Dainik Divya Marathi
+186,2,"Dina Malar, Chennai Kalaikadir, Tamil Daily","Dina Malar, Chennai Kalaikadir, Tamil Daily"
+186,2,"Dina Malar, Chennai Kalaikadir, Tamil Daily M","Dina Malar, Chennai Kalaikadir, Tamil Daily"
+180,2,Dinakaran for allegedly publishing Paid News during General Elelctions2014 in the garb of news,Dinakaran for allegedly publishing Paid News during General Elelctions2014 in the garb of news
+180,2,Odisha Bhaskar for allegedly publishing Paid News during General Elelctions-2014 in the garb of news,Dinakaran for allegedly publishing Paid News during General Elelctions2014 in the garb of news
+204,2,"Dinamalar, Tamil Daily, Puducherry","Dinamalar, Tamil Daily, Puducherry"
+204,2,"the Dinamalar, Tamil Daily, Puducherry","Dinamalar, Tamil Daily, Puducherry"
+108,2,"Dainik Divya Marathi, Dainik Bhaskar Group Corp. Ltd., Aurangabad (Maharashtra)",Divya Bhaskar
 108,2,Divya Bhaskar,Divya Bhaskar
-193,2,"Divya Himachal, Kangda","Divya Himachal"
-193,2,"Divya Himachal, Kangra","Divya Himachal"
+193,2,"Divya Himachal, Kangda","Divya Himachal, Kangra"
+193,2,"Divya Himachal, Kangra","Divya Himachal, Kangra"
 139,2,"Early Times, Jammu","Early Times, Jammu"
 139,2,"Early Times, Jammu Edition","Early Times, Jammu"
 185,2,Eenadu,Eenadu
 185,2,"Eenadu Newspaper, Hayathnagar, Telangana",Eenadu
-322,2,"Eenadu, Hyderabad","Eenadu"
-322,2,"Eenadu, Telugu daily, Hyderabad issue dated 7.3.1999","Eenadu"
-247,2,"""Hum Aap"", Faizabad, U.P",Hum Aap
-247,2,"Faizabad, U.P","Hum Aap"
+322,2,"Eenadu, Hyderabad","Eenadu, Hyderabad"
+322,2,"Eenadu, Telugu daily, Hyderabad issue dated 7.3.1999","Eenadu, Hyderabad"
+247,2,"""Hum Aap"", Faizabad, U.P","Faizabad, U.P"
+247,2,"Faizabad, U.P","Faizabad, U.P"
 241,2,Gana-shakti,Ganashakti
 241,2,Ganashakti,Ganashakti
 115,2,Gauri Lankesh Bangaluru,Gauri Lankesh Bangaluru
 115,2,"Gauri Lankesh, Bangaluru",Gauri Lankesh Bangaluru
 206,2,"Goa Doot, Marathi Daily, Goa","Goa Doot, Marathi Daily, Goa"
 206,2,"Goa Doot, Marathi Daily, Panaji (Goa)","Goa Doot, Marathi Daily, Goa"
-211,2,"Gujarat Samachar, Surat","Gujarat Samachar"
-211,2,"Gujarat Samachar, Surat, Gujarat","Gujarat Samachar"
+211,2,"Gujarat Samachar, Surat","Gujarat Samachar, Surat"
+211,2,"Gujarat Samachar, Surat, Gujarat","Gujarat Samachar, Surat"
 126,2,Hai,Hai
 126,2,"Hai GuduguSidiliu, Doddaballapur (Karnataka)",Hai
 167,2,Dainik Hari Bhoomi,Hari Bhoomi
@@ -613,24 +613,24 @@ cluster_id,cluster_size,variant,canonical
 169,2,Hindsat,Hindsat
 128,2,Hindu,Hindu
 128,2,The Hindu,Hindu
-318,2,"Hindustan Times, New Delhi. ’’",Hindustan Times
-318,2,"The Hindustan Times, New Delhi. ’’ Dismissed-not",Hindustan Times
-224,2,Hindustan Times. (14/319/18-19-PCI),Hindustan Times
-224,2,The Hindustan Times. (14/199/18-19-PCI),Hindustan Times
+318,2,"Hindustan Times, New Delhi. ’’","Hindustan Times, New Delhi. ’’"
+318,2,"The Hindustan Times, New Delhi. ’’ Dismissed-not","Hindustan Times, New Delhi. ’’"
+224,2,Hindustan Times. (14/319/18-19-PCI),Hindustan Times. (14/319/18-19-PCI)
+224,2,The Hindustan Times. (14/199/18-19-PCI),Hindustan Times. (14/319/18-19-PCI)
 254,2,"Dainik Hindustan, Hindi Daily","Hindustan, Hindi Daily"
 254,2,"Hindustan, Hindi Daily","Hindustan, Hindi Daily"
 232,2,"'Hindustan', Hindi daily","Hindustan, Hindi daily"
 232,2,"Hindustan, Hindi daily","Hindustan, Hindi daily"
 296,2,"Dainik Hindustan, Patna edition","Hindustan, Patna edition"
 296,2,"Hindustan, Patna edition","Hindustan, Patna edition"
-220,2,Hindustan. (14/374/18-19-PCI),Hindustan
-220,2,Hindustan. (14/75/18-19-PCI),Hindustan
-256,2,In-dian Express,Indian Express
-256,2,Indian Ex-press,Indian Express
-253,2,"In-dian Express, Bombay",Indian Express
-253,2,"Indian Ex-press, Bombay",Indian Express
-302,2,"Indian Express, English daily",Indian Express
-302,2,"Indian Express, English daily Cochin",Indian Express
+220,2,Hindustan. (14/374/18-19-PCI),Hindustan. (14/75/18-19-PCI)
+220,2,Hindustan. (14/75/18-19-PCI),Hindustan. (14/75/18-19-PCI)
+256,2,In-dian Express,In-dian Express
+256,2,Indian Ex-press,In-dian Express
+253,2,"In-dian Express, Bombay","Indian Ex-press, Bombay"
+253,2,"Indian Ex-press, Bombay","Indian Ex-press, Bombay"
+302,2,"Indian Express, English daily","Indian Express, English daily"
+302,2,"Indian Express, English daily Cochin","Indian Express, English daily"
 243,2,Indian Post,Indian Post
 243,2,the Indian Post,Indian Post
 135,2,Inquilab,Inquilab
@@ -647,8 +647,8 @@ cluster_id,cluster_size,variant,canonical
 179,2,"Jodhpur, Rajasthan","Jodhpur, Rajasthan"
 245,2,Jugantar,Jugantar
 245,2,Jugantar Patrika (Bengali),Jugantar
-228,2,"Kalyan Clean Times, Ulhasnagar. (14/322/17-18-PCI)",Kalyan Clean Times
-228,2,"Kalyan Clean Times, Ulhasnagar. (14/471/17-18-PCI)",Kalyan Clean Times
+228,2,"Kalyan Clean Times, Ulhasnagar. (14/322/17-18-PCI)","Kalyan Clean Times, Ulhasnagar. (14/322/17-18-PCI)"
+228,2,"Kalyan Clean Times, Ulhasnagar. (14/471/17-18-PCI)","Kalyan Clean Times, Ulhasnagar. (14/322/17-18-PCI)"
 300,2,Karavali Ale,Karavali Ale
 300,2,"Publisher Karavali Ale M/s. Chitra, Publications (P) Ltd",Karavali Ale
 252,2,"Karavali Munjavu, Karwar, Karnataka","Karavali Munjavu, Karwar, Karnataka"
@@ -657,8 +657,8 @@ cluster_id,cluster_size,variant,canonical
 191,2,Khabre Aaj Tak,Khabre Aaj Tak
 317,2,"'Kootyudh' a Hindi evening newspaper, Jaipur","Kootyudh a daily evening newspaper, Jaipur"
 317,2,"Kootyudh a daily evening newspaper, Jaipur","Kootyudh a daily evening newspaper, Jaipur"
-181,2,"Dharitri, Odisha daily for allegedly publishing Paid News during General Elelctions-2014 in the garb of news","Krantidhara, Odisha"
-181,2,"Krantidhara, Odisha for allegedly publishing Paid News during General Elelctions-2014 in the garb of news","Krantidhara, Odisha"
+181,2,"Dharitri, Odisha daily for allegedly publishing Paid News during General Elelctions-2014 in the garb of news","Krantidhara, Odisha for allegedly publishing Paid News during General Elelctions-2014 in the garb of news"
+181,2,"Krantidhara, Odisha for allegedly publishing Paid News during General Elelctions-2014 in the garb of news","Krantidhara, Odisha for allegedly publishing Paid News during General Elelctions-2014 in the garb of news"
 230,2,Kumudam,Kumudam
 230,2,Kumudam Reporter. (14/11/18-19-PCI),Kumudam
 131,2,Lankesh Patrika,Lankesh Patrika
@@ -677,18 +677,18 @@ cluster_id,cluster_size,variant,canonical
 103,2,Lokshahi Warta,Lokshahi Varta
 258,2,"Mahanagar, Marathi Daily","Mahanagar, Marathi Daily"
 258,2,"Mahanagar, Marathi daily","Mahanagar, Marathi Daily"
-244,2,"Maharashtra Times, Bombay","Maharashtra Times"
-244,2,"Maharashtra Times, Marathi Daily, Fort, Bombay","Maharashtra Times"
-283,2,"Maharashtra Times, Mumbai issue dated 21.2.97","Maharashtra Times"
-283,2,"Maharashtra Times, Mumbai issue dated 22.2.97","Maharashtra Times"
+244,2,"Maharashtra Times, Bombay","Maharashtra Times, Bombay"
+244,2,"Maharashtra Times, Marathi Daily, Fort, Bombay","Maharashtra Times, Bombay"
+283,2,"Maharashtra Times, Mumbai issue dated 21.2.97","Maharashtra Times, Mumbai issue dated 21.2.97"
+283,2,"Maharashtra Times, Mumbai issue dated 22.2.97","Maharashtra Times, Mumbai issue dated 21.2.97"
 151,2,Mail Today,Mail Today
 151,2,"The Editor, Mail Today",Mail Today
 129,2,Malai Marasu,Malai Murasu
 129,2,Malai Murasu,Malai Murasu
 205,2,Malar,Malar
 205,2,"Malar Weekly, Puducherry",Malar
-299,2,"Malayala Manorama, Kannur, Kerala","Malayala Manorama, Kerala"
-299,2,"Malayala Manorama, Kannur, Kerala. ’’","Malayala Manorama, Kerala"
+299,2,"Malayala Manorama, Kannur, Kerala","Malayala Manorama, Kannur, Kerala"
+299,2,"Malayala Manorama, Kannur, Kerala. ’’","Malayala Manorama, Kannur, Kerala"
 156,2,Maru lahar,Maru lahar
 156,2,Maru lehar,Maru lahar
 184,2,Mathrubhumi Daily,Mathrubhumi Daily
@@ -701,18 +701,18 @@ cluster_id,cluster_size,variant,canonical
 101,2,Mumbai. Dainik Sandhya (Marathi),Mumbai. Dainik Sandhya (Marathi)
 104,2,Dainik Nai Duniya,Nai Duniya
 104,2,Nai Duniya,Nai Duniya
-110,2,"Nai Duniya,  Indore, M.P","Nai Duniya"
-110,2,"Nai Duniya, M.P","Nai Duniya"
+110,2,"Nai Duniya,  Indore, M.P","Nai Duniya, M.P"
+110,2,"Nai Duniya, M.P","Nai Duniya, M.P"
 214,2,Nakheeran,Nakheeran
 214,2,Nakkheeran,Nakheeran
-189,2,"Namadhu Manasatchi, Puducherry",Namadu Manasatchi
-189,2,Namadu Manasatchi Puducherry,Namadu Manasatchi
+189,2,"Namadhu Manasatchi, Puducherry",Namadu Manasatchi Puducherry
+189,2,Namadu Manasatchi Puducherry,Namadu Manasatchi Puducherry
 313,2,"Nandgaon Times, Rajnandgaon","Nandgaon Times, Rajnandgaon"
 313,2,"Nandgaon Times, Rajnandgaon (M.P.)","Nandgaon Times, Rajnandgaon"
 187,2,Nav Dunia,Nav Dunia
 187,2,Nav Duniya,Nav Dunia
-308,2,"Nav Karma Yug, Banda issues dated 26.12.2001","Nav Karma yug"
-308,2,"Nav Karma yug, Banda issues dated 29.11,2001","Nav Karma yug"
+308,2,"Nav Karma Yug, Banda issues dated 26.12.2001","Nav Karma yug, Banda issues dated 29.11,2001"
+308,2,"Nav Karma yug, Banda issues dated 29.11,2001","Nav Karma yug, Banda issues dated 29.11,2001"
 315,2,"Navakal Marathi daily, Bombay","Navakal Marathi daily, Bombay"
 315,2,"Navakal, Marathi daily, Bombay","Navakal Marathi daily, Bombay"
 292,2,Navhind Times,Navhind Times
@@ -727,14 +727,14 @@ cluster_id,cluster_size,variant,canonical
 109,2,Nirbhay Punjab,Nirbhay
 276,2,'North East Times',North East Times
 276,2,North East Times,North East Times
-306,2,Metro Now,Metro Now
-306,2,Now,Metro Now
-310,2,"Pioneer, N.D","Pioneer"
-310,2,"The Pioneer, N.D","Pioneer"
-255,2,"Prabhat Khabar, Dhanbad, Bihar",Prabhat Khabar
-255,2,"Prabhat Khabar, District Dhanbad, Bihar",Prabhat Khabar
-231,2,Prabhat Khabar. (14/333/18-19-PCI),Prabhat Khabar
-231,2,Prabhat Khabar. (14/405/18-19-PCI),Prabhat Khabar
+306,2,Metro Now,Now
+306,2,Now,Now
+310,2,"Pioneer, N.D","Pioneer, N.D"
+310,2,"The Pioneer, N.D","Pioneer, N.D"
+255,2,"Prabhat Khabar, Dhanbad, Bihar","Prabhat Khabar, Dhanbad, Bihar"
+255,2,"Prabhat Khabar, District Dhanbad, Bihar","Prabhat Khabar, Dhanbad, Bihar"
+231,2,Prabhat Khabar. (14/333/18-19-PCI),Prabhat Khabar. (14/333/18-19-PCI)
+231,2,Prabhat Khabar. (14/405/18-19-PCI),Prabhat Khabar. (14/333/18-19-PCI)
 287,2,Pragatibadi,Pragativadi
 287,2,Pragativadi,Pragativadi
 155,2,Prayan,Prayan
@@ -745,26 +745,26 @@ cluster_id,cluster_size,variant,canonical
 119,2,Pudhari,Pudhari
 157,2,Pune Mirror,Pune Mirror
 157,2,"Pune Mirror, Pune",Pune Mirror
-163,2,"Punjab Kesari, Rajasthan",Punjab Kesari
-163,2,"Rajasthan Punjab Kesari, Jaipur, Rajasthan",Punjab Kesari
+163,2,"Punjab Kesari, Rajasthan","Punjab Kesari, Rajasthan"
+163,2,"Rajasthan Punjab Kesari, Jaipur, Rajasthan","Punjab Kesari, Rajasthan"
 194,2,'Punjabi Tribune',Punjabi Tribune
 194,2,Punjabi Tribune,Punjabi Tribune
 130,2,Qamar Express,Qamar Express
 130,2,Qamar Express and Rashtriya Nirvivad,Qamar Express
 280,2,Qaumi Awaz,Qaumi Awaz
 280,2,Quami Awaz,Qaumi Awaz
-210,2,"Dashpur Express, Hindi Daily",Dashpur Express
-210,2,"Raj Express, Hindi Daily",Raj Express
-227,2,Rajasthan Patrika. (14/215/18-19-PCI),Rajasthan Patrika
-227,2,Rajasthan Patrika. (14/657/18-19-PCI),Rajasthan Patrika
+210,2,"Dashpur Express, Hindi Daily","Raj Express, Hindi Daily"
+210,2,"Raj Express, Hindi Daily","Raj Express, Hindi Daily"
+227,2,Rajasthan Patrika. (14/215/18-19-PCI),Rajasthan Patrika. (14/215/18-19-PCI)
+227,2,Rajasthan Patrika. (14/657/18-19-PCI),Rajasthan Patrika. (14/215/18-19-PCI)
 324,2,Rajdhani Tribune,Rajdhani Tribunę
 324,2,Rajdhani Tribunę,Rajdhani Tribunę
 161,2,"Rashtradoot, Jaipur, Rajasthan","Rashtradoot, Rajasthan"
 161,2,"Rashtradoot, Rajasthan","Rashtradoot, Rajasthan"
 263,2,"Rashtriya Sahara, Noida","Rashtriya Sahara, Noida"
 263,2,"Rashtriya Sahara, Noida, U.P","Rashtriya Sahara, Noida"
-329,2,"Rohini Samarpan Times, Delhi. ’’ Matter allowed",Rohini Samarpan Times
-329,2,Rohini Samarpan Times. ’’ Matter allowed,Rohini Samarpan Times
+329,2,"Rohini Samarpan Times, Delhi. ’’ Matter allowed",Rohini Samarpan Times. ’’ Matter allowed
+329,2,Rohini Samarpan Times. ’’ Matter allowed,Rohini Samarpan Times. ’’ Matter allowed
 154,2,Royal Bulletin,Royal Bulletin
 154,2,"The Editor, Royal Bulletin",Royal Bulletin
 269,2,"Sadin, Assamese Weekly, Guwahati","Sadin, Guwahati"
@@ -797,12 +797,12 @@ cluster_id,cluster_size,variant,canonical
 177,2,Semariya Express,Semariya Express
 246,2,Sentinel,Sentinel
 246,2,The Sentinel,Sentinel
-291,2,"Sentinel, Guwahati","Sentinel"
-291,2,"The Sentinel, Guwahati","Sentinel"
-265,2,"State Times, Jammu","State Times"
-265,2,"The State Times, Jammu","State Times"
-312,2,"Statesman, N.D","Statesman"
-312,2,"the Statesman, English daily N.D","Statesman"
+291,2,"Sentinel, Guwahati","Sentinel, Guwahati"
+291,2,"The Sentinel, Guwahati","Sentinel, Guwahati"
+265,2,"State Times, Jammu","State Times, Jammu"
+265,2,"The State Times, Jammu","State Times, Jammu"
+312,2,"Statesman, N.D","Statesman, N.D"
+312,2,"the Statesman, English daily N.D","Statesman, N.D"
 238,2,Anda-man and Nicobar Islands Sun Times,Sun Times
 238,2,Sun Times,Sun Times
 134,2,Dainik Swatantra Bharat,Swatantra Bharat
@@ -813,282 +813,287 @@ cluster_id,cluster_size,variant,canonical
 290,2,Swatantra Media for publishing defamatory news items,Swatantra Media
 261,2,"Syandan Patrika, Agartala","Syandan Patrika, Agartala"
 261,2,"Syandan Patrika, Bengali Daily, Agartala","Syandan Patrika, Agartala"
-282,2,"Tarun Bharat, Nagpur issue dated 21.2.97","Tarun Bharat, Nagpur"
-282,2,"Tarun Bharat, Nagpur issue dated 22.2.97","Tarun Bharat, Nagpur"
+282,2,"Tarun Bharat, Nagpur issue dated 21.2.97","Tarun Bharat, Nagpur issue dated 21.2.97"
+282,2,"Tarun Bharat, Nagpur issue dated 22.2.97","Tarun Bharat, Nagpur issue dated 21.2.97"
 285,2,Dainik Tarun Chhatisgarh,Tarun Chhatisgarh
 285,2,Tarun Chhatisgarh,Tarun Chhatisgarh
 124,2,The Canara,The Canara
 124,2,The Canara Times,The Canara
-268,2,The Dainik Hindustan,Dainik Hindustan
-268,2,The Hindustan Dainik,Dainik Hindustan
-152,2,The Dainik Jagran,Dainik Jagran
-152,2,"The Editor, Dainik Jagran",Dainik Jagran
+268,2,The Dainik Hindustan,The Dainik Hindustan
+268,2,The Hindustan Dainik,The Dainik Hindustan
+152,2,The Dainik Jagran,The Dainik Jagran
+152,2,"The Editor, Dainik Jagran",The Dainik Jagran
 233,2,The Delhi Times,The Delhi Times
 233,2,"The Times of India, New Delhi issue dated May 10, 1990",The Delhi Times
-279,2,"The Navhind Times, Panjim","Navhind Times, Panjim"
-279,2,"The Navhind Times, Panjim, Goa","Navhind Times, Panjim"
-106,2,The Pioneer,Pioneer
-106,2,The The Pioneer,Pioneer
-327,2,"The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan","Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan"
-327,2,"The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan Dismissed on merits","Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan"
-239,2,"The States-man, Calcutta","Statesman"
-239,2,"The Statesman, Calcutta","Statesman"
-117,2,"The Tele-graph, Calcutta","The Telegraph"
-117,2,"The Telegraph, Calcutta","The Telegraph"
-225,2,"The Times of India, New Delhi. (14/93/18-19-PCI)","Times of India"
-225,2,"The Times of India, New Delhi. ’’","Times of India"
-209,2,"The Times  of India, Pune","Times of India"
-209,2,"The Times of India, Pune","Times of India"
-113,2,"Rajasthan Patrika, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Divya Bhaskar, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Dainik Bhaskar, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Bhopal Samachar, M Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, News 4, Rajasthan Complaint of Dr. Suneet Soni, Jaipur against the Editor, Times of India, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Hindi Pradesh-18, Ahmedabad Complaint of Dr. Suneet Soni, Jaipur against the Editor, Google India Pvt. Ltd","Times of India"
-113,2,"Times of India, Ahmedabad","Times of India"
-242,2,"The Times of India, Patna edition","Times of India"
-242,2,"Times of India, Patna edition","Times of India"
+279,2,"The Navhind Times, Panjim","The Navhind Times, Panjim"
+279,2,"The Navhind Times, Panjim, Goa","The Navhind Times, Panjim"
+106,2,The Pioneer,The Pioneer
+106,2,The The Pioneer,The Pioneer
+327,2,"The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan","The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan"
+327,2,"The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan Dismissed on merits","The Pratah Kal and Dainik Bhaskar of Udaipur, Rajasthan"
+239,2,"The States-man, Calcutta","The Statesman, Calcutta"
+239,2,"The Statesman, Calcutta","The Statesman, Calcutta"
+117,2,"The Tele-graph, Calcutta","The Telegraph, Calcutta"
+117,2,"The Telegraph, Calcutta","The Telegraph, Calcutta"
+225,2,"The Times of India, New Delhi. (14/93/18-19-PCI)","The Times of India, New Delhi. ’’"
+225,2,"The Times of India, New Delhi. ’’","The Times of India, New Delhi. ’’"
+209,2,"The Times  of India, Pune","The Times of India, Pune"
+209,2,"The Times of India, Pune","The Times of India, Pune"
+113,2,"Rajasthan Patrika, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Divya Bhaskar, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Dainik Bhaskar, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Bhopal Samachar, M Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, News 4, Rajasthan Complaint of Dr. Suneet Soni, Jaipur against the Editor, Times of India, Jaipur Complaint of Dr. Suneet Soni, Jaipur against the Editor, Hindi Pradesh-18, Ahmedabad Complaint of Dr. Suneet Soni, Jaipur against the Editor, Google India Pvt. Ltd","Times of India, Ahmedabad"
+113,2,"Times of India, Ahmedabad","Times of India, Ahmedabad"
+242,2,"The Times of India, Patna edition","Times of India, Patna edition"
+242,2,"Times of India, Patna edition","Times of India, Patna edition"
 125,2,Tom Tom,Tom Tom
 125,2,"Tom Tom, Gudur",Tom Tom
 301,2,Daily Urdu Action,Urdu Action
 301,2,Urdu Action,Urdu Action
 199,2,The Urdu Times,Urdu Times
 199,2,Urdu Times,Urdu Times
-297,2,"-in-Chief, Vaartha, Hyderabad, A.P","Vaartha"
-297,2,"Vaartha, Hyderabad, A.P","Vaartha"
+297,2,"-in-Chief, Vaartha, Hyderabad, A.P","Vaartha, Hyderabad, A.P"
+297,2,"Vaartha, Hyderabad, A.P","Vaartha, Hyderabad, A.P"
 200,2,Sandhya Veer Arjun,Veer Arjun
 200,2,Veer Arjun,Veer Arjun
 149,2,"Veer Pratap, Jalandhar","Veer Pratap, Jalandhar"
 149,2,"Veer Pratap, Jalandhar City","Veer Pratap, Jalandhar"
 266,2,Vidarbha Chandika,Vidarbha Chandika
 266,2,Vidarbha Chandika published from,Vidarbha Chandika
-207,2,"Vidhan Bijnor, Kesari, U.P","Vidhan Kesari"
-207,2,"Vidhan Kesari, Bjinor,UP","Vidhan Kesari"
-235,2,"'Vishwa Vyapar', a Hindi daily of","Vishwa Vyapar"
-235,2,"Vishwa Vyapar, a Hindi daily of","Vishwa Vyapar"
-229,2,Youth India. (14/163/17-18-PCT),Youth India
-229,2,Youth India. (14/376/17-18-PCI),Youth India
+207,2,"Vidhan Bijnor, Kesari, U.P","Vidhan Kesari, Bjinor,UP"
+207,2,"Vidhan Kesari, Bjinor,UP","Vidhan Kesari, Bjinor,UP"
+235,2,"'Vishwa Vyapar', a Hindi daily of","Vishwa Vyapar, a Hindi daily of"
+235,2,"Vishwa Vyapar, a Hindi daily of","Vishwa Vyapar, a Hindi daily of"
+229,2,Youth India. (14/163/17-18-PCT),Youth India. (14/376/17-18-PCI)
+229,2,Youth India. (14/376/17-18-PCI),Youth India. (14/376/17-18-PCI)
 316,2,"Columnist Sh. Mani Shankar Aiyer, M.P","columnist Sh. Mani Shankar Aiyar, M.P"
 316,2,"columnist Sh. Mani Shankar Aiyar, M.P","columnist Sh. Mani Shankar Aiyar, M.P"
-1549,1,"""Al-Fateh-Nau"", Amravati","Al-Fateh-Nau"
-1480,1,"""Chandigarh News Line""","Chandigarh News Line"
-1544,1,"""Dainik Dava""","Dainik Dava"
-1479,1,"""Dainik Samwalia Sandesh"" Mandsaur, M.P","Dainik Samwalia Sandesh"
-1477,1,"""Mardhani"" weekly","Mardhani"
-1540,1,"""Nirmohi Weekly, Bhind","Nirmohi Weekly"
-1541,1,"""Semariya Express""","Semariya Express"
-1543,1,"""Shabdon Ki Jung""","Shabdon Ki Jung"
-1870,1,"""The Pioneer' English Daily",Pioneer
+1549,1,"""Al-Fateh-Nau"", Amravati","""Al-Fateh-Nau"", Amravati"
+1480,1,"""Chandigarh News Line""","""Chandigarh News Line"""
+1544,1,"""Dainik Dava""","""Dainik Dava"""
+1479,1,"""Dainik Samwalia Sandesh"" Mandsaur, M.P","""Dainik Samwalia Sandesh"" Mandsaur, M.P"
+1477,1,"""Mardhani"" weekly","""Mardhani"" weekly"
+1540,1,"""Nirmohi Weekly, Bhind","""Nirmohi Weekly, Bhind"
+1541,1,"""Semariya Express""","""Semariya Express"""
+1543,1,"""Shabdon Ki Jung""","""Shabdon Ki Jung"""
+1597,1,"""Taranga' a Kannada Weekly","""Taranga' a Kannada Weekly"
+1909,1,"""The Afternoon', English daily, Bombay","""The Afternoon', English daily, Bombay"
+1869,1,"""The Asian Age'","""The Asian Age'"
+1863,1,"""The Karnataka Doot' Fortnightly","""The Karnataka Doot' Fortnightly"
+1870,1,"""The Pioneer' English Daily","""The Pioneer' English Daily"
 1881,1,"'1970', Hindi fortnightly","'1970', Hindi fortnightly"
-1226,1,"'Action Weekly News Maga-zine', Dispur. Sept. 23, 1991","Action Weekly News Maga-zine"
-1241,1,"'Adhar Sutra, Faridabad","Adhar Sutra"
-1898,1,"'Adhibakta' Nepali newspaper, Gangtok (Sikkim)","Adhibakta"
-468,1,"'Ajira Odisa', Oriya Weekly","Ajira Odisa"
-2293,1,"'Aman Sandesh', Weekly Sheikhpur, Badaun","Aman Sandesh"
-1098,1,"'Amar Kiran', Durg","Amar Kiran"
-1246,1,"'Amrita Bazar Patrika, Jamshedpur, Bihar","Amrita Bazar Patrika"
-1258,1,'Andhra Bhoomi' published from Vishakapatnam,'Andhra Bhoomi'
-1467,1,"'Andhra Jyoti', Telugu Daily, Vijayawada","Andhra Jyoti"
-1893,1,"'Atal', Hindi weekly","Atal"
+1226,1,"'Action Weekly News Maga-zine', Dispur. Sept. 23, 1991","'Action Weekly News Maga-zine', Dispur. Sept. 23, 1991"
+1241,1,"'Adhar Sutra, Faridabad","'Adhar Sutra, Faridabad"
+1898,1,"'Adhibakta' Nepali newspaper, Gangtok (Sikkim)","'Adhibakta' Nepali newspaper, Gangtok (Sikkim)"
+468,1,"'Ajira Odisa', Oriya Weekly","'Ajira Odisa', Oriya Weekly"
+2293,1,"'Aman Sandesh', Weekly Sheikhpur, Badaun","'Aman Sandesh', Weekly Sheikhpur, Badaun"
+1098,1,"'Amar Kiran', Durg","'Amar Kiran', Durg"
+1246,1,"'Amrita Bazar Patrika, Jamshedpur, Bihar","'Amrita Bazar Patrika, Jamshedpur, Bihar"
+1258,1,'Andhra Bhoomi' published from Vishakapatnam,'Andhra Bhoomi' published from Vishakapatnam
+1467,1,"'Andhra Jyoti', Telugu Daily, Vijayawada","'Andhra Jyoti', Telugu Daily, Vijayawada"
+1893,1,"'Atal', Hindi weekly","'Atal', Hindi weekly"
 1106,1,'Awaj','Awaj'
-1628,1,"'Bharat Bhushan Dr. Ambedkar', Kannada Fornightly","Bharat Bhushan Dr. Ambedkar"
+1628,1,"'Bharat Bhushan Dr. Ambedkar', Kannada Fornightly","'Bharat Bhushan Dr. Ambedkar', Kannada Fornightly"
 1260,1,'Bhavishya Saathi','Bhavishya Saathi'
-1460,1,"'Boodhbar' Assamese Weekly, (Assam)","Boodhbar"
-1270,1,"'Chalte Kadam', Yamuna Nagar, Haryana","Chalte Kadam"
-1089,1,"'Chhatisgarh Gaurav', Chhatisgarh","Chhatisgarh Gaurav"
+1460,1,"'Boodhbar' Assamese Weekly, (Assam)","'Boodhbar' Assamese Weekly, (Assam)"
+1270,1,"'Chalte Kadam', Yamuna Nagar, Haryana","'Chalte Kadam', Yamuna Nagar, Haryana"
+1089,1,"'Chhatisgarh Gaurav', Chhatisgarh","'Chhatisgarh Gaurav', Chhatisgarh"
 1103,1,'Civic Forum','Civic Forum'
-1251,1,"'Crime Informer', Urdu frotnightly","Crime Informer"
-2034,1,"'Dabra Sandesh' weekly, issue dated 24.7.92","Dabra Sandesh"
+1251,1,"'Crime Informer', Urdu frotnightly","'Crime Informer', Urdu frotnightly"
+2034,1,"'Dabra Sandesh' weekly, issue dated 24.7.92","'Dabra Sandesh' weekly, issue dated 24.7.92"
 1267,1,'Daily Excelsior','Daily Excelsior'
-2321,1,"'Daily Sandesh', Ahmedabad","Daily Sandesh"
+2321,1,"'Daily Sandesh', Ahmedabad","'Daily Sandesh', Ahmedabad"
 1266,1,'Dainik Amar Ujala','Dainik Amar Ujala'
-1994,1,'Dainik Bhaskar' Hindi daily,'Dainik Bhaskar'
+1994,1,'Dainik Bhaskar' Hindi daily,'Dainik Bhaskar' Hindi daily
 2307,1,'Dainik Kamal Netra','Dainik Kamal Netra'
 1262,1,'Dainik Keerti Kranti','Dainik Keerti Kranti'
-1272,1,"'Dainik Mazdoor Times', Chandarpur, Maharashtra","Dainik Mazdoor Times"
-1094,1,"'Dainik Mewat', Gurgaon","Dainik Mewat"
+1272,1,"'Dainik Mazdoor Times', Chandarpur, Maharashtra","'Dainik Mazdoor Times', Chandarpur, Maharashtra"
+1094,1,"'Dainik Mewat', Gurgaon","'Dainik Mewat', Gurgaon"
 2288,1,'Dainik Rashtriya Sahara','Dainik Rashtriya Sahara'
 1082,1,'Dainik Royal Bulletin','Dainik Royal Bulletin'
 1078,1,'Dainik Savika','Dainik Savika'
-1871,1,'Dainik Sonar Cachar' Bengali daily,'Dainik Sonar Cachar'
-476,1,"'Dainik Surya Jagran', Urai","Dainik Surya Jagran"
+1871,1,'Dainik Sonar Cachar' Bengali daily,'Dainik Sonar Cachar' Bengali daily
+476,1,"'Dainik Surya Jagran', Urai","'Dainik Surya Jagran', Urai"
 1255,1,'Deccan Chro-nicle','Deccan Chro-nicle'
-1466,1,"'Deccan Chronicle', English Daily, Secunderabad","Deccan Chronicle"
-1895,1,"'Deepika Daily', Kerala","Deepika Daily"
-1109,1,"'Delhi Ke Sholey', Hindi Weekly","Delhi Ke Sholey"
+1466,1,"'Deccan Chronicle', English Daily, Secunderabad","'Deccan Chronicle', English Daily, Secunderabad"
+1895,1,"'Deepika Daily', Kerala","'Deepika Daily', Kerala"
+1109,1,"'Delhi Ke Sholey', Hindi Weekly","'Delhi Ke Sholey', Hindi Weekly"
 2294,1,'Desh Ki Dharti','Desh Ki Dharti'
-1271,1,"'Deshbandhu', Patna, M. P","Deshbandhu"
-1239,1,"'Dhankshet', a Bengali weekly published from Nandakumar, District Midnapur","Dhankshet"
-1130,1,'Eenadu Andhra Pradesh. (14/537/17-18-PCI),Eenadu
+1271,1,"'Deshbandhu', Patna, M. P","'Deshbandhu', Patna, M. P"
+1239,1,"'Dhankshet', a Bengali weekly published from Nandakumar, District Midnapur","'Dhankshet', a Bengali weekly published from Nandakumar, District Midnapur"
+1130,1,'Eenadu Andhra Pradesh. (14/537/17-18-PCI),'Eenadu Andhra Pradesh. (14/537/17-18-PCI)
 1062,1,'Faisal-e-Jadeed','Faisal-e-Jadeed'
-1615,1,'Fouzaan' Urdu Weekly of Thane,'Fouzaan'
-1465,1,"'Gadinada Sanchari Daily', Medikeri, Karnataka","Gadinada Sanchari"
-1088,1,'Gandinada Sanchari' Kannada Weekly Karnataka,'Gandinada Sanchari'
-1242,1,"'Geleya', Kannada weekly, Chikma-galur","Geleya"
+1615,1,'Fouzaan' Urdu Weekly of Thane,'Fouzaan' Urdu Weekly of Thane
+1465,1,"'Gadinada Sanchari Daily', Medikeri, Karnataka","'Gadinada Sanchari Daily', Medikeri, Karnataka"
+1088,1,'Gandinada Sanchari' Kannada Weekly Karnataka,'Gandinada Sanchari' Kannada Weekly Karnataka
+1242,1,"'Geleya', Kannada weekly, Chikma-galur","'Geleya', Kannada weekly, Chikma-galur"
 1085,1,'Gulabi Current','Gulabi Current'
-1455,1,"'Guru Ji Samachar', Hindi Daily","Guru Ji Samachar"
-1091,1,"'Halli Inda Dillige', Kannada monthly","Halli Inda Dillige"
-1240,1,"'Hardwar Diary', Hindi Hardwar. weekly","Hardwar Diary"
-1073,1,"'High Blast', Jagadhari, Haryana","High Blast"
-1059,1,"'Indian Express', Bombay","Indian Express"
-1990,1,"'Indian Express', N.D","Indian Express"
-1060,1,"'Indian Express', New Delhi for an article encaptioned: ""The Conspirator as Referee' in its issue dated July 10, 1988","Indian Express"
+1455,1,"'Guru Ji Samachar', Hindi Daily","'Guru Ji Samachar', Hindi Daily"
+1091,1,"'Halli Inda Dillige', Kannada monthly","'Halli Inda Dillige', Kannada monthly"
+1240,1,"'Hardwar Diary', Hindi Hardwar. weekly","'Hardwar Diary', Hindi Hardwar. weekly"
+1073,1,"'High Blast', Jagadhari, Haryana","'High Blast', Jagadhari, Haryana"
+1059,1,"'Indian Express', Bombay","'Indian Express', Bombay"
+1990,1,"'Indian Express', N.D","'Indian Express', N.D"
+1060,1,"'Indian Express', New Delhi for an article encaptioned: ""The Conspirator as Referee' in its issue dated July 10, 1988","'Indian Express', New Delhi for an article encaptioned: ""The Conspirator as Referee' in its issue dated July 10, 1988"
 349,1,'Islami Express','Islami Express'
-2305,1,"'Itwari Patrika', Jaipur","Itwari Patrika"
+2305,1,"'Itwari Patrika', Jaipur","'Itwari Patrika', Jaipur"
 1613,1,'JAK Times' Jammu,'JAK Times' Jammu
-1097,1,'Jan Viswas' Pilibhit,'Jan Viswas'
-1462,1,"'Jannayak', Hindi Daily Kota, Rajasthan","Jannayak"
-1432,1,'Jansatta' Hindi daily Bombay,'Jansatta'
-1071,1,"'Jansatta' issue dated March 21, 1988","Jansatta"
-1233,1,"'Jansatta', Hindi daily","Jansatta"
-1234,1,"'Jansatta', Hindi daily, issue dated 26. 10. 92","Jansatta"
-1998,1,"'Kamal Awaz' Hindi weekly, Lalitpur","Kamal Awaz"
-2018,1,"'Kantak Path' Hindi weekly, Bijnor","Kantak Path"
-1621,1,'Karaval' Malayalam daily,'Karaval'
-1428,1,"'Kashmir Times', Jammu (J&K)","Kashmir Times"
-1461,1,"'Keshav Navneet' Hindi evening daily, Jaipur","Keshav Navneet"
+1097,1,'Jan Viswas' Pilibhit,'Jan Viswas' Pilibhit
+1462,1,"'Jannayak', Hindi Daily Kota, Rajasthan","'Jannayak', Hindi Daily Kota, Rajasthan"
+1432,1,'Jansatta' Hindi daily Bombay,'Jansatta' Hindi daily Bombay
+1071,1,"'Jansatta' issue dated March 21, 1988","'Jansatta' issue dated March 21, 1988"
+1233,1,"'Jansatta', Hindi daily","'Jansatta', Hindi daily"
+1234,1,"'Jansatta', Hindi daily, issue dated 26. 10. 92","'Jansatta', Hindi daily, issue dated 26. 10. 92"
+1998,1,"'Kamal Awaz' Hindi weekly, Lalitpur","'Kamal Awaz' Hindi weekly, Lalitpur"
+2018,1,"'Kantak Path' Hindi weekly, Bijnor","'Kantak Path' Hindi weekly, Bijnor"
+1621,1,'Karaval' Malayalam daily,'Karaval' Malayalam daily
+1428,1,"'Kashmir Times', Jammu (J&K)","'Kashmir Times', Jammu (J&K)"
+1461,1,"'Keshav Navneet' Hindi evening daily, Jaipur","'Keshav Navneet' Hindi evening daily, Jaipur"
 1084,1,'Korba Sande','Korba Sande'
-1595,1,'Lakhtia Times' published from Kotkapura (Punjab),'Lakhtia Times'
-1269,1,"'Lokmat Samachar', Hindi daily, Nag-pur","Lokmat Samachar"
-1612,1,'Lokmat' daily of Jalgaon,'Lokmat'
-1105,1,"'Loksatta', a Marathi Daily of Bombay","Loksatta"
+1595,1,'Lakhtia Times' published from Kotkapura (Punjab),'Lakhtia Times' published from Kotkapura (Punjab)
+1269,1,"'Lokmat Samachar', Hindi daily, Nag-pur","'Lokmat Samachar', Hindi daily, Nag-pur"
+1612,1,'Lokmat' daily of Jalgaon,'Lokmat' daily of Jalgaon
+1105,1,"'Loksatta', a Marathi Daily of Bombay","'Loksatta', a Marathi Daily of Bombay"
 1594,1,'Madhya Pradesh Chronicle','Madhya Pradesh Chronicle'
-1417,1,"'Maya Magazine', Allahabad","Maya Magazine"
-1100,1,"'Mid-Day' for publishing an article in its issue dated March 31, 1989","Mid-Day"
-1261,1,"'Moradabad Bhoomi', Morada-bad","Moradabad Bhoomi"
-512,1,"'Murasoli', Madras","Murasoli"
-1469,1,'Muthal Marasu' Dindigul,'Muthal Marasu'
+1417,1,"'Maya Magazine', Allahabad","'Maya Magazine', Allahabad"
+1100,1,"'Mid-Day' for publishing an article in its issue dated March 31, 1989","'Mid-Day' for publishing an article in its issue dated March 31, 1989"
+1261,1,"'Moradabad Bhoomi', Morada-bad","'Moradabad Bhoomi', Morada-bad"
+512,1,"'Murasoli', Madras","'Murasoli', Madras"
+1469,1,'Muthal Marasu' Dindigul,'Muthal Marasu' Dindigul
 1092,1,'Nai Duniya','Nai Duniya'
-1107,1,"'Nakkeeran Weekly', Madras along with enclosures","Nakkeeran Weekly"
-479,1,'Namadhu Kalugu' Tamil Weekly of Madras,'Namadhu Kalugu'
+1107,1,"'Nakkeeran Weekly', Madras along with enclosures","'Nakkeeran Weekly', Madras along with enclosures"
+479,1,'Namadhu Kalugu' Tamil Weekly of Madras,'Namadhu Kalugu' Tamil Weekly of Madras
 1070,1,'Nav Bharal Times','Nav Bharal Times'
 1257,1,'Nav Bhaskar','Nav Bhaskar'
-1256,1,"'Nav Bhaskar', Raipur, M. P","Nav Bhaskar"
-1243,1,"'Nava Bharat', Hindi Daily","Nava Bharat"
-1433,1,"'Navakal' Marathi Daily, Maharashtra","Navakal"
+1256,1,"'Nav Bhaskar', Raipur, M. P","'Nav Bhaskar', Raipur, M. P"
+1243,1,"'Nava Bharat', Hindi Daily","'Nava Bharat', Hindi Daily"
+1433,1,"'Navakal' Marathi Daily, Maharashtra","'Navakal' Marathi Daily, Maharashtra"
 1989,1,'New Indian Express','New Indian Express'
 1101,1,'Newspost Weekly','Newspost Weekly'
 1068,1,'Nyayatantra','Nyayatantra'
-1449,1,"'O Heraldo' English Daily, Goa","O Heraldo"
+1449,1,"'O Heraldo' English Daily, Goa","'O Heraldo' English Daily, Goa"
 1095,1,'Organiser','Organiser'
 1629,1,'Patriot','Patriot'
-1247,1,"'Perennial Flow', Jammu","Perennial Flow"
-1096,1,'Pilibanga Kesari','Pilibanga Kesari'
-2008,1,"'Police News' weekly, Madras","Police News"
-2040,1,"'Police', a Tamil weekly journal","Police"
+1247,1,"'Perennial Flow', Jammu","'Perennial Flow', Jammu"
+1096,1,'Pilibanga Kesari,'Pilibanga Kesari
+2008,1,"'Police News' weekly, Madras","'Police News' weekly, Madras"
+2040,1,"'Police', a Tamil weekly journal","'Police', a Tamil weekly journal"
 1077,1,'Prabhat Khahar','Prabhat Khahar'
 1273,1,'Prajamitra' weekly,'Prajamitra' weekly
 1108,1,'Prashant Jyoti','Prashant Jyoti'
-1230,1,"'Public India, New Delhi for plagiarism of an article in its issue dated 1-15 Sept., 1990","Public India"
-1445,1,'Pudhari' Marathi daily,'Pudhari'
+1230,1,"'Public India, New Delhi for plagiarism of an article in its issue dated 1-15 Sept., 1990","'Public India, New Delhi for plagiarism of an article in its issue dated 1-15 Sept., 1990"
+1445,1,'Pudhari' Marathi daily,'Pudhari' Marathi daily
 1072,1,'Punjab Kesari','Punjab Kesari'
-1058,1,"'Punjab Kesari', Jalandhar","Punjab Kesari"
+1058,1,"'Punjab Kesari', Jalandhar","'Punjab Kesari', Jalandhar"
 1102,1,'RB Times','RB Times'
-1268,1,"'Raipur Today', Hindi weekly, Wardha, Maharashtra","Raipur Today"
-1899,1,"'Rajasthan Patrika', Hindi daily, Jaipur","Rajasthan Patrika"
-1080,1,'Rang Biranga Bharat','Rang Biranga Bharat'
-1468,1,"'Rashtra Deepika', Cochin, Kerala","Rashtra Deepika"
-1997,1,"'Samachar Mail', (Evening), Hindi daily of N.D","Samachar Mail"
+1268,1,"'Raipur Today', Hindi weekly, Wardha, Maharashtra","'Raipur Today', Hindi weekly, Wardha, Maharashtra"
+1899,1,"'Rajasthan Patrika', Hindi daily, Jaipur","'Rajasthan Patrika', Hindi daily, Jaipur"
+1080,1,'Rang.Biranga Bharat','Rang.Biranga Bharat'
+1468,1,"'Rashtra Deepika', Cochin, Kerala","'Rashtra Deepika', Cochin, Kerala"
+1997,1,"'Samachar Mail', (Evening), Hindi daily of N.D","'Samachar Mail', (Evening), Hindi daily of N.D"
 1265,1,'Sandhya Veer Arjun','Sandhya Veer Arjun'
-1274,1,"'Sandhya Veer Arjun', Hindi daily","Sandhya Veer Arjun"
-1451,1,"'Sanjh Loksatta', Marathi Daily, Bombay, Maharashtra","Sanjh Loksatta"
-1450,1,"'Sanjha Jansatta' Hindi Daily, Bombay (Maharashtra)","Sanjha Jansatta"
+1274,1,"'Sandhya Veer Arjun', Hindi daily","'Sandhya Veer Arjun', Hindi daily"
+1451,1,"'Sanjh Loksatta', Marathi Daily, Bombay, Maharashtra","'Sanjh Loksatta', Marathi Daily, Bombay, Maharashtra"
+1450,1,"'Sanjha Jansatta' Hindi Daily, Bombay (Maharashtra)","'Sanjha Jansatta' Hindi Daily, Bombay (Maharashtra)"
 1090,1,'Sarab Shakti Samachar' Faridkot (Pb.),'Sarab Shakti Samachar' Faridkot (Pb.)
 1061,1,'Sarita','Sarita'
 1081,1,'Shahpur Bulletin','Shahpur Bulletin'
-1879,1,"'Shakti daily, Karnataka","Shakti daily"
-1464,1,"'Shakti' Kannada Daily, Medikeri, Karnataka","Shakti"
-2019,1,"'Shrambheri, Hindi weekly, Bijnor","Shrambheri"
+1879,1,"'Shakti daily, Karnataka","'Shakti daily, Karnataka"
+1464,1,"'Shakti' Kannada Daily, Medikeri, Karnataka","'Shakti' Kannada Daily, Medikeri, Karnataka"
+2019,1,"'Shrambheri, Hindi weekly, Bijnor","'Shrambheri, Hindi weekly, Bijnor"
 1076,1,'Sputnik','Sputnik'
 1259,1,'Sunday Mail','Sunday Mail'
 1065,1,'Sunmarg','Sunmarg'
 1093,1,'Surya India','Surya India'
-1253,1,"'Tharasu', Tamil weekly","Tharasu"
-1954,1,"'The Andaman Express', Port Blair","The Andaman Express"
-1781,1,"'The Aryavarta', Hindi daily","The Aryavarta"
+1253,1,"'Tharasu', Tamil weekly","'Tharasu', Tamil weekly"
+1954,1,"'The Andaman Express', Port Blair","'The Andaman Express', Port Blair"
+1781,1,"'The Aryavarta', Hindi daily","'The Aryavarta', Hindi daily"
 1452,1,'The Daily' Bombay,'The Daily' Bombay
 2027,1,'The Evening News','The Evening News'
 1069,1,'The Hindu','The Hindu'
-1419,1,"'The Hindustan Times', New Delhi (English Daily)","The Hindustan Times"
-1083,1,"'The Hindustan Times', Patna edition","The Hindustan Times"
-1099,1,"'The Independent', Bombay","The Independent"
-2036,1,"'The Samaj', Oriya daily published from Cuttack","The Samaj"
+1419,1,"'The Hindustan Times', New Delhi (English Daily)","'The Hindustan Times', New Delhi (English Daily)"
+1083,1,"'The Hindustan Times', Patna edition","'The Hindustan Times', Patna edition"
+1099,1,"'The Independent', Bombay","'The Independent', Bombay"
+2036,1,"'The Samaj', Oriya daily published from Cuttack","'The Samaj', Oriya daily published from Cuttack"
 1862,1,'The Sikkimese','The Sikkimese'
-1250,1,"'The State-sman' for a news item captioned ""Anthropological Survey: CM wants probe' in its issue dated 10.3.92","Statesman"
-1067,1,'The Statesman','Statesman'
-1064,1,'The Telegraph',The Telegraph
-1418,1,"'The Times of India', New Delhi",The Times of India
-1430,1,"'The Tribune', English daily",The Tribune
-1457,1,'The Tribune'. English Daily,The Tribune
-1592,1,"'The Vanguard', a Hindi-English daily of",The Vanguard
-1066,1,"'Vidrohi', Hindi weekly of",Vidrohi
-1063,1,"'Vikasa Deepika', a Kannada monthly",Vikasa Deepika
-1618,1,'Vishwamitra Times' of,Vishwamitra Times
-1427,1,"(1) Dainik Jagran, Bareilly (2) Nav Amar Bharat, Bareilly. (U.P.)",Dainik Jagran
-1453,1,"(1) Ganga Yamuna Express, Chamoli (2) Ubharti Dilli",Ganga Yamuna Express
-1425,1,"(1) Punjab Kesari, Delhi (2) Jai Yatra, Hindi Weekly. (U.P.)",Punjab Kesari
-786,1,"(a) Dainik Bhaskar, (Gwalior& Shivpuri Edition)",Dainik Bhaskar
-787,1,"(b) Nav Duniya, Bhopal Edition",Nav Duniya
-788,1,"(c) Dainik Bhaskar, Bhopal Edition",Dainik Bhaskar
-481,1,"(d) Dainik Bhaskar, Ujjain Edition",Dainik Bhaskar
-789,1,"(f) Dainik Bhaskar, Indore Edition",Dainik Bhaskar
-790,1,"(h) Dainik Bhaskar, Raipur Edition",Dainik Bhaskar
-791,1,"(i) Nai Duniya, Indore Edition",Nai Duniya
-1569,1,"(i) Public News, Delhi, (ii) Indo Europe News, Delhi, (iii) Fashion India, Delhi, (iv) Krishna Avtar, Delhi and (v) Rashtriya Hindi Samachar Patra",Public News
-792,1,"(j) Danik Bhaskar, Jabalpur Edition, M.P",Danik Bhaskar
-634,1,"-in-Chief & Bureau Chief, State Times",State Times
-1149,1,"-in-Chief, Hindustan, New Delhi and Shri Navneet Kumar, Reporter, Hindustan, Purnia, Bihar.. (14/551/18-19-PCI)",Hindustan
-335,1,"-in-Chief, Saptahik Sukhratnama Newspaper, District",Saptahik Sukhratnama Newspaper
-1227,1,"-in-Chief, The Tribune, Chandi-garh",The Tribune
-436,1,"/ Publisher, Sanjha Lokswami, Indore, M.P",Sanjha Lokswami
-1826,1,"/ Publisher/ Printer, Nimad Kranti, H/W, Badwah, M.P",Nimad Kranti
-1264,1,"/Publisher, 'Veer Arjun'",Veer Arjun
-343,1,"/Reporter, Crime Review",Crime Review
+1250,1,"'The State-sman' for a news item captioned ""Anthropological Survey: CM wants probe' in its issue dated 10.3.92","'The State-sman' for a news item captioned ""Anthropological Survey: CM wants probe' in its issue dated 10.3.92"
+1067,1,'The Statesman','The Statesman'
+1064,1,'The Telegraph','The Telegraph'
+1418,1,"'The Times of India', New Delhi","'The Times of India', New Delhi"
+1430,1,"'The Tribune', English daily","'The Tribune', English daily"
+1457,1,'The Tribune'. English Daily,'The Tribune'. English Daily
+1592,1,"'The Vanguard', a Hindi-English daily of","'The Vanguard', a Hindi-English daily of"
+1066,1,"'Vidrohi', Hindi weekly of","'Vidrohi', Hindi weekly of"
+1063,1,"'Vikasa Deepika', a Kannada monthly","'Vikasa Deepika', a Kannada monthly"
+1618,1,'Vishwamitra Times' of,'Vishwamitra Times' of
+1427,1,"(1) Dainik Jagran, Bareilly (2) Nav Amar Bharat, Bareilly. (U.P.)","(1) Dainik Jagran, Bareilly (2) Nav Amar Bharat, Bareilly. (U.P.)"
+1453,1,"(1) Ganga Yamuna Express, Chamoli (2) Ubharti Dilli","(1) Ganga Yamuna Express, Chamoli (2) Ubharti Dilli"
+1425,1,"(1) Punjab Kesari, Delhi (2) Jai Yatra, Hindi Weekly. (U.P.)","(1) Punjab Kesari, Delhi (2) Jai Yatra, Hindi Weekly. (U.P.)"
+786,1,"(a) Dainik Bhaskar, (Gwalior& Shivpuri Edition)","(a) Dainik Bhaskar, (Gwalior& Shivpuri Edition)"
+787,1,"(b) Nav Duniya, Bhopal Edition","(b) Nav Duniya, Bhopal Edition"
+788,1,"(c) Dainik Bhaskar, Bhopal Edition","(c) Dainik Bhaskar, Bhopal Edition"
+481,1,"(d) Dainik Bhaskar, Ujjain Edition","(d) Dainik Bhaskar, Ujjain Edition"
+789,1,"(f) Dainik Bhaskar, Indore Edition","(f) Dainik Bhaskar, Indore Edition"
+790,1,"(h) Dainik Bhaskar, Raipur Edition","(h) Dainik Bhaskar, Raipur Edition"
+791,1,"(i) Nai Duniya, Indore Edition","(i) Nai Duniya, Indore Edition"
+1569,1,"(i) Public News, Delhi, (ii) Indo Europe News, Delhi, (iii) Fashion India, Delhi, (iv) Krishna Avtar, Delhi and (v) Rashtriya Hindi Samachar Patra","(i) Public News, Delhi, (ii) Indo Europe News, Delhi, (iii) Fashion India, Delhi, (iv) Krishna Avtar, Delhi and (v) Rashtriya Hindi Samachar Patra"
+792,1,"(j) Danik Bhaskar, Jabalpur Edition, M.P","(j) Danik Bhaskar, Jabalpur Edition, M.P"
+634,1,"-in-Chief & Bureau Chief, State Times","-in-Chief & Bureau Chief, State Times"
+1149,1,"-in-Chief, Hindustan, New Delhi and Shri Navneet Kumar, Reporter, Hindustan, Purnia, Bihar.. (14/551/18-19-PCI)","-in-Chief, Hindustan, New Delhi and Shri Navneet Kumar, Reporter, Hindustan, Purnia, Bihar.. (14/551/18-19-PCI)"
+335,1,"-in-Chief, Saptahik Sukhratnama Newspaper, District","-in-Chief, Saptahik Sukhratnama Newspaper, District"
+1227,1,"-in-Chief, The Tribune, Chandi-garh","-in-Chief, The Tribune, Chandi-garh"
+436,1,"/ Publisher, Sanjha Lokswami, Indore, M.P","/ Publisher, Sanjha Lokswami, Indore, M.P"
+1826,1,"/ Publisher/ Printer, Nimad Kranti, H/W, Badwah, M.P","/ Publisher/ Printer, Nimad Kranti, H/W, Badwah, M.P"
+1264,1,"/Publisher, 'Veer Arjun'","/Publisher, 'Veer Arjun'"
+343,1,"/Reporter, Crime Review","/Reporter, Crime Review"
+339,1,A to Z Politics (Hindi),A to Z Politics (Hindi)
 1677,1,A.P. Times,A.P. Times
-1220,1,"ABP News, ETV Bharat. (14/145/19-20-PC1)",ABP News
-1791,1,"Aaj Hindi daily, pub-lished from",Aaj Hindi daily
+1220,1,"ABP News, ETV Bharat. (14/145/19-20-PC1)","ABP News, ETV Bharat. (14/145/19-20-PC1)"
+1791,1,"Aaj Hindi daily, pub-lished from","Aaj Hindi daily, pub-lished from"
 362,1,Aaj Ka Arjun,Aaj Ka Arjun
 1964,1,Aaj Kal,Aaj Kal
-989,1,"Aaj Ki Dastan, Meerut Cantt., U.P",Aaj Ki Dastan
-1546,1,"Aaj Rashtrasatta, Nasik",Aaj Rashtrasatta
+989,1,"Aaj Ki Dastan, Meerut Cantt., U.P","Aaj Ki Dastan, Meerut Cantt., U.P"
+1546,1,"Aaj Rashtrasatta, Nasik","Aaj Rashtrasatta, Nasik"
 606,1,Aaj ka Anand,Aaj ka Anand
-535,1,"Aaj ka Sanvidhan, Raisen, M.P",Aaj ka Sanvidhan
+535,1,"Aaj ka Sanvidhan, Raisen, M.P","Aaj ka Sanvidhan, Raisen, M.P"
 1529,1,Aaji,Aaji
 553,1,Aami Assomer Janagan,Aami Assomer Janagan
-1354,1,"Aap Ka  Faisla, Hamirpur, H.P",Aap Ka  Faisla
-779,1,"Aapka Teesta Himalaya, Siligudi",Aapka Teesta Himalaya
-1484,1,"Aatma Ki Jwala, Dungerpur, Rajasthan",Aatma Ki Jwala
-691,1,"Aawaj, Dhanbad, Jharkhand",Aawaj
+1354,1,"Aap Ka  Faisla, Hamirpur, H.P","Aap Ka  Faisla, Hamirpur, H.P"
+779,1,"Aapka Teesta Himalaya, Siligudi","Aapka Teesta Himalaya, Siligudi"
+1484,1,"Aatma Ki Jwala, Dungerpur, Rajasthan","Aatma Ki Jwala, Dungerpur, Rajasthan"
+691,1,"Aawaj, Dhanbad, Jharkhand","Aawaj, Dhanbad, Jharkhand"
 2207,1,Abhay Bharat,Abhay Bharat
-2304,1,"Abhi - Abhi, Hissar, Haryana",Abhi - Abhi
+2304,1,"Abhi - Abhi, Hissar, Haryana","Abhi - Abhi, Hissar, Haryana"
 388,1,Abhimanyu,Abhimanyu
-1970,1,"Abhimanyu, Kannada fortnightly",Abhimanyu
-1971,1,"Abhimanyu, Kannada fortnightly, Bangalore-",Abhimanyu
-1648,1,Abhiyan Gujarati Magazine,Abhiyan Gujarati
-1848,1,Abhiyan Gujarati; Weekly,Abhiyan Gujarati
-1596,1,Abhiyan' a Gujarati weekly of Bombay,Abhiyan
-747,1,"Abhiyan, Ahmedabad",Abhiyan
+1970,1,"Abhimanyu, Kannada fortnightly","Abhimanyu, Kannada fortnightly"
+1971,1,"Abhimanyu, Kannada fortnightly, Bangalore-","Abhimanyu, Kannada fortnightly, Bangalore-"
+1648,1,Abhiyan Gujarati Magazine,Abhiyan Gujarati Magazine
+1848,1,Abhiyan Gujarati; Weekly,Abhiyan Gujarati; Weekly
+1596,1,Abhiyan' a Gujarati weekly of Bombay,Abhiyan' a Gujarati weekly of Bombay
+747,1,"Abhiyan, Ahmedabad","Abhiyan, Ahmedabad"
 1035,1,Abu Samachar,Abu Samachar
 1658,1,Acharan,Acharan
 1698,1,Adamaya Weekly,Adamaya Weekly
-1616,1,"Adarsh Jyoti' published from Sultanpur, U.P",Adarsh Jyoti
-1886,1,"Adbi Mehfil of Yamuna Nagar, Haryana",Adbi Mehfil
+1616,1,"Adarsh Jyoti' published from Sultanpur, U.P","Adarsh Jyoti' published from Sultanpur, U.P"
+1886,1,"Adbi Mehfil of Yamuna Nagar, Haryana","Adbi Mehfil of Yamuna Nagar, Haryana"
 402,1,Adhar Sutra,Adhar Sutra
 2149,1,Adhyapak Samachar,Adhyapak Samachar
-955,1,"Adinor Sambad, Assam",Adinor Sambad
+955,1,"Adinor Sambad, Assam","Adinor Sambad, Assam"
 1945,1,Afternoon Despatch & Courier,Afternoon Despatch & Courier
-1777,1,"Afternoon Despatch & Courier, English daily",Afternoon Despatch & Courier
+1777,1,"Afternoon Despatch & Courier, English daily","Afternoon Despatch & Courier, English daily"
 981,1,Afternoon Dispatch and Courier,Afternoon Dispatch and Courier
-1017,1,"Agni - Idu Pattrikealla, Prathibataney Asthra",Agni
-2099,1,"Agni Idhu Patrike Alla Pralhibaleneya Ashtra, Kannada Weekly, Bangalore. ’’ Dismissed-not",Agni
-1973,1,"Agni Idhu, Kannada Weekly",Agni
-800,1,"Agniban, Bhopal Edition",Agniban
-1296,1,"Agra-doot, an Assamese weekly",Agra-doot
+1017,1,"Agni - Idu Pattrikealla, Prathibataney Asthra","Agni - Idu Pattrikealla, Prathibataney Asthra"
+2099,1,"Agni Idhu Patrike Alla Pralhibaleneya Ashtra, Kannada Weekly, Bangalore. ’’ Dismissed-not","Agni Idhu Patrike Alla Pralhibaleneya Ashtra, Kannada Weekly, Bangalore. ’’ Dismissed-not"
+1973,1,"Agni Idhu, Kannada Weekly","Agni Idhu, Kannada Weekly"
+800,1,"Agniban, Bhopal Edition","Agniban, Bhopal Edition"
+1296,1,"Agra-doot, an Assamese weekly","Agra-doot, an Assamese weekly"
 784,1,Ahmedabad Mirror,Ahmedabad Mirror
-1252,1,"Aji Kagaj, a weekly paper of Orissa",Aji Kagaj
+1252,1,"Aji Kagaj, a weekly paper of Orissa","Aji Kagaj, a weekly paper of Orissa"
 1695,1,Ajikali,Ajikali
-1040,1,"Ajit Samachar, Jalandhar, Punjab",Ajit Samachar
-336,1,"Ajit, Jalandhar, Punjab",Ajit
-2290,1,"Ajmer Adalat, Hindi fortnightly",Ajmer Adalat
+1040,1,"Ajit Samachar, Jalandhar, Punjab","Ajit Samachar, Jalandhar, Punjab"
+336,1,"Ajit, Jalandhar, Punjab","Ajit, Jalandhar, Punjab"
+2290,1,"Ajmer Adalat, Hindi fortnightly","Ajmer Adalat, Hindi fortnightly"
 1795,1,Akhiri Andolan,Akhiri Andolan
-1793,1,"Akhiri Andolan, Dibai, Bulandshahar",Akhiri Andolan
+1793,1,"Akhiri Andolan, Dibai, Bulandshahar","Akhiri Andolan, Dibai, Bulandshahar"
 1394,1,Akinchan Bharat,Akinchan Bharat
-781,1,"Akshara Spandana newspaper, Vijayawada",Akshara Spandana
+781,1,"Akshara Spandana newspaper, Vijayawada","Akshara Spandana newspaper, Vijayawada"
 2214,1,Alert Times,Alert Times
 1981,1,Alsafa,Alsafa
 1531,1,"Alsafa, Srinagar","Alsafa, Srinagar"
@@ -1096,77 +1101,77 @@ cluster_id,cluster_size,variant,canonical
 2209,1,"Alwar Bhaskar, Jaipur","Alwar Bhaskar, Jaipur"
 1688,1,Amar Asom,Amar Asom
 2079,1,Amar Asom. ’’,Amar Asom. ’’
-594,1,"Amar Bharati, Agra. (U.P.)",Amar Bharati
+594,1,"Amar Bharati, Agra. (U.P.)","Amar Bharati, Agra. (U.P.)"
 334,1,Amar Bharti,Amar Bharti
-2028,1,"Amar Kiran, Durg, M.P",Amar Kiran
-1500,1,"Amar Ujala, Allahabad, U.P",Amar Ujala
-2109,1,"Amar Ujala, Bareilly. ’’",Amar Ujala
-654,1,"Amar Ujala, Bareli",Amar Ujala
-1652,1,"Amar Ujala, Berilly",Amar Ujala
-1171,1,"Amar Ujala, Gorakhpur, Uttar Pradesh. (14/250/18-19-PCI)",Amar Ujala
-933,1,"Amar Ujala, Haldwani (U.K.)",Amar Ujala
-2030,1,"Amar Ujala, Hindi daily, Kan-pur, U.P",Amar Ujala
-638,1,"Amar Ujala, Hisar, Haryana",Amar Ujala
-928,1,"Amar Ujala, Kangda",Amar Ujala
-1489,1,"Amar Ujala, Kanpur. U.P",Amar Ujala
-1165,1,"Amar Ujala, Meerut, Uttar Pradesh. (14/149/18-19-PCI)",Amar Ujala
-1201,1,"Amar Ujala, Mokhampur, Delhi Road, Meerut. (14/92/18-19-PCI)",Amar Ujala
-1977,1,"Amar Ujala, Muradabad",Amar Ujala
-1950,1,"Amar Ujala, Panipat",Amar Ujala
-648,1,"Amar Ujala, Rashtriya Sahara and Sandhya Hindi Dainik",Amar Ujala
-978,1,"Amar Ujala, Shimla, H.P",Amar Ujala
-1213,1,"Amar Ujala, U.P. (14/48/19-20-PCI)",Amar Ujala
-795,1,"Amar Ujala, UP",Amar Ujala
+2028,1,"Amar Kiran, Durg, M.P","Amar Kiran, Durg, M.P"
+1500,1,"Amar Ujala, Allahabad, U.P","Amar Ujala, Allahabad, U.P"
+2109,1,"Amar Ujala, Bareilly. ’’","Amar Ujala, Bareilly. ’’"
+654,1,"Amar Ujala, Bareli","Amar Ujala, Bareli"
+1652,1,"Amar Ujala, Berilly","Amar Ujala, Berilly"
+1171,1,"Amar Ujala, Gorakhpur, Uttar Pradesh. (14/250/18-19-PCI)","Amar Ujala, Gorakhpur, Uttar Pradesh. (14/250/18-19-PCI)"
+933,1,"Amar Ujala, Haldwani (U.K.)","Amar Ujala, Haldwani (U.K.)"
+2030,1,"Amar Ujala, Hindi daily, Kan-pur, U.P","Amar Ujala, Hindi daily, Kan-pur, U.P"
+638,1,"Amar Ujala, Hisar, Haryana","Amar Ujala, Hisar, Haryana"
+928,1,"Amar Ujala, Kangda","Amar Ujala, Kangda"
+1489,1,"Amar Ujala, Kanpur. U.P","Amar Ujala, Kanpur. U.P"
+1165,1,"Amar Ujala, Meerut, Uttar Pradesh. (14/149/18-19-PCI)","Amar Ujala, Meerut, Uttar Pradesh. (14/149/18-19-PCI)"
+1201,1,"Amar Ujala, Mokhampur, Delhi Road, Meerut. (14/92/18-19-PCI)","Amar Ujala, Mokhampur, Delhi Road, Meerut. (14/92/18-19-PCI)"
+1977,1,"Amar Ujala, Muradabad","Amar Ujala, Muradabad"
+1950,1,"Amar Ujala, Panipat","Amar Ujala, Panipat"
+648,1,"Amar Ujala, Rashtriya Sahara and Sandhya Hindi Dainik","Amar Ujala, Rashtriya Sahara and Sandhya Hindi Dainik"
+978,1,"Amar Ujala, Shimla, H.P","Amar Ujala, Shimla, H.P"
+1213,1,"Amar Ujala, U.P. (14/48/19-20-PCI)","Amar Ujala, U.P. (14/48/19-20-PCI)"
+795,1,"Amar Ujala, UP","Amar Ujala, UP"
 1159,1,Amar Ujala. (14/177/18-19-PCT),Amar Ujala. (14/177/18-19-PCT)
-1728,1,"Amber Daily, Jaipur",Amber Daily
+1728,1,"Amber Daily, Jaipur","Amber Daily, Jaipur"
 1441,1,Ambitions Weekly,Ambitions Weekly
 984,1,Amravati Darpan,Amravati Darpan
 2228,1,Amravati Mandal,Amravati Mandal
-663,1,"Amreli Express, Amreli, Gujarat",Amreli Express
+663,1,"Amreli Express, Amreli, Gujarat","Amreli Express, Amreli, Gujarat"
 1320,1,Amrit Bazar Patrika,Amrit Bazar Patrika
-1984,1,"Amrit Manthan, Hindi Daily",Amrit Manthan
+1984,1,"Amrit Manthan, Hindi Daily","Amrit Manthan, Hindi Daily"
 1319,1,Amrit Prabhat,Amrit Prabhat
-1038,1,"Amrit Prabhat, Allahabad, U.P",Amrit Prabhat
-1606,1,"Amrit Prabhat, Hindi Daily, Allahabad",Amrit Prabhat
+1038,1,"Amrit Prabhat, Allahabad, U.P","Amrit Prabhat, Allahabad, U.P"
+1606,1,"Amrit Prabhat, Hindi Daily, Allahabad","Amrit Prabhat, Hindi Daily, Allahabad"
 1238,1,"Amrit Raj, Hindi Weekly of Fatehpur, U.P","Amrit Raj, Hindi Weekly of Fatehpur, U.P"
 2331,1,Amrit Sandesh,Amrit Sandesh
 1636,1,"Amrit Sandesh, MP","Amrit Sandesh, MP"
-2105,1,"Amrit Varsha, Patna. ’’ Direction to publish","Amrit Varsha, Patna."
-729,1,Ananda Bazar Patrika for publishing advertisements in contravention of Immoral Traffci (Prevention),Ananda Bazar Patrika
-2078,1,"Ananda Bazar Patrika, Kolkata. ’’ Disposed of with","Ananda Bazar Patrika, Kolkata"
-1147,1,Ananda Bazar Patrika. (14/482/18-19-PCI),Ananda Bazar Patrika
-1146,1,Ananda Bazar Patrika. Kolkata. (14/201/17-18-PCI),Ananda Bazar Patrika
+2105,1,"Amrit Varsha, Patna. ’’ Direction to publish","Amrit Varsha, Patna. ’’ Direction to publish"
+729,1,Ananda Bazar Patrika for publishing advertisements in contravention of Immoral Traffci (Prevention),Ananda Bazar Patrika for publishing advertisements in contravention of Immoral Traffci (Prevention)
+2078,1,"Ananda Bazar Patrika, Kolkata. ’’ Disposed of with","Ananda Bazar Patrika, Kolkata. ’’ Disposed of with"
+1147,1,Ananda Bazar Patrika. (14/482/18-19-PCI),Ananda Bazar Patrika. (14/482/18-19-PCI)
+1146,1,Ananda Bazar Patrika. Kolkata. (14/201/17-18-PCI),Ananda Bazar Patrika. Kolkata. (14/201/17-18-PCI)
 1805,1,Ananda Niketan Group of Publications,Ananda Niketan Group of Publications
-1874,1,"Anavaran Gantha, Hindi weekly, Khurja, U.P",Anavaran Gantha
+1874,1,"Anavaran Gantha, Hindi weekly, Khurja, U.P","Anavaran Gantha, Hindi weekly, Khurja, U.P"
 1802,1,Andaman Today,Andaman Today
 1411,1,Andhra Bhoomi,Andhra Bhoomi
-2100,1,"Andhra Bhoomi, October 7, 2005 Vijaywada",Andhra Bhoomi
-381,1,"Andhra Bhoomi, Secunderabad","Andhra Bhoomi"
-1875,1,"Andhra Bhoomi, Visakhapatnam","Andhra Bhoomi"
-918,1,"Andhra Jyothi, (Andhra Pradesh)","Andhra Jyothi"
-1357,1,"Andhra Jyothi, T.V. Channel","Andhra Jyothi"
-2192,1,"Andhra Jyothi, Vishakhapatnam","Andhra Jyothi"
-2113,1,"Andhra Jyoti, Hyderabad. ’’ Dismised-not","Andhra Jyoti"
-1736,1,"Andhra Jyoti, Telugu Daily","Andhra Jyoti"
-344,1,"Andhra Prabha, Hyderabad, Telangana","Andhra Prabha"
+2100,1,"Andhra Bhoomi, October 7, 2005 Vijaywada","Andhra Bhoomi, October 7, 2005 Vijaywada"
+381,1,"Andhra Bhoomi, Secunderabad","Andhra Bhoomi, Secunderabad"
+1875,1,"Andhra Bhoomi, Visakhapatnam","Andhra Bhoomi, Visakhapatnam"
+918,1,"Andhra Jyothi, (Andhra Pradesh)","Andhra Jyothi, (Andhra Pradesh)"
+1357,1,"Andhra Jyothi, T.V. Channel","Andhra Jyothi, T.V. Channel"
+2192,1,"Andhra Jyothi, Vishakhapatnam","Andhra Jyothi, Vishakhapatnam"
+2113,1,"Andhra Jyoti, Hyderabad. ’’ Dismised-not","Andhra Jyoti, Hyderabad. ’’ Dismised-not"
+1736,1,"Andhra Jyoti, Telugu Daily","Andhra Jyoti, Telugu Daily"
+344,1,"Andhra Prabha, Hyderabad, Telangana","Andhra Prabha, Hyderabad, Telangana"
 2048,1,"Andhra Pradesh, Telugu daily of A.P","Andhra Pradesh, Telugu daily of A.P"
 340,1,Anti-Corruption Weekly,Anti-Corruption Weekly
 536,1,Anuchar,Anuchar
-706,1,Anupam Bharat for allegedly publishing paid news during General Elelctions2014 in the garb of news,Anupam Bharat
-1785,1,"Aparantha Times, Udaipur, Rajasthan","Aparantha Times"
-2044,1,"Apla Mahanagar, Marathi daily","Apla Mahanagar"
-2333,1,"Apla Mahanagar, Marathi daily, Bombay","Apla Mahanagar"
+706,1,Anupam Bharat for allegedly publishing paid news during General Elelctions2014 in the garb of news,Anupam Bharat for allegedly publishing paid news during General Elelctions2014 in the garb of news
+1785,1,"Aparantha Times, Udaipur, Rajasthan","Aparantha Times, Udaipur, Rajasthan"
+2044,1,"Apla Mahanagar, Marathi daily","Apla Mahanagar, Marathi daily"
+2333,1,"Apla Mahanagar, Marathi daily, Bombay","Apla Mahanagar, Marathi daily, Bombay"
 1576,1,"Apne Log, Hindi Dainik","Apne Log, Hindi Dainik"
-601,1,"Arasi Varthe, Fortnightly Arsikere, Hasan District, Karnataka","Arasi Varthe"
+601,1,"Arasi Varthe, Fortnightly Arsikere, Hasan District, Karnataka","Arasi Varthe, Fortnightly Arsikere, Hasan District, Karnataka"
 1792,1,Aryavarta,Aryavarta
 2319,1,Asha Kiran,Asha Kiran
 592,1,Ashoka Express,Ashoka Express
 2059,1,"Ashutosh, Hindi weekly","Ashutosh, Hindi weekly"
 1481,1,"Asia News Ex-press, Hindi weekiy","Asia News Ex-press, Hindi weekiy"
 835,1,"Asli Azadi, Nani Daman","Asli Azadi, Nani Daman"
-1155,1,"Asomiya Khabar, Assam.(14/383/16-17-PCT)",Asomiya Khabar
-1706,1,"Asomiya Pratidin, Assamese daily",Asomiya Pratidin
-1157,1,Asomiya Pratidin. (14/506/16-17-PCI),Asomiya Pratidin
+1155,1,"Asomiya Khabar, Assam.(14/383/16-17-PCT)","Asomiya Khabar, Assam.(14/383/16-17-PCT)"
+1706,1,"Asomiya Pratidin, Assamese daily","Asomiya Pratidin, Assamese daily"
+1157,1,Asomiya Pratidin. (14/506/16-17-PCI),Asomiya Pratidin. (14/506/16-17-PCI)
 711,1,Assam Tribune,Assam Tribune
 745,1,"Atal Savera, Surat (Gujarat)","Atal Savera, Surat (Gujarat)"
 662,1,"Avadh Times, Amreli, Gujarat","Avadh Times, Amreli, Gujarat"
@@ -1188,17 +1193,17 @@ cluster_id,cluster_size,variant,canonical
 2089,1,"Badri Vishal, Haridwar.  ’’","Badri Vishal, Haridwar.  ’’"
 2179,1,"Bahujan Express, Kurukshetra, Haryana","Bahujan Express, Kurukshetra, Haryana"
 2001,1,"Bahujan Sangarsh, weekly","Bahujan Sangarsh, weekly"
-2009,1,"Bal Hans Ki Pukar published from Narwana, Jind","Bal Hans Ki Pukar"
-1376,1,"Balaghat Today, Balaghat, M.P","Balaghat Today"
+2009,1,"Bal Hans Ki Pukar published from Narwana, Jind","Bal Hans Ki Pukar published from Narwana, Jind"
+1376,1,"Balaghat Today, Balaghat, M.P","Balaghat Today, Balaghat, M.P"
 1488,1,Balurghat Barta,Balurghat Barta
 1710,1,"Bandhuprem, Solapur","Bandhuprem, Solapur"
 1763,1,Banga Express,Banga Express
-1348,1,"Barshi Uday,  Solapur, Maharashtra","Barshi Uday"
-1721,1,"Bartman, Bengali newspaper, Calcutta","Bartman"
-1312,1,"Batamidar a daily of Jalgaon, Maharashtra","Batamidar"
+1348,1,"Barshi Uday,  Solapur, Maharashtra","Barshi Uday,  Solapur, Maharashtra"
+1721,1,"Bartman, Bengali newspaper, Calcutta","Bartman, Bengali newspaper, Calcutta"
+1312,1,"Batamidar a daily of Jalgaon, Maharashtra","Batamidar a daily of Jalgaon, Maharashtra"
 478,1,"Batori, Guwahati, Assam","Batori, Guwahati, Assam"
 2315,1,Beeta Waqt,Beeta Waqt
-1188,1,Benki Bevaru. (14/503/18-19-PCI),Benki Bevar
+1188,1,Benki Bevaru. (14/503/18-19-PCI),Benki Bevaru. (14/503/18-19-PCI)
 1646,1,"Bhandara Hit Padesh, Bhandara","Bhandara Hit Padesh, Bhandara"
 1711,1,"Bhandara Hit Pradesh Weekly, Bhandara","Bhandara Hit Pradesh Weekly, Bhandara"
 1713,1,"Bhandara Hit Pradesh, Marathi Weekly, Bhandara","Bhandara Hit Pradesh, Marathi Weekly, Bhandara"
@@ -1213,15 +1218,15 @@ cluster_id,cluster_size,variant,canonical
 884,1,Bhartiya Janmanch,Bhartiya Janmanch
 449,1,"Bhaskar Prakashan Pvt. Ltd., Distt.- Singrauli, M.P","Bhaskar Prakashan Pvt. Ltd., Distt.- Singrauli, M.P"
 1675,1,Bhatnagar Samachar,Bhatnagar Samachar
-2087,1,"Bhinga Times, Shravasti (U.P.) ’’","Bhinga Times, Shravasti"
-1730,1,"Bhiwandi Darpan, Sagar Daily","Bhiwandi Darpan"
+2087,1,"Bhinga Times, Shravasti (U.P.) ’’","Bhinga Times, Shravasti (U.P.) ’’"
+1730,1,"Bhiwandi Darpan, Sagar Daily","Bhiwandi Darpan, Sagar Daily"
 1360,1,"Bhoomi, Jamnagar, Gujarat","Bhoomi, Jamnagar, Gujarat"
 685,1,"Bhopal Samachar, Jaipur","Bhopal Samachar, Jaipur"
 331,1,"Bhuvana Sangathi, Mysore","Bhuvana Sangathi, Mysore"
 473,1,"Bihar Observer, Dhanbad","Bihar Observer, Dhanbad"
-830,1,"Bijnore Times, Bijnore","Bijnore Times"
+830,1,"Bijnore Times, Bijnore","Bijnore Times, Bijnore"
 1029,1,Bismil Saptahik,Bismil Saptahik
-591,1,Blitz Weekly,Blitz
+591,1,Blitz Weekly,Blitz Weekly
 2208,1,"Blitz, Delhi edition","Blitz, Delhi edition"
 1375,1,Bombay  Samachar,Bombay  Samachar
 1834,1,"Bouncer Patrika, Kota, Rajasthan","Bouncer Patrika, Kota, Rajasthan"
@@ -1234,18 +1239,18 @@ cluster_id,cluster_size,variant,canonical
 474,1,"Buland Rashtra, M.P. (Censure)","Buland Rashtra, M.P. (Censure)"
 1614,1,"Bullet Express, Saharanpur, U.P","Bullet Express, Saharanpur, U.P"
 398,1,Burean Times,Burean Times
-1006,1,"Bureau Chief, Daily Asian Mail, Urdu Daily, J&K","Daily Asian Mail, Urdu Daily, J&K"
-375,1,"Bureau Chief, Dainik Hindustan",Dainik Hindustan
-2255,1,"Bureau Chief, Rashtriya Sahara, Basti, U.P","ashtriya Sahara, Basti, U.P"
+1006,1,"Bureau Chief, Daily Asian Mail, Urdu Daily, J&K","Bureau Chief, Daily Asian Mail, Urdu Daily, J&K"
+375,1,"Bureau Chief, Dainik Hindustan","Bureau Chief, Dainik Hindustan"
+2255,1,"Bureau Chief, Rashtriya Sahara, Basti, U.P","Bureau Chief, Rashtriya Sahara, Basti, U.P"
 1478,1,"Business Standard, English daily, N.D","Business Standard, English daily, N.D"
 2223,1,Business Today,Business Today
-1435,1,"Calicut Times, Kozhikode","Calicut Times"
+1435,1,"Calicut Times, Kozhikode","Calicut Times, Kozhikode"
 650,1,Central Chronicle,Central Chronicle
 804,1,Chakravyuh India,Chakravyuh India
 507,1,Chamakta Aaina,Chamakta Aaina
 537,1,"Chamakta Aaina, Dlıanbad","Chamakta Aaina, Dlıanbad"
 1756,1,Chamba Diary,Chamba Diary
-1172,1,"Chambal Sandesh, Rajasthan. (14/276/18-19-PCI)","Chambal Sandesh, Rajasthan"
+1172,1,"Chambal Sandesh, Rajasthan. (14/276/18-19-PCI)","Chambal Sandesh, Rajasthan. (14/276/18-19-PCI)"
 583,1,"Chambhal Surkhee, Morena, M.P","Chambhal Surkhee, Morena, M.P"
 1630,1,Chanakya Bureau,Chanakya Bureau
 1799,1,Chand Suraj,Chand Suraj
@@ -1315,7 +1320,7 @@ cluster_id,cluster_size,variant,canonical
 521,1,Daily Thanthi,Daily Thanthi
 1127,1,"Daily Thanthi, Madurai. (14/533/17-18-PCI)","Daily Thanthi, Madurai. (14/533/17-18-PCI)"
 1768,1,Daily Warta,Daily Warta
-1358,1,"Dainik  Hindustan", Dainik Hindustan                                 
+1358,1,"Dainik  Hindustan, Lucknow                                 M","Dainik  Hindustan, Lucknow                                 M"
 1370,1,"Dainik  Navbharat, Raipur, Chhattisgarh","Dainik  Navbharat, Raipur, Chhattisgarh"
 2274,1,"Dainik Aaj, Bans Mandi","Dainik Aaj, Bans Mandi"
 1720,1,"Dainik Aaj, Varanasi edition","Dainik Aaj, Varanasi edition"
