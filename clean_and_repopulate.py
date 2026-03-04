@@ -3,11 +3,6 @@ import sqlite3
 import os
 import re
 
-import pandas as pd
-import sqlite3
-import os
-import re
-
 # Paths
 base_path = r"d:\Projects\mphasis\pci_project_all\api_dev"
 by_press_path = os.path.join(base_path, "final_by_press_with_er.csv")
