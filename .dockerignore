@@ -14,6 +14,7 @@ complaints copy.db
 complaints-temp.db
 *.md
 *.txt
+!requirements.txt
 *.csv
 
 # Utility scripts not needed for the API runtime
