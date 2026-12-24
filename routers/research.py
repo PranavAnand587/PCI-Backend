@@ -10,7 +10,6 @@ from wordcloud import WordCloud
 from rapidfuzz import process, fuzz
 import io
 from collections import Counter
-import matplotlib.cm as cm
 from pathlib import Path
 
 router = APIRouter(
@@ -27,6 +26,8 @@ ALLOWED_GROUP_COLS = ["res_res_ComplaintType", "State", "Decision", "c_aff_resol
 GEOJSON_PATH = Path(__file__).resolve().parent.parent / "india_states.geojson"
 try:
     india = gpd.read_file(GEOJSON_PATH)
+    # The file is far more detailed than the map image; 0.005 degrees is well under one pixel
+    india["geometry"] = india.geometry.simplify(0.005)
     india_states = india['NAME_1'].tolist()
 except Exception as e:
     print(f"Error loading GeoJSON: {e}")
@@ -528,14 +529,11 @@ def bubble_topk_press(
     grouped = df.groupby(["Year", "Press"]).size().reset_index(name="Complaints")
 
     # Keep only top-k per year
-    topk_df = grouped.groupby("Year", group_keys=False).apply(
-        lambda x: x.nlargest(topk, "Complaints")
-    )
+    topk_df = grouped.sort_values(["Year", "Complaints"], ascending=[True, False]).groupby("Year").head(topk)
 
     # Assign unique colors to each press
     presses = topk_df["Press"].unique()
-    # cmap = cm.get_cmap("tab20", len(presses)) # Deprecated
-    cmap = cm.get_cmap("tab20")
+    cmap = plt.get_cmap("tab20")
     color_map = {ph: cmap(i % 20) for i, ph in enumerate(presses)}
 
     # Plot
